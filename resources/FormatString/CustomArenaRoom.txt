@@ -1,3 +1,93 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:29cd7e1f0dbd768424cc59734d8bbb0d0064c5bc38ed57b666ce7f42a5376c0c
-size 3238
+TitleError1 = 内容不得为空
+TitleError2 = 房间名称不合法
+CreateError = 发布失败，房间信息存在错误
+InviteError = 仅房主可以邀请好友
+InviteError1 = 一次最多邀请5位好友
+InviteError2 = 当前正在对局中，无法邀请好友
+CreateButtonError = 当前已在自定义房间中
+ShowMainUIError = 当前不在自定义房间中
+SelectMode = 选择创建模式
+
+Trash = 老板,上分,代练,冲段,打手,冲分,门票,代打,操作手,带躺,躺过
+
+BroadcastError = 喊话最多{0}字
+BroadcastError1 = 至少选择一个发布频道
+
+LeaveRoom = 是否离开房间？
+ChangeMode = 是否将比赛模式修改为：{0}？(并重新发布)
+ChangeModeNotify = 房主已将比赛模式修改为:{0}
+ChangePlayerNum = 是否要修改单边最大人数？(并重新发布)
+InRaid = 在副本中禁止修改比赛模式
+ChangeModeError = 个人目标模式段位低于房间最小段位限制，无法将目标修改为：{0}
+ChangeModeError1 = 仅有房主才可以修改模式
+ChangeModeError2 = {0}不支持观战，请先移除观众席的观众
+ChanegPlayerNumError = 仅有房主才可以修改单边人数
+BroadcastSuccess1 = 已分享到招募频道
+BroadcastSuccess2 = 已分享到帮派频道
+BroadcastSuccess3 = 已分享到招募频道和帮派频道
+
+LeaveRoomMsg1 = 自定义房间已解散
+LeaveRoomMsg2 = 您已离开自定义房间
+LeaveRoomMsg3 = 您被房主移出房间
+
+InviteRefuse = {0}拒绝了你的邀请
+ApplyRefuse = {0}拒绝了你的申请
+
+ApplyListFull1 = *申请列表即将满员，请及时处理
+ApplyListFull2 = *申请列表已满
+WithdrawHint = *当前未发布房间
+
+LeaderChange = 当前房主已更改为{0}
+
+ChangeSeat1 = {0}请求与你换位，是否同意？
+ChangeSeat2 = 对方未同意你的换位请求
+ChangeSeat3 = 已申请换位，暂不可再次换位
+
+Yes = 同意
+No = 拒绝
+
+LeaderRank1 = 房主荒陲争锋段位：
+LeaderRank2 = 房主龙骧竞斗段位：
+LeaderXYZ = 房主星元值：
+Leader = 房主
+publishtime = {0}前
+
+AllMode = 全部模式
+QueryCD = 搜索冷却中，请稍后再试
+
+FullMember = 房间已满
+Refuse = 已拒绝
+Timeout = 已超时
+
+JoinError1 = 您已在房间中，无法申请
+JoinError2 = 申请处于冷却中，{0}秒后可重新申请
+JoinError3 = 星元值不足
+JoinError4 = 段位不符合房间要求
+
+Forbiden = 由于多次未能组建房间，您被认定为广告，已被禁止发布房间，封禁结束时间为：{0}
+ShareString = {0} {1}
+LevelShare = 自定义房间{0}级开启
+Lose = 已失效
+
+ButtonTip1 = 邀请好友
+ButtonTip2 = 编辑房间喊话
+ButtonTip3 = 退出房间
+
+ConfirmCancel = 取消自定义对局，将返回自定义PVP房间
+ConfirmAccept = 等待其他玩家
+Confirm = 接受
+
+StartBattleMsg1 = 正在开始自定义比赛
+StartBattleMsg2 = 您所在房间的自定义比赛已开始
+StartBattleMsg3 = 自定义比赛取消
+StartComfirm = 人数未满是否开局？
+
+
+Time = C%s秒
+EnterPassword = 请输入密码
+
+ErrorCode16301 = {0}拒绝
+ErrorCode16302 = {0}超时未确认
+ErrorCode16304 = {0}离开房间
+ErrorCode16305 = {0}离线
+ErrorCode16306 = {0}已在跨服状态

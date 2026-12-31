@@ -93,29 +93,42 @@ return function(...)
                     failed(record,deadline)
                 end
             end
+            local function item_limit()
+                local mgr=(state.env and state.env.GameContext and state.env.GameContext.ChatLogManager)
+                    or (GameContext and GameContext.ChatLogManager) or state.manager
+                if mgr and mgr~=state.manager then state.manager=mgr end
+                local limit=mgr and tonumber(mgr.MessageItemLimit)
+                if limit and limit%1==0 and limit>=1 and limit<=2048 then return limit end
+                return 200
+            end
             local function remember(view,row)
                 if view.owner~=context() then view.rows={};view.bytes=0;view.dirty=false;view.owner=context();view.complete=false end
                 if not view.complete then return false end
-                if type(row.item.ContentText)~="string" then view.complete=false;view.rows={};view.bytes=0;return false end
-                -- Keep the same capacity as the stock list. An unexpected size
-                -- or memory budget stops rebuilding rather than dropping game rows.
-                local limit=state.manager and tonumber(state.manager.MessageItemLimit)
-                if limit and limit%1==0 and limit>=1 and limit<=2048 then
-                    if #view.rows>=limit then
-                        local first=table.remove(view.rows,1);view.bytes=view.bytes-first.bytes
-                    end
-                elseif #view.rows>=256 then view.complete=false;view.rows={};view.bytes=0;return false end
+                -- Keep the same capacity as the stock list, resolving ChatLogManager
+                -- lazily because this module can load on the Login screen before
+                -- GameContext.ChatLogManager exists. Never latch complete=false on
+                -- normal growth or unusual non-string system ContentText values.
+                local limit=item_limit()
+                while #view.rows>=limit and #view.rows>0 do
+                    local first=table.remove(view.rows,1);view.bytes=math.max(0,view.bytes-(first.bytes or 0))
+                end
                 row.bytes=length(row.item.ContentText)+length(row.item.Prefix)+length(row.item.ChannelText)+256
                     +(row.record and row.record.translation and #row.record.translation or 0)+(row.record and row.record.error and #row.record.error or 0)
-                if view.bytes+row.bytes>2097152 then view.complete=false;view.rows={};view.bytes=0;return false end
+                if row.bytes<=262144 then
+                    while #view.rows>0 and view.bytes+row.bytes>2097152 do
+                        local first=table.remove(view.rows,1);view.bytes=math.max(0,view.bytes-(first.bytes or 0))
+                    end
+                end
+                if view.bytes+row.bytes>2097152 then return false end
                 view.rows[#view.rows+1]=row;view.bytes=view.bytes+row.bytes
                 return true
             end
             local function scroll_bottom(view)
-                -- Same native operation as the stock "back to bottom" button.
-                -- Rich-text sizes can still be pending when Add returns.
+                -- Same non-animated native operation as stock TryScrollToEnd /
+                -- RecalculateIsAtBottom. Animated ScrollToBottom(true) thrashes
+                -- back and forth after Clear(false) during chat bursts.
                 if view.scroll.ForceLayoutPrepass then view.scroll:ForceLayoutPrepass();native("scroll","prepass") end
-                view.scroll:ScrollToBottom(true)
+                view.scroll:ScrollToBottom(false)
             end
             local function follow(view,was_following)
                 if not was_following then return end
@@ -165,7 +178,7 @@ return function(...)
                 if state.bound[methods] then return end
                 local build,add=methods.BuildChatMessageItem,methods.AddItemToList
                 if type(build)~="function" or type(add)~="function" then return end
-                state.manager=env.GameContext.ChatLogManager;state.add=add;state.bound[methods]=true
+                state.env=env;state.manager=env.GameContext and env.GameContext.ChatLogManager or nil;state.add=add;state.bound[methods]=true
                 native("stage","items_bound")
                 local function tracked(args,...)
                     local item=...
@@ -225,16 +238,19 @@ return function(...)
                                         if now>=record.deadline then state.pending[id]=nil;state.pending_count=state.pending_count-1;failed(record,"expired") end
                                     end
                                 end
-                                local id,source,status,text,provider=native("poll")
-                                local record=state.pending[id]
-                                if record then
-                                    state.pending[id]=nil;state.pending_count=state.pending_count-1
-                                    if (status=="translated" or status=="translated_rich") and source==record.source
-                                        and type(text)=="string" and #text>0 and #text<=64000 and valid(record) then
-                                        record.translation=status=="translated_rich" and (native("namedlinks",text) or text) or (text:gsub("<","‹"):gsub(">","›"))
-                                        dirty(record)
-                                    elseif status=="error" and source==record.source then
-                                        failed(record,text,provider)
+                                for _=1,16 do
+                                    local id,source,status,text,provider=native("poll")
+                                    if not id then break end
+                                    local record=state.pending[id]
+                                    if record then
+                                        state.pending[id]=nil;state.pending_count=state.pending_count-1
+                                        if (status=="translated" or status=="translated_rich") and source==record.source
+                                            and type(text)=="string" and #text>0 and #text<=64000 and valid(record) then
+                                            record.translation=status=="translated_rich" and (native("namedlinks",text) or text) or (text:gsub("<","‹"):gsub(">","›"))
+                                            dirty(record)
+                                        elseif status=="error" and source==record.source then
+                                            failed(record,text,provider)
+                                        end
                                     end
                                 end
                                 for _,view in pairs(state.views) do flush(view) end

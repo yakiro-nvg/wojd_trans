@@ -2,8 +2,16 @@ WOJD VIỆT HÓA
 
 VI_PATCH.zip chứa hai lựa chọn: Đầy đủ dùng DLL và Legacy không nạp DLL.
 VI_LEGACY.zip là gói riêng hoàn toàn không chứa DLL. Cả hai giữ bản dịch
-locres/FormatString, font và sửa giao diện; Legacy dịch được ít nội dung
-hơn, không có dịch chat tự động. Không cài kèm LIM/QFONT của bản cũ.
+locres/FormatString, font, sửa giao diện và bản đồ thế giới;
+Legacy dịch được ít nội dung hơn, không có dịch chat tự động. Không cài kèm
+LIM/QFONT của bản cũ.
+
+GÓI HÌNH ẢNH HD TÙY CHỌN (VI_CONTENT_HD.zip — tải một lần):
+Dịch phần chữ nằm trực tiếp trên hình ảnh trong game: màn hình chờ, biển hiệu
+và câu đối trong thế giới, sách và cuộn chữ lúc tạo nhân vật, bản đồ khi phóng
+sát, video mở đầu và phụ đề video đăng nhập. Cài sau gói chính; khi cập nhật
+VI_PATCH.zip / VI_LEGACY.zip bản mới không cần tải hay cài lại:
+https://github.com/yakiro-nvg/wojd_trans/releases/tag/content-hd-latest
 
 Font Việt hóa giảm chung khoảng 12,5% so với bản trước, gồm chữ Việt,
 tên Hán–Việt và font convert Legacy. Giữ nét chữ và bảng phiên âm.

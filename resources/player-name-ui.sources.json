@@ -2,8 +2,8 @@
   "format_version": 1,
   "path": "ZhuxianClient/gamedata/client/CustomUIConfig/XingMingBan.json",
   "source_pak": "ClientGameData.pak",
-  "source_sha256": "4ce57d9b5ea32eff067fd656eeb1995a36d3200d5655454a03c8c36db8da82dc",
-  "source_bytes": 140161,
+  "source_sha256": "d6ab81117d6a0c3bbc1db607f06f911e4238962fa43a00f1a3d8647f292e6205",
+  "source_bytes": 143498,
   "source_font": "/Game/UI/UI_Texture/UI_ziti/FZShengSKSJW_Zhong_Font.FZShengSKSJW_Zhong_Font",
   "name_font": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font.WOJD_HV_PlayerName_Font",
   "widgets": [

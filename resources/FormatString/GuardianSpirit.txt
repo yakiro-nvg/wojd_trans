@@ -1,3 +1,19 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:033808e9444d1e1752ce9552021b10cceb00159c8bb1cebcbb612097099fcc1d
-size 612
+MaxLevel = 已开放至最高等级
+ToEnable = 上阵守护
+ToDisable = ？？守护
+Exp = {0}经验
+LevelTask = {0}级任务
+Count = 可用{0}
+Locked = 该守护灵槽位暂未解锁
+LevelEffect = 进场守护灵所带的最高等级被动技能层数增加
+BondName = （{0} {1}）
+Batch = 抽取{0}次
+NotEnoughItem = {0}不足
+Cooldown = 冷却时间{0}秒
+CriticalChance = {0:d}％
+CriticalDamage = {0:f2}
+EnergyCost = 消耗能量{0}点
+DrawSeqNum = 第{0}次
+Refresh = 守护灵和{0}刷新时间
+TimeFormatString = BM%d天%h小时
+FreeUseChance = {0}%概率上阵不消耗使用次数

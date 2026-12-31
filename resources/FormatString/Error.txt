@@ -1,3 +1,8 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:78daff0acf9efe24b3c9086b17d0d6216d51db591778099bb30d5d0f9af83f9c
-size 187
+1 = 未知门派名称
+2 = 没有配默认区块
+3 = 未知服务器
+4 = 无名怪{0}
+5 = 无名类型{0}-{1}
+6 = {0}技能
+7 = 解除交互
+8 = {0}路径下找不到对应资源

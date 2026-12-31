@@ -1,3 +1,24 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:1d80a62feb9400410ae663fb7014cfc1c0dfa3b6c3241eaaf9d61729dff64a7d
-size 1336
+1 = 高级祈福概率随着本周祈福次数提升\n1~5次	70%	29%	1%\n6~10次	60%	35%	5%\n11~20次	50%	40%	10%\n21~30次	35%	50%	15%\n31~40次	20%	55%	25%\n41~50次	5%	60%	35%\n51~60次	2%	48%	50%\n＞60次	1%	34%	65%\n\n可能出现的祈福类别内容如下：\n核心属性	1200-4800\n会心 800-3200\n调息 800-3200\n专精 800-3200\n元御 800-3200\n征战增伤 1.25%-5%\n征战减伤 1.25%-5%\n火灵蕴增强 2.5%-10%\n冰灵蕴增强 2.5%-10%\n木灵蕴增强 2.5%-10%\n雷灵蕴增强 2.5%-10%\n火灵蕴抵抗 2.5%-10%\n冰灵蕴抵抗 2.5%-10%\n木灵蕴抵抗 2.5%-10%\n雷灵蕴抵抗 2.5%-10%\n
+2 = 祈福时长：每次祈福后赠送的免费时长，不可用于方案效果\n续愿时长：使用续愿道具获得的时长，可用于方案效果
+Amplify = {0}·增幅{1}%
+NoAmplify = 无增幅
+SeasonScaleTips = 往期赛季珍藏属性缩减至{0}%
+TimeFormatString = B%d天%h:%m:%s
+QuitCheck = 存在未替换记录，关闭界面会清除记录，是否关闭
+RerollCheck1 = 当前存在1个天级祈福效果，再次祈福将消失
+RerollCheck2 = 当前存在2个天级祈福效果，再次祈福将消失
+RerollCheck3 = 当前存在3个天级祈福效果，再次祈福将消失
+DisableRerollCheck = 本次登录不再提示
+ReplaceCheck = 确认替换祈福吗？
+SaveSolutionCheck = 使用保存的方案只消耗续愿时长，无法使用祈福时长。\n是否消耗(##Color:O)【{0}】*1(##Color:Default) 保存方案
+ApplySolutionCheck = 若当前祈福效果未保存使用方案后将消失
+EmoteSelectionLimit = 最多可选择{0}个珍藏用于休闲动作展示。
+EmoteSelectionEmpty = 未选择
+EmoteSelectionSummary = {0} 等{1}个
+BuffDesc = {0}\n（竞技场景下不生效）
+General = 通用
+Core = 核心
+Extra = 额外属性
+Spirit = 灵蕴
+Save = 保存
+Replace = 替换

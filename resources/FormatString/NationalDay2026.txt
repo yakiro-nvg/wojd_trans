@@ -1,3 +1,5 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:11a5b0ca46d8f0c9ac07b3bb4dc48400a7afa0b9c27b59f27de617ad73f44476
-size 201
+TravelGo = 前往游历
+TravelDone = 当日已完成
+TreasureMapClaimSuccess = 领取成功
+MoonFestivalNoTalisman = 当前未携带寻珍罗盘
+MoonFestivalMakeSuccess = 制作成功，获得{0}

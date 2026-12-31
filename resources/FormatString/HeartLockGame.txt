@@ -1,3 +1,6 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:3ec506c594c831c0cf4b9d1e1d0780c3ffe7a5fe610f44524d99f1b2a7e448a9
-size 231
+1 = 心之锁
+2 = 按照从左到右的顺序，依次按下正确的按键
+3 = 按键间隔时间过长，按错按键都会导致失败
+4 = ·成功解锁
+5 = 未能成功斩断锁链，请重新来过
+6 = 确认退出玩法

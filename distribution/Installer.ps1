@@ -118,7 +118,7 @@ function Write-New([string]$Path,[byte[]]$Bytes) {
 }
 function Write-Journal($Journal,[string]$Directory) {
     $path=Under $Directory 'journal.json'
-    $temp=Under $Directory ('journal-'+[Guid]::NewGuid().ToString('N')+'.tmp')
+    $temp=Under $Directory ('j-'+[Guid]::NewGuid().ToString('N').Substring(0,8)+'.tmp')
     Write-New $temp (Json-Bytes $Journal)
     if(Test-Path -LiteralPath $path){$null=Plain-Existing $path $false;[IO.File]::Replace($temp,$path,[NullString]::Value)}else{[IO.File]::Move($temp,$path)}
 }
@@ -315,7 +315,7 @@ function Publish([string]$Source,[string]$Destination,$Before,$After,[string]$To
     $null=Expect $Source $After
     $null=Expect $Destination $Before
     $parent=[IO.Path]::GetDirectoryName($Destination);$null=Plain-Existing $parent $true
-    $temp=Under $parent ('.wojd-rc-'+$Token+'-'+[Guid]::NewGuid().ToString('N')+'.tmp')
+    $temp=Under $parent ('.wrc-'+[Guid]::NewGuid().ToString('N').Substring(0,8)+'.tmp')
     [IO.File]::Copy($Source,$temp,$false);$null=Expect $temp $After
     Closed;$null=Expect $Destination $Before
     if($Before.exists){[IO.File]::Replace($temp,$Destination,[NullString]::Value)}else{[IO.File]::Move($temp,$Destination)}
@@ -325,7 +325,7 @@ function Remove-Owned([string]$Path,$Before,[string]$Directory,[int]$Ordinal) {
     $null=Expect $Path $Before
     if(-not $Before.exists){return}
     Closed
-    $removed=Under $Directory ('removed-'+$Ordinal+'-'+[Guid]::NewGuid().ToString('N')+'.bin')
+    $removed=Under $Directory ('rm-'+$Ordinal+'-'+[Guid]::NewGuid().ToString('N').Substring(0,8)+'.bin')
     [IO.File]::Move($Path,$removed);$null=Expect $removed $Before
 }
 function Restore-Journal($Journal,[string]$Directory) {
@@ -448,12 +448,16 @@ try{
         $null=Plain-Existing $directory $true
         $journal=Read-Json (Under $directory 'journal.json')
         Restore-Journal $journal $directory
+        $looseScript=Join-Path $script:PackageRoot 'Apply-LooseArtwork.ps1'
+        if(Test-Path -LiteralPath $looseScript){& $looseScript -Action Rollback -GameClientDir $script:Game.client -PackageRoot $script:PackageRoot}
         Write-Output "Da khoi phuc giao dich: $TransactionId"
     }else{
         Check-Pending
         $installation=Read-Installation
         if($Action -eq 'Verify'){
             Require ($installation.kind -cne 'FRESH') 'Chua co ban Viet hoa duoc quan ly.'
+            $looseScript=Join-Path $script:PackageRoot 'Apply-LooseArtwork.ps1'
+            if(Test-Path -LiteralPath $looseScript){& $looseScript -Action Verify -GameClientDir $script:Game.client -PackageRoot $script:PackageRoot}
             Write-Output "Da kiem tra file cai dat: $($installation.kind)."
         }else{
             Require ($Action -eq 'Install' -or $installation.kind -cne 'FRESH') 'Chua co ban Viet hoa de go.'
@@ -476,6 +480,8 @@ try{
             foreach($name in $JournalTargets){$null=Expect (Target $name) $before[$name]}
             Run-Transaction $installation $before
             if($Action -eq 'Install'){
+                $looseScript=Join-Path $script:PackageRoot 'Apply-LooseArtwork.ps1'
+                if(Test-Path -LiteralPath $looseScript){& $looseScript -Action Install -GameClientDir $script:Game.client -PackageRoot $script:PackageRoot}
                 if($script:SelectedProfile -ceq 'legacy'){Write-Output 'Da cai Legacy: chi PAK, khong nap DLL Viet hoa; dich chat khong hoat dong.'}
                 else{Write-Output 'Da cai ban day du. Neu game bao da cap nhat dia chi, thoat game roi mo lai.'}
                 Write-Output 'Mo game bang launcher nhu thuong le.'
@@ -487,7 +493,11 @@ try{
                     try{& $setup -GameRoot $script:Game.client}
                     catch{Write-Warning 'Ban Viet hoa da cai thanh cong. Thiet lap chat chua hoan tat; chay chat-settings.bat de chon lai.'}
                 }
-            }else{Write-Output 'Da go file Viet hoa. Cache, cai dat, log va lich su giao dich duoc giu lai.'}
+            }else{
+                $looseScript=Join-Path $script:PackageRoot 'Apply-LooseArtwork.ps1'
+                if(Test-Path -LiteralPath $looseScript){& $looseScript -Action Uninstall -GameClientDir $script:Game.client -PackageRoot $script:PackageRoot}
+                Write-Output 'Da go file Viet hoa. Cache, cai dat, log va lich su giao dich duoc giu lai.'
+            }
         }
     }
 }catch{

@@ -13,11 +13,12 @@
 *.bat text eol=crlf
 *.cmd text eol=crlf
 assets/** -text
-translations/*.ndjson filter=lfs diff=lfs merge=lfs -text
-translations/**/*.ndjson filter=lfs diff=lfs merge=lfs -text
-resources/FormatString/** filter=lfs diff=lfs merge=lfs -text
-resources/locres/*.ndjson filter=lfs diff=lfs merge=lfs -text
-resources/legacy-locres/*.ndjson filter=lfs diff=lfs merge=lfs -text
-assets/**/*.ufont filter=lfs diff=lfs merge=lfs -text
+translations/*.ndjson -text
+translations/**/*.ndjson -text
+resources/FormatString/** -text
+resources/locres/*.ndjson -text
+resources/legacy-locres/*.ndjson -text
+resources/ndjson-shards/**/*.ndjson -text
+assets/**/*.ufont -text
 resources/player-name-*.ndjson -text
 resources/hanviet-sources/** -text

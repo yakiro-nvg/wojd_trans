@@ -1,0 +1,6231 @@
+{
+  "format_version": 1,
+  "policy": "font-bindings-and-scalar-uexp-only",
+  "base_allowed_uassets": [
+    "ZhuxianClient/Content/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName.uasset",
+    "ZhuxianClient/Content/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName.uexp",
+    "ZhuxianClient/Content/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font.uasset",
+    "ZhuxianClient/Content/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font.uexp"
+  ],
+  "patches": [
+    {
+      "rel_path": "UI_TiShi/WB_Tips_Buff_new",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Txt_BuffSource_name"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_TiShi/WB_Tips_Buff_new",
+      "source_uasset_bytes": 14513,
+      "source_uasset_sha256": "14e5c1cd7f7cbad7d58f3475e86a3d7161ed06155a608669ca32a6cd4d03855d",
+      "source_uexp_bytes": 17063,
+      "source_uexp_sha256": "4759783f19610aa970ac1dfaf2c42d17dcc4362e828b5d14a1b9836438957370",
+      "output_uasset_bytes": 14669,
+      "output_uasset_sha256": "b3769da0bd3a54c07bc2465d855c961a3bf785f43cb55131494cd6991123ee8d",
+      "output_uexp_bytes": 17063,
+      "output_uexp_sha256": "8589681f4a4f670e3325f9c068a481a3e7f1eaf6255ce5ba14f00baec9c6f2e9",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -27
+      ],
+      "bound_font_ref": -52,
+      "changes": [
+        {
+          "widget": "Txt_BuffSource_name",
+          "export_index": 55,
+          "source_font_ref": -27,
+          "bound_font_ref": -52,
+          "property_offset": 13205,
+          "dependency_offsets": [
+            14137
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_ZuDui/WB_TeamMember_Item",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Txt_Name",
+        "Txt_ResurrectName"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_ZuDui/WB_TeamMember_Item",
+      "source_uasset_bytes": 45626,
+      "source_uasset_sha256": "77ce0bbf259c6e7db381009d5918661698f8313e173936bba226bfb79d9b22a3",
+      "source_uexp_bytes": 130884,
+      "source_uexp_sha256": "129da4c05470be6415f24ea487d2bc3ab8684f4b727a5fd3f9caa699626e27c7",
+      "output_uasset_bytes": 45782,
+      "output_uasset_sha256": "378936402ea493f26bfa8847a005f8e0ab1535f4370f99212645e34cb7696564",
+      "output_uexp_bytes": 130884,
+      "output_uexp_sha256": "80240a214b20f81a4f7548bb00fd4e274a5c2abc4aa7c27cb413755c0fb4a2f5",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -59
+      ],
+      "bound_font_ref": -182,
+      "changes": [
+        {
+          "widget": "Txt_Name",
+          "export_index": 137,
+          "source_font_ref": -59,
+          "bound_font_ref": -182,
+          "property_offset": 68610,
+          "dependency_offsets": [
+            44542
+          ]
+        },
+        {
+          "widget": "Txt_ResurrectName",
+          "export_index": 140,
+          "source_font_ref": -59,
+          "bound_font_ref": -182,
+          "property_offset": 70571,
+          "dependency_offsets": [
+            44602
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_ZuDui/UI_TuanDui/WB_TuanDuiPlayer_Item",
+      "pak_uasset": "pakchunk16-Windows_0_P.pak",
+      "pak_uexp": "pakchunk16-Windows_0_P.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Txt_Name",
+        "Txt_ResurrectName"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_ZuDui/UI_TuanDui/WB_TuanDuiPlayer_Item",
+      "source_uasset_bytes": 54518,
+      "source_uasset_sha256": "d3409fefbea4f5a8558ea1743af1cd1e26669f309e8f9c31ae062548dcd192ed",
+      "source_uexp_bytes": 163447,
+      "source_uexp_sha256": "be14e2bf26113cd72239dd566ccb3a2f8a9aadcb2028097b8bf1a51d4b0ff09d",
+      "output_uasset_bytes": 54674,
+      "output_uasset_sha256": "9fbe1d42357f225af1d30104ce2b5250a33afd3b599587df69b25243d2ec3ea4",
+      "output_uexp_bytes": 163447,
+      "output_uexp_sha256": "c2780dd5cecea31e33bf3eec7ff6d621e096e73a24d62b7e7c1cd1e6f7915493",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -64
+      ],
+      "bound_font_ref": -224,
+      "changes": [
+        {
+          "widget": "Txt_Name",
+          "export_index": 178,
+          "source_font_ref": -64,
+          "bound_font_ref": -224,
+          "property_offset": 86803,
+          "dependency_offsets": [
+            53378
+          ]
+        },
+        {
+          "widget": "Txt_ResurrectName",
+          "export_index": 179,
+          "source_font_ref": -64,
+          "bound_font_ref": -224,
+          "property_offset": 87670,
+          "dependency_offsets": [
+            53398
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_ActorAttached/WB_TargetInfo3D",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows_0_P.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Txt_Faction",
+        "Txt_TgtName"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_ActorAttached/WB_TargetInfo3D",
+      "source_uasset_bytes": 69383,
+      "source_uasset_sha256": "e331ed7c257e7a48758a85b20586e03284df615542d2fb1d7df0660007c6f119",
+      "source_uexp_bytes": 153877,
+      "source_uexp_sha256": "484fc29ac4d017f830fd90e7bd74040ffd55a5dbcd7810f0d4e123d75a0c7c21",
+      "output_uasset_bytes": 69539,
+      "output_uasset_sha256": "d1a70684e68ba5f77b399b873d1fc5051f72b5a02fc0f4284fe3f00052f4e085",
+      "output_uexp_bytes": 153877,
+      "output_uexp_sha256": "3f26da915c7f7ea477eea729fcb09569e605c701c708b2f81f8c83774d014d17",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -55
+      ],
+      "bound_font_ref": -209,
+      "changes": [
+        {
+          "widget": "Txt_Faction",
+          "export_index": 261,
+          "source_font_ref": -55,
+          "bound_font_ref": -209,
+          "property_offset": 88872,
+          "dependency_offsets": [
+            68035
+          ]
+        },
+        {
+          "widget": "Txt_TgtName",
+          "export_index": 265,
+          "source_font_ref": -55,
+          "bound_font_ref": -209,
+          "property_offset": 91522,
+          "dependency_offsets": [
+            68115
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_Character/WB_CharacterMain",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Txt_Name",
+        "Txt_Faction"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_Character/WB_CharacterMain",
+      "source_uasset_bytes": 176340,
+      "source_uasset_sha256": "0218dc75635aff324e0719508408f48f0043b378fe24fc5f945a2166dc565e18",
+      "source_uexp_bytes": 353458,
+      "source_uexp_sha256": "59a237cc0dfaa24043dc691f5b8ce39a760ebaf1d14d25c49fedee53ef2f11be",
+      "output_uasset_bytes": 176496,
+      "output_uasset_sha256": "f9de4da1568e8e9a43ab659f17d03c2a41457b368530f2534062bb7df0ef10b4",
+      "output_uexp_bytes": 353458,
+      "output_uexp_sha256": "64e4600a819701402f65dd771234968f159870fb39356e1edce8a1cfe5d214dd",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -73
+      ],
+      "bound_font_ref": -292,
+      "changes": [
+        {
+          "widget": "Txt_Name",
+          "export_index": 741,
+          "source_font_ref": -73,
+          "bound_font_ref": -292,
+          "property_offset": 264301,
+          "dependency_offsets": [
+            168712
+          ]
+        },
+        {
+          "widget": "Txt_Faction",
+          "export_index": 731,
+          "source_font_ref": -73,
+          "bound_font_ref": -292,
+          "property_offset": 259775,
+          "dependency_offsets": [
+            168512
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_MainMenu/WB_LimitedTimeEventMenu_Item",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows_0_P.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "item_wrap_cell": true,
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_MainMenu/WB_LimitedTimeEventMenu_Item",
+      "source_uasset_bytes": 26256,
+      "source_uasset_sha256": "37edddf4cdd685ab13d76ae26f2dcf05ef35aa46da871c1a323d87fafece7dd7",
+      "source_uexp_bytes": 54240,
+      "source_uexp_sha256": "9a560cc90023e214426c3a89c077867e4aa5038f00f7c19661d715906b72aa91",
+      "output_uasset_bytes": 26256,
+      "output_uasset_sha256": "2502625691a7de8c9fa968af0f9d852e6bbdd85f39fbff3f4d167cc62a4fb5d8",
+      "output_uexp_bytes": 54365,
+      "output_uexp_sha256": "04e5c4a7e57ec3bed71f8b20ecbab1983fd75daa9b96abdc029051ea9422bc9f",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [],
+      "ordered_splice_exports": [
+        15,
+        17,
+        83,
+        85,
+        87
+      ],
+      "payload_delta": 125
+    },
+    {
+      "rel_path": "UI_ZhanDou/WB_ExpBar",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Txt_Name",
+        "Txt_ServerName"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_ZhanDou/WB_ExpBar",
+      "source_uasset_bytes": 20226,
+      "source_uasset_sha256": "00ba626d15906ebe40bc0957e6814c8449e1719bef398bf17960eaf72e447351",
+      "source_uexp_bytes": 27849,
+      "source_uexp_sha256": "c959f5ae57537c441fd28dc734ab9b84cb015fa98c88fd74a0a5fa2364a0ec0a",
+      "output_uasset_bytes": 20382,
+      "output_uasset_sha256": "1e3897afd52c3f9ae88e7405104ca111af87914d0e47951e300f1ae532a84096",
+      "output_uexp_bytes": 27849,
+      "output_uexp_sha256": "3c1418ef48525709c1e71d82852fb58c4b7a245a532c43b7105a4f5b1a089db2",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -35
+      ],
+      "bound_font_ref": -85,
+      "changes": [
+        {
+          "widget": "Txt_Name",
+          "export_index": 83,
+          "source_font_ref": -35,
+          "bound_font_ref": -85,
+          "property_offset": 22085,
+          "dependency_offsets": [
+            19922
+          ]
+        },
+        {
+          "widget": "Txt_ServerName",
+          "export_index": 86,
+          "source_font_ref": -35,
+          "bound_font_ref": -85,
+          "property_offset": 23791,
+          "dependency_offsets": [
+            19982
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_ZhanDou/WB_TargetInfo",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows_0_P.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Txt_TgtName"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_ZhanDou/WB_TargetInfo",
+      "source_uasset_bytes": 46282,
+      "source_uasset_sha256": "65d1a133157530b46be7a24fccbe64fffc05401442648b678439c1aff945edcf",
+      "source_uexp_bytes": 72657,
+      "source_uexp_sha256": "2ec079ff3c9df4ecd1d652d35ab446e628ed6eb5e0b30beb33564b33c2070223",
+      "output_uasset_bytes": 46438,
+      "output_uasset_sha256": "fc78f46374d233a751d5188f31fb3084ff868980b676f2eebdc000332e2fe96a",
+      "output_uexp_bytes": 72657,
+      "output_uexp_sha256": "deab594d48782febb5c2448ad71e7e312cc741243fce08f1ad241fe09132234c",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -57
+      ],
+      "bound_font_ref": -168,
+      "changes": [
+        {
+          "widget": "Txt_TgtName",
+          "export_index": 179,
+          "source_font_ref": -57,
+          "bound_font_ref": -168,
+          "property_offset": 55852,
+          "dependency_offsets": [
+            45426
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_ZhanDou/WB_SecondTarget",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Txt_TgtName"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_ZhanDou/WB_SecondTarget",
+      "source_uasset_bytes": 21436,
+      "source_uasset_sha256": "ccfdbbd95691938320d4a216e1b16c4d27f95da05bbe8b36377c75a315089265",
+      "source_uexp_bytes": 33503,
+      "source_uexp_sha256": "97b8ce18e373ce46571faabfa5e53a9e8e47f9cd9b790c60e6df46a16b4b653d",
+      "output_uasset_bytes": 21592,
+      "output_uasset_sha256": "427d3c4a5046ba6f51aeb5001d5fc0c0ac0ce877fde28da9da5d47ea7b5f3ded",
+      "output_uexp_bytes": 33503,
+      "output_uexp_sha256": "721531823ae6fe03ccb94c5b9ae77e0c7f622c1a39a74f9f275d395419205887",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -32
+      ],
+      "bound_font_ref": -95,
+      "changes": [
+        {
+          "widget": "Txt_TgtName",
+          "export_index": 76,
+          "source_font_ref": -32,
+          "bound_font_ref": -95,
+          "property_offset": 18576,
+          "dependency_offsets": [
+            21072
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_ZhanDou/WB_LockTargetInfo",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Txt_TgtName"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_ZhanDou/WB_LockTargetInfo",
+      "source_uasset_bytes": 37220,
+      "source_uasset_sha256": "03547835561d1657970bfdafa00f1bce390462200387ba9fd22252a32c8fd866",
+      "source_uexp_bytes": 50130,
+      "source_uexp_sha256": "4360c6df017b61734adc47042205080ecb34c7285503609615c7de205b7c00ca",
+      "output_uasset_bytes": 37376,
+      "output_uasset_sha256": "6bd2108ab699181b2ea43c9c588c17f43a969990064ad1d67ec6040546aae43d",
+      "output_uexp_bytes": 50130,
+      "output_uexp_sha256": "deb180e2fe4009ec85dabe0e5ebbf6fcd59815a4831d500d69959a793971f9c3",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -48
+      ],
+      "bound_font_ref": -131,
+      "changes": [
+        {
+          "widget": "Txt_TgtName",
+          "export_index": 154,
+          "source_font_ref": -48,
+          "bound_font_ref": -131,
+          "property_offset": 37078,
+          "dependency_offsets": [
+            36504
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_Explore/WB_ExploreHandbook",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows_0_P.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "extra_names": [
+        "ETextWrappingPolicy::DefaultWrapping"
+      ],
+      "scalar_edits": [
+        {
+          "export": "Border_BJY_Keyword",
+          "export_index": 20,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            28.0,
+            60.0
+          ],
+          "value": [
+            76.0,
+            60.0
+          ]
+        },
+        {
+          "export": "Border_BJY_Title",
+          "export_index": 21,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            40.0,
+            160.0
+          ],
+          "value": [
+            108.0,
+            160.0
+          ]
+        },
+        {
+          "export": "Border_HYX_Keyword",
+          "export_index": 22,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            28.0,
+            66.0
+          ],
+          "value": [
+            76.0,
+            66.0
+          ]
+        },
+        {
+          "export": "Border_HYX_Title",
+          "export_index": 23,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            40.0,
+            160.0
+          ],
+          "value": [
+            108.0,
+            160.0
+          ]
+        },
+        {
+          "export": "Border_JNWW_Keyword",
+          "export_index": 24,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            28.0,
+            66.0
+          ],
+          "value": [
+            76.0,
+            66.0
+          ]
+        },
+        {
+          "export": "Border_JNWW_Title",
+          "export_index": 25,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            40.0,
+            160.0
+          ],
+          "value": [
+            108.0,
+            160.0
+          ]
+        },
+        {
+          "export": "Border_TYXF_Keyword",
+          "export_index": 26,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            28.0,
+            66.0
+          ],
+          "value": [
+            76.0,
+            66.0
+          ]
+        },
+        {
+          "export": "Border_TYXF_Title",
+          "export_index": 27,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            40.0,
+            160.0
+          ],
+          "value": [
+            108.0,
+            160.0
+          ]
+        },
+        {
+          "export": "Border_XSDQ_Keyword",
+          "export_index": 28,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            28.0,
+            66.0
+          ],
+          "value": [
+            76.0,
+            66.0
+          ]
+        },
+        {
+          "export": "Border_XSDQ_Title",
+          "export_index": 29,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            40.0,
+            160.0
+          ],
+          "value": [
+            108.0,
+            160.0
+          ]
+        },
+        {
+          "export": "Border_YRL_Keyword",
+          "export_index": 30,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            28.0,
+            66.0
+          ],
+          "value": [
+            76.0,
+            66.0
+          ]
+        },
+        {
+          "export": "Border_YRL_Title",
+          "export_index": 31,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            40.0,
+            160.0
+          ],
+          "value": [
+            108.0,
+            160.0
+          ]
+        },
+        {
+          "export": "Border_ZSBT_Keyword",
+          "export_index": 32,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            28.0,
+            66.0
+          ],
+          "value": [
+            76.0,
+            66.0
+          ]
+        },
+        {
+          "export": "Border_ZSBT_Title",
+          "export_index": 33,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            40.0,
+            160.0
+          ],
+          "value": [
+            108.0,
+            160.0
+          ]
+        },
+        {
+          "export": "HorizontalBoxSlot_2",
+          "export_index": 233,
+          "property": "Left",
+          "kind": "float",
+          "expected": -30.0,
+          "value": 0.0
+        },
+        {
+          "export": "HorizontalBoxSlot_2",
+          "export_index": 233,
+          "property": "Top",
+          "kind": "float",
+          "expected": -35.0,
+          "value": 0.0
+        },
+        {
+          "export": "HorizontalBoxSlot_3",
+          "export_index": 234,
+          "property": "Top",
+          "kind": "float",
+          "expected": -18.0,
+          "value": 0.0
+        },
+        {
+          "export": "HorizontalBoxSlot_2",
+          "export_index": 236,
+          "property": "Left",
+          "kind": "float",
+          "expected": -30.0,
+          "value": 0.0
+        },
+        {
+          "export": "HorizontalBoxSlot_3",
+          "export_index": 237,
+          "property": "Top",
+          "kind": "float",
+          "expected": 52.0,
+          "value": 180.0
+        },
+        {
+          "export": "HorizontalBoxSlot_2",
+          "export_index": 239,
+          "property": "Left",
+          "kind": "float",
+          "expected": -78.0,
+          "value": 0.0
+        },
+        {
+          "export": "HorizontalBoxSlot_2",
+          "export_index": 239,
+          "property": "Top",
+          "kind": "float",
+          "expected": -33.0,
+          "value": 0.0
+        },
+        {
+          "export": "HorizontalBoxSlot_3",
+          "export_index": 240,
+          "property": "Top",
+          "kind": "float",
+          "expected": -23.0,
+          "value": 0.0
+        },
+        {
+          "export": "HorizontalBoxSlot_0",
+          "export_index": 241,
+          "property": "Right",
+          "kind": "float",
+          "expected": -168.0,
+          "value": 0.0
+        },
+        {
+          "export": "HorizontalBoxSlot_1",
+          "export_index": 244,
+          "property": "Left",
+          "kind": "float",
+          "expected": -12.0,
+          "value": 0.0
+        },
+        {
+          "export": "HorizontalBoxSlot_1",
+          "export_index": 248,
+          "property": "Left",
+          "kind": "float",
+          "expected": -25.0,
+          "value": 0.0
+        },
+        {
+          "export": "HorizontalBoxSlot_1",
+          "export_index": 248,
+          "property": "Bottom",
+          "kind": "float",
+          "expected": -72.0,
+          "value": 0.0
+        },
+        {
+          "export": "SizeBox_18",
+          "export_index": 891,
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 44.0,
+          "value": 112.0
+        },
+        {
+          "export": "SizeBox_19",
+          "export_index": 892,
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 32.0,
+          "value": 80.0
+        },
+        {
+          "export": "SizeBox_20",
+          "export_index": 894,
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 44.0,
+          "value": 112.0
+        },
+        {
+          "export": "SizeBox_21",
+          "export_index": 895,
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 32.0,
+          "value": 80.0
+        },
+        {
+          "export": "SizeBox_24",
+          "export_index": 897,
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 44.0,
+          "value": 112.0
+        },
+        {
+          "export": "SizeBox_25",
+          "export_index": 898,
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 32.0,
+          "value": 80.0
+        },
+        {
+          "export": "SizeBox_28",
+          "export_index": 901,
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 44.0,
+          "value": 112.0
+        },
+        {
+          "export": "SizeBox_29",
+          "export_index": 902,
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 32.0,
+          "value": 80.0
+        },
+        {
+          "export": "SizeBox_32",
+          "export_index": 906,
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 44.0,
+          "value": 112.0
+        },
+        {
+          "export": "SizeBox_33",
+          "export_index": 907,
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 32.0,
+          "value": 80.0
+        },
+        {
+          "export": "SizeBox_36",
+          "export_index": 910,
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 44.0,
+          "value": 112.0
+        },
+        {
+          "export": "SizeBox_37",
+          "export_index": 911,
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 32.0,
+          "value": 80.0
+        },
+        {
+          "export": "SizeBox_40",
+          "export_index": 913,
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 44.0,
+          "value": 112.0
+        },
+        {
+          "export": "SizeBox_41",
+          "export_index": 914,
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 32.0,
+          "value": 80.0
+        },
+        {
+          "export": "Text_Level",
+          "export_index": 988,
+          "property": "Size",
+          "kind": "int",
+          "expected": 26,
+          "value": 16
+        },
+        {
+          "export": "Txt_Sublevel",
+          "export_index": 1030,
+          "property": "Size",
+          "kind": "int",
+          "expected": 12,
+          "value": 10
+        },
+        {
+          "export": "TextBlock_10",
+          "export_index": 991,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "enum_type": "ETextWrappingPolicy",
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping"
+        },
+        {
+          "export": "TextBlock_11",
+          "export_index": 992,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "enum_type": "ETextWrappingPolicy",
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping"
+        },
+        {
+          "export": "TextBlock_14",
+          "export_index": 995,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "enum_type": "ETextWrappingPolicy",
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping"
+        },
+        {
+          "export": "TextBlock_15",
+          "export_index": 996,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "enum_type": "ETextWrappingPolicy",
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping"
+        },
+        {
+          "export": "TextBlock_18",
+          "export_index": 1000,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "enum_type": "ETextWrappingPolicy",
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping"
+        },
+        {
+          "export": "TextBlock_19",
+          "export_index": 1001,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "enum_type": "ETextWrappingPolicy",
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping"
+        },
+        {
+          "export": "TextBlock_22",
+          "export_index": 1002,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "enum_type": "ETextWrappingPolicy",
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping"
+        },
+        {
+          "export": "TextBlock_23",
+          "export_index": 1003,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "enum_type": "ETextWrappingPolicy",
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping"
+        },
+        {
+          "export": "TextBlock_26",
+          "export_index": 1004,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "enum_type": "ETextWrappingPolicy",
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping"
+        },
+        {
+          "export": "TextBlock_27",
+          "export_index": 1005,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "enum_type": "ETextWrappingPolicy",
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping"
+        },
+        {
+          "export": "TextBlock_30",
+          "export_index": 1007,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "enum_type": "ETextWrappingPolicy",
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping"
+        },
+        {
+          "export": "TextBlock_31",
+          "export_index": 1008,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "enum_type": "ETextWrappingPolicy",
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping"
+        },
+        {
+          "export": "TextBlock_410",
+          "export_index": 1009,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "enum_type": "ETextWrappingPolicy",
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping"
+        },
+        {
+          "export": "TextBlock_547",
+          "export_index": 1012,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "enum_type": "ETextWrappingPolicy",
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping"
+        },
+        {
+          "export": "VerticalBoxSlot_1",
+          "export_index": 1059,
+          "property": "Top",
+          "kind": "float",
+          "expected": -37.0,
+          "value": 0.0
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_Explore/WB_ExploreHandbook",
+      "source_uasset_bytes": 198718,
+      "source_uasset_sha256": "f708b247149a910dfa1d65a5413efe52bc0f653ce156acba60eeef4f4dd4da83",
+      "source_uexp_bytes": 527877,
+      "source_uexp_sha256": "a36163521295bc2d01a197c4e29d910b36d11e207d110f07ea2480f306af668e",
+      "output_uasset_bytes": 198763,
+      "output_uasset_sha256": "db0fe05baa358d1568b5dac01b3ec1305f9ee0b8bf1c05574a61d32f468a4d3c",
+      "output_uexp_bytes": 527877,
+      "output_uexp_sha256": "a0d3f56b5a985d4d456641d9c75e121f9e5fcbcd5fe0cdf1f88eba1de49934d0",
+      "header_delta": 45,
+      "added_names": 1,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "Border_BJY_Keyword",
+          "export_index": 20,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 6695,
+          "expected": [
+            28.0,
+            60.0
+          ],
+          "value": [
+            76.0,
+            60.0
+          ]
+        },
+        {
+          "export": "Border_BJY_Title",
+          "export_index": 21,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 7293,
+          "expected": [
+            40.0,
+            160.0
+          ],
+          "value": [
+            108.0,
+            160.0
+          ]
+        },
+        {
+          "export": "Border_HYX_Keyword",
+          "export_index": 22,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 7845,
+          "expected": [
+            28.0,
+            66.0
+          ],
+          "value": [
+            76.0,
+            66.0
+          ]
+        },
+        {
+          "export": "Border_HYX_Title",
+          "export_index": 23,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 8443,
+          "expected": [
+            40.0,
+            160.0
+          ],
+          "value": [
+            108.0,
+            160.0
+          ]
+        },
+        {
+          "export": "Border_JNWW_Keyword",
+          "export_index": 24,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 8995,
+          "expected": [
+            28.0,
+            66.0
+          ],
+          "value": [
+            76.0,
+            66.0
+          ]
+        },
+        {
+          "export": "Border_JNWW_Title",
+          "export_index": 25,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 9593,
+          "expected": [
+            40.0,
+            160.0
+          ],
+          "value": [
+            108.0,
+            160.0
+          ]
+        },
+        {
+          "export": "Border_TYXF_Keyword",
+          "export_index": 26,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 10145,
+          "expected": [
+            28.0,
+            66.0
+          ],
+          "value": [
+            76.0,
+            66.0
+          ]
+        },
+        {
+          "export": "Border_TYXF_Title",
+          "export_index": 27,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 10743,
+          "expected": [
+            40.0,
+            160.0
+          ],
+          "value": [
+            108.0,
+            160.0
+          ]
+        },
+        {
+          "export": "Border_XSDQ_Keyword",
+          "export_index": 28,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 11468,
+          "expected": [
+            28.0,
+            66.0
+          ],
+          "value": [
+            76.0,
+            66.0
+          ]
+        },
+        {
+          "export": "Border_XSDQ_Title",
+          "export_index": 29,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 12066,
+          "expected": [
+            40.0,
+            160.0
+          ],
+          "value": [
+            108.0,
+            160.0
+          ]
+        },
+        {
+          "export": "Border_YRL_Keyword",
+          "export_index": 30,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 12618,
+          "expected": [
+            28.0,
+            66.0
+          ],
+          "value": [
+            76.0,
+            66.0
+          ]
+        },
+        {
+          "export": "Border_YRL_Title",
+          "export_index": 31,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 13216,
+          "expected": [
+            40.0,
+            160.0
+          ],
+          "value": [
+            108.0,
+            160.0
+          ]
+        },
+        {
+          "export": "Border_ZSBT_Keyword",
+          "export_index": 32,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 13768,
+          "expected": [
+            28.0,
+            66.0
+          ],
+          "value": [
+            76.0,
+            66.0
+          ]
+        },
+        {
+          "export": "Border_ZSBT_Title",
+          "export_index": 33,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 14366,
+          "expected": [
+            40.0,
+            160.0
+          ],
+          "value": [
+            108.0,
+            160.0
+          ]
+        },
+        {
+          "export": "HorizontalBoxSlot_2",
+          "export_index": 233,
+          "property": "Left",
+          "kind": "float",
+          "value_offset": 93617,
+          "expected": -30.0,
+          "value": 0.0
+        },
+        {
+          "export": "HorizontalBoxSlot_2",
+          "export_index": 233,
+          "property": "Top",
+          "kind": "float",
+          "value_offset": 93646,
+          "expected": -35.0,
+          "value": 0.0
+        },
+        {
+          "export": "HorizontalBoxSlot_3",
+          "export_index": 234,
+          "property": "Top",
+          "kind": "float",
+          "value_offset": 93884,
+          "expected": -18.0,
+          "value": 0.0
+        },
+        {
+          "export": "HorizontalBoxSlot_2",
+          "export_index": 236,
+          "property": "Left",
+          "kind": "float",
+          "value_offset": 94389,
+          "expected": -30.0,
+          "value": 0.0
+        },
+        {
+          "export": "HorizontalBoxSlot_3",
+          "export_index": 237,
+          "property": "Top",
+          "kind": "float",
+          "value_offset": 94656,
+          "expected": 52.0,
+          "value": 180.0
+        },
+        {
+          "export": "HorizontalBoxSlot_2",
+          "export_index": 239,
+          "property": "Left",
+          "kind": "float",
+          "value_offset": 95132,
+          "expected": -78.0,
+          "value": 0.0
+        },
+        {
+          "export": "HorizontalBoxSlot_2",
+          "export_index": 239,
+          "property": "Top",
+          "kind": "float",
+          "value_offset": 95161,
+          "expected": -33.0,
+          "value": 0.0
+        },
+        {
+          "export": "HorizontalBoxSlot_3",
+          "export_index": 240,
+          "property": "Top",
+          "kind": "float",
+          "value_offset": 95399,
+          "expected": -23.0,
+          "value": 0.0
+        },
+        {
+          "export": "HorizontalBoxSlot_0",
+          "export_index": 241,
+          "property": "Right",
+          "kind": "float",
+          "value_offset": 95666,
+          "expected": -168.0,
+          "value": 0.0
+        },
+        {
+          "export": "HorizontalBoxSlot_1",
+          "export_index": 244,
+          "property": "Left",
+          "kind": "float",
+          "value_offset": 96294,
+          "expected": -12.0,
+          "value": 0.0
+        },
+        {
+          "export": "HorizontalBoxSlot_1",
+          "export_index": 248,
+          "property": "Left",
+          "kind": "float",
+          "value_offset": 97021,
+          "expected": -25.0,
+          "value": 0.0
+        },
+        {
+          "export": "HorizontalBoxSlot_1",
+          "export_index": 248,
+          "property": "Bottom",
+          "kind": "float",
+          "value_offset": 97050,
+          "expected": -72.0,
+          "value": 0.0
+        },
+        {
+          "export": "SizeBox_18",
+          "export_index": 891,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 445382,
+          "expected": 44.0,
+          "value": 112.0
+        },
+        {
+          "export": "SizeBox_19",
+          "export_index": 892,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 445639,
+          "expected": 32.0,
+          "value": 80.0
+        },
+        {
+          "export": "SizeBox_20",
+          "export_index": 894,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 446052,
+          "expected": 44.0,
+          "value": 112.0
+        },
+        {
+          "export": "SizeBox_21",
+          "export_index": 895,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 446309,
+          "expected": 32.0,
+          "value": 80.0
+        },
+        {
+          "export": "SizeBox_24",
+          "export_index": 897,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 446693,
+          "expected": 44.0,
+          "value": 112.0
+        },
+        {
+          "export": "SizeBox_25",
+          "export_index": 898,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 446950,
+          "expected": 32.0,
+          "value": 80.0
+        },
+        {
+          "export": "SizeBox_28",
+          "export_index": 901,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 447471,
+          "expected": 44.0,
+          "value": 112.0
+        },
+        {
+          "export": "SizeBox_29",
+          "export_index": 902,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 447728,
+          "expected": 32.0,
+          "value": 80.0
+        },
+        {
+          "export": "SizeBox_32",
+          "export_index": 906,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 448441,
+          "expected": 44.0,
+          "value": 112.0
+        },
+        {
+          "export": "SizeBox_33",
+          "export_index": 907,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 448698,
+          "expected": 32.0,
+          "value": 80.0
+        },
+        {
+          "export": "SizeBox_36",
+          "export_index": 910,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 449164,
+          "expected": 44.0,
+          "value": 112.0
+        },
+        {
+          "export": "SizeBox_37",
+          "export_index": 911,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 449421,
+          "expected": 32.0,
+          "value": 80.0
+        },
+        {
+          "export": "SizeBox_40",
+          "export_index": 913,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 449805,
+          "expected": 44.0,
+          "value": 112.0
+        },
+        {
+          "export": "SizeBox_41",
+          "export_index": 914,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 450062,
+          "expected": 32.0,
+          "value": 80.0
+        },
+        {
+          "export": "Text_Level",
+          "export_index": 988,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 458318,
+          "expected": 26,
+          "value": 16
+        },
+        {
+          "export": "Txt_Sublevel",
+          "export_index": 1030,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 476426,
+          "expected": 12,
+          "value": 10
+        },
+        {
+          "export": "TextBlock_10",
+          "export_index": 991,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "value_offset": 459618,
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping",
+          "enum_type": "ETextWrappingPolicy"
+        },
+        {
+          "export": "TextBlock_11",
+          "export_index": 992,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "value_offset": 460081,
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping",
+          "enum_type": "ETextWrappingPolicy"
+        },
+        {
+          "export": "TextBlock_14",
+          "export_index": 995,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "value_offset": 461559,
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping",
+          "enum_type": "ETextWrappingPolicy"
+        },
+        {
+          "export": "TextBlock_15",
+          "export_index": 996,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "value_offset": 462022,
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping",
+          "enum_type": "ETextWrappingPolicy"
+        },
+        {
+          "export": "TextBlock_18",
+          "export_index": 1000,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "value_offset": 463785,
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping",
+          "enum_type": "ETextWrappingPolicy"
+        },
+        {
+          "export": "TextBlock_19",
+          "export_index": 1001,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "value_offset": 464248,
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping",
+          "enum_type": "ETextWrappingPolicy"
+        },
+        {
+          "export": "TextBlock_22",
+          "export_index": 1002,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "value_offset": 464713,
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping",
+          "enum_type": "ETextWrappingPolicy"
+        },
+        {
+          "export": "TextBlock_23",
+          "export_index": 1003,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "value_offset": 465176,
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping",
+          "enum_type": "ETextWrappingPolicy"
+        },
+        {
+          "export": "TextBlock_26",
+          "export_index": 1004,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "value_offset": 465643,
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping",
+          "enum_type": "ETextWrappingPolicy"
+        },
+        {
+          "export": "TextBlock_27",
+          "export_index": 1005,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "value_offset": 466110,
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping",
+          "enum_type": "ETextWrappingPolicy"
+        },
+        {
+          "export": "TextBlock_30",
+          "export_index": 1007,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "value_offset": 466918,
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping",
+          "enum_type": "ETextWrappingPolicy"
+        },
+        {
+          "export": "TextBlock_31",
+          "export_index": 1008,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "value_offset": 467385,
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping",
+          "enum_type": "ETextWrappingPolicy"
+        },
+        {
+          "export": "TextBlock_410",
+          "export_index": 1009,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "value_offset": 467850,
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping",
+          "enum_type": "ETextWrappingPolicy"
+        },
+        {
+          "export": "TextBlock_547",
+          "export_index": 1012,
+          "property": "WrappingPolicy",
+          "kind": "enum",
+          "value_offset": 469003,
+          "expected": "ETextWrappingPolicy::AllowPerCharacterWrapping",
+          "value": "ETextWrappingPolicy::DefaultWrapping",
+          "enum_type": "ETextWrappingPolicy"
+        },
+        {
+          "export": "VerticalBoxSlot_1",
+          "export_index": 1059,
+          "property": "Top",
+          "kind": "float",
+          "value_offset": 481630,
+          "expected": -37.0,
+          "value": 0.0
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_RenWu/UI_NewRenWu/WB_RenWuRiZhi_Detail",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows_0_P.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "scalar_edits": [
+        {
+          "export": "Txt_RenWuTitle",
+          "property": "Size",
+          "kind": "int",
+          "expected": 18,
+          "value": 13
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_RenWu/UI_NewRenWu/WB_RenWuRiZhi_Detail",
+      "source_uasset_bytes": 58012,
+      "source_uasset_sha256": "c8ff6845693930fa15973144a500bf0fa453def8788a6f67f5ddcd3e33428d2a",
+      "source_uexp_bytes": 97310,
+      "source_uexp_sha256": "0f06e8073159a1a063bf281e7a91af1bba72f80953af1f1ada8ef25a349d8360",
+      "output_uasset_bytes": 58012,
+      "output_uasset_sha256": "c8ff6845693930fa15973144a500bf0fa453def8788a6f67f5ddcd3e33428d2a",
+      "output_uexp_bytes": 97310,
+      "output_uexp_sha256": "dd9461a1197bbcca8f829e15b8d4e7573cb4fcb8db3b49a7bb0b31ea663363a7",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "Txt_RenWuTitle",
+          "export_index": 225,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 84631,
+          "expected": 18,
+          "value": 13
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_ZhanDou/UI_NewZhanDou/WB_NormalFunction_Item",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "scalar_edits": [
+        {
+          "export": "Txt_SetName",
+          "property": "Size",
+          "kind": "int",
+          "expected": 12,
+          "value": 9
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_ZhanDou/UI_NewZhanDou/WB_NormalFunction_Item",
+      "source_uasset_bytes": 9595,
+      "source_uasset_sha256": "a98d0172b767e721600c772a56d32f4fe8f57c0141c08b98b77702ae2af3f946",
+      "source_uexp_bytes": 30335,
+      "source_uexp_sha256": "a7062c7fa30c60ef7643a96129076ef5c5c1f271446b1a80090b44ee7f690ae0",
+      "output_uasset_bytes": 9595,
+      "output_uasset_sha256": "a98d0172b767e721600c772a56d32f4fe8f57c0141c08b98b77702ae2af3f946",
+      "output_uexp_bytes": 30335,
+      "output_uexp_sha256": "8a737383aa9bd475340588e5f8081797f8fd939beaf54803ef3bc6b2cfafe6d3",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "Txt_SetName",
+          "export_index": 15,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 5294,
+          "expected": 12,
+          "value": 9
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_EscMenu/WB_EscMenu_Main",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "scalar_edits": [
+        {
+          "export": "Image",
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            110.0,
+            24.0
+          ],
+          "value": [
+            152.0,
+            24.0
+          ]
+        },
+        {
+          "export": "Image_1",
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            110.0,
+            24.0
+          ],
+          "value": [
+            152.0,
+            24.0
+          ]
+        },
+        {
+          "export": "Image_19",
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            110.0,
+            24.0
+          ],
+          "value": [
+            152.0,
+            24.0
+          ]
+        },
+        {
+          "export": "Image_2",
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            110.0,
+            24.0
+          ],
+          "value": [
+            152.0,
+            24.0
+          ]
+        },
+        {
+          "export": "Image_3",
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            110.0,
+            24.0
+          ],
+          "value": [
+            152.0,
+            24.0
+          ]
+        },
+        {
+          "export": "Image_4",
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            110.0,
+            24.0
+          ],
+          "value": [
+            152.0,
+            24.0
+          ]
+        },
+        {
+          "export": "Image_7",
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            40.0,
+            24.0
+          ],
+          "value": [
+            96.0,
+            24.0
+          ]
+        },
+        {
+          "export": "Image_104",
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            40.0,
+            24.0
+          ],
+          "value": [
+            96.0,
+            24.0
+          ]
+        },
+        {
+          "export": "Image_190",
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            40.0,
+            24.0
+          ],
+          "value": [
+            96.0,
+            24.0
+          ]
+        },
+        {
+          "export": "Image_287",
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            40.0,
+            24.0
+          ],
+          "value": [
+            96.0,
+            24.0
+          ]
+        },
+        {
+          "export": "Image_381",
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            40.0,
+            24.0
+          ],
+          "value": [
+            96.0,
+            24.0
+          ]
+        },
+        {
+          "export": "Image_493",
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            40.0,
+            24.0
+          ],
+          "value": [
+            96.0,
+            24.0
+          ]
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_EscMenu/WB_EscMenu_Main",
+      "source_uasset_bytes": 85060,
+      "source_uasset_sha256": "9c8a31200e3d11ed08f838ab6b01c15134b8d7e0d04853a5efdcc1097a796c33",
+      "source_uexp_bytes": 170483,
+      "source_uexp_sha256": "51ea5f0293dad1f0358db3911be3520ab06936feaaa9cf5fa26fe69887f05155",
+      "output_uasset_bytes": 85060,
+      "output_uasset_sha256": "9c8a31200e3d11ed08f838ab6b01c15134b8d7e0d04853a5efdcc1097a796c33",
+      "output_uexp_bytes": 170483,
+      "output_uexp_sha256": "610a350bc86664645d925c2a61c966890a4d4ae96ca9038cc19558bc276c10e1",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "Image",
+          "export_index": 89,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 43360,
+          "expected": [
+            110.0,
+            24.0
+          ],
+          "value": [
+            152.0,
+            24.0
+          ]
+        },
+        {
+          "export": "Image_1",
+          "export_index": 90,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 43837,
+          "expected": [
+            110.0,
+            24.0
+          ],
+          "value": [
+            152.0,
+            24.0
+          ]
+        },
+        {
+          "export": "Image_19",
+          "export_index": 93,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 44860,
+          "expected": [
+            110.0,
+            24.0
+          ],
+          "value": [
+            152.0,
+            24.0
+          ]
+        },
+        {
+          "export": "Image_2",
+          "export_index": 95,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 45606,
+          "expected": [
+            110.0,
+            24.0
+          ],
+          "value": [
+            152.0,
+            24.0
+          ]
+        },
+        {
+          "export": "Image_3",
+          "export_index": 97,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 46352,
+          "expected": [
+            110.0,
+            24.0
+          ],
+          "value": [
+            152.0,
+            24.0
+          ]
+        },
+        {
+          "export": "Image_4",
+          "export_index": 99,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 47098,
+          "expected": [
+            110.0,
+            24.0
+          ],
+          "value": [
+            152.0,
+            24.0
+          ]
+        },
+        {
+          "export": "Image_7",
+          "export_index": 103,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 48618,
+          "expected": [
+            40.0,
+            24.0
+          ],
+          "value": [
+            96.0,
+            24.0
+          ]
+        },
+        {
+          "export": "Image_104",
+          "export_index": 91,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 44273,
+          "expected": [
+            40.0,
+            24.0
+          ],
+          "value": [
+            96.0,
+            24.0
+          ]
+        },
+        {
+          "export": "Image_190",
+          "export_index": 94,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 45296,
+          "expected": [
+            40.0,
+            24.0
+          ],
+          "value": [
+            96.0,
+            24.0
+          ]
+        },
+        {
+          "export": "Image_287",
+          "export_index": 96,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 46042,
+          "expected": [
+            40.0,
+            24.0
+          ],
+          "value": [
+            96.0,
+            24.0
+          ]
+        },
+        {
+          "export": "Image_381",
+          "export_index": 98,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 46788,
+          "expected": [
+            40.0,
+            24.0
+          ],
+          "value": [
+            96.0,
+            24.0
+          ]
+        },
+        {
+          "export": "Image_493",
+          "export_index": 100,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 47534,
+          "expected": [
+            40.0,
+            24.0
+          ],
+          "value": [
+            96.0,
+            24.0
+          ]
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_TiShi/WB_Tips_Skill_new",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "scalar_edits": [
+        {
+          "export": "SBox_Label_1",
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 21.0,
+          "value": 46.0
+        },
+        {
+          "export": "SBox_Label_2",
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 21.0,
+          "value": 46.0
+        },
+        {
+          "export": "SBox_Label_3",
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 21.0,
+          "value": 46.0
+        },
+        {
+          "export": "Txt_label_1",
+          "property": "Size",
+          "kind": "int",
+          "expected": 11,
+          "value": 9
+        },
+        {
+          "export": "Txt_Label_2",
+          "property": "Size",
+          "kind": "int",
+          "expected": 11,
+          "value": 9
+        },
+        {
+          "export": "Txt_Label_3",
+          "property": "Size",
+          "kind": "int",
+          "expected": 11,
+          "value": 9
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_TiShi/WB_Tips_Skill_new",
+      "source_uasset_bytes": 29120,
+      "source_uasset_sha256": "a483836171d507bd9374899b1feba84854761c933ccfe9ac67ed426b1129e437",
+      "source_uexp_bytes": 46085,
+      "source_uexp_sha256": "09844374f4a828f515ab1e34526439c676a0e49d4741db6f5efe9db0c6783725",
+      "output_uasset_bytes": 29120,
+      "output_uasset_sha256": "a483836171d507bd9374899b1feba84854761c933ccfe9ac67ed426b1129e437",
+      "output_uexp_bytes": 46085,
+      "output_uexp_sha256": "2cfc31926ad119d211c6f4e27b6f6ddb4fcc818948698185b2033e6509753d2e",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "SBox_Label_1",
+          "export_index": 88,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 24337,
+          "expected": 21.0,
+          "value": 46.0
+        },
+        {
+          "export": "SBox_Label_2",
+          "export_index": 89,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 24555,
+          "expected": 21.0,
+          "value": 46.0
+        },
+        {
+          "export": "SBox_Label_3",
+          "export_index": 90,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 24773,
+          "expected": 21.0,
+          "value": 46.0
+        },
+        {
+          "export": "Txt_label_1",
+          "export_index": 126,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 32248,
+          "expected": 11,
+          "value": 9
+        },
+        {
+          "export": "Txt_Label_2",
+          "export_index": 127,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 32753,
+          "expected": 11,
+          "value": 9
+        },
+        {
+          "export": "Txt_Label_3",
+          "export_index": 128,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 33258,
+          "expected": 11,
+          "value": 9
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_TiShi/WB_Tips_ZhuangBeiItem_Attributes_Item",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "scalar_edits": [
+        {
+          "export": "SizeBox_0",
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 70.0,
+          "value": 138.0
+        },
+        {
+          "export": "SizeBox_1",
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 40.0,
+          "value": 64.0
+        },
+        {
+          "export": "HorizontalBoxSlot_2",
+          "property": "Left",
+          "kind": "float",
+          "expected": 4.0,
+          "value": 8.0
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_TiShi/WB_Tips_ZhuangBeiItem_Attributes_Item",
+      "source_uasset_bytes": 19848,
+      "source_uasset_sha256": "372d861114b58516216521ddbee051536daf44ad20b743c0f3fc39060025ad8b",
+      "source_uexp_bytes": 44988,
+      "source_uexp_sha256": "9a4bdc0584092958691caa16e6ab12a3a2ea110a021aaf7543aa4f2b4c9aa3bf",
+      "output_uasset_bytes": 19848,
+      "output_uasset_sha256": "372d861114b58516216521ddbee051536daf44ad20b743c0f3fc39060025ad8b",
+      "output_uexp_bytes": 44988,
+      "output_uexp_sha256": "82541702368557bddf1a2e2c53a143faf0c85dec1234f96c7ecdf243ff95d664",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "SizeBox_0",
+          "export_index": 60,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 37550,
+          "expected": 70.0,
+          "value": 138.0
+        },
+        {
+          "export": "SizeBox_1",
+          "export_index": 61,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 37742,
+          "expected": 40.0,
+          "value": 64.0
+        },
+        {
+          "export": "HorizontalBoxSlot_2",
+          "export_index": 21,
+          "property": "Left",
+          "kind": "float",
+          "value_offset": 9092,
+          "expected": 4.0,
+          "value": 8.0
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_TiShi/WB_Tips_ZhuangBeiItem_Instance",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "scalar_edits": [
+        {
+          "export": "Txt_ItemName",
+          "property": "WrapTextAt",
+          "kind": "float",
+          "expected": 232.0,
+          "value": 268.0
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_TiShi/WB_Tips_ZhuangBeiItem_Instance",
+      "source_uasset_bytes": 48621,
+      "source_uasset_sha256": "a75a3dffd899dad6e2c1898e70b0f94d60b4c636172a2aadb332289d50a0c334",
+      "source_uexp_bytes": 73170,
+      "source_uexp_sha256": "5bd225b7d64c70551b3996e40967d659be48c2268d5c8a20b899b0b473b178d4",
+      "output_uasset_bytes": 48621,
+      "output_uasset_sha256": "a75a3dffd899dad6e2c1898e70b0f94d60b4c636172a2aadb332289d50a0c334",
+      "output_uexp_bytes": 73170,
+      "output_uexp_sha256": "b3ee7dc42cf75a0b2d1585b0d7aff718b84839bbb214ab602ef15ba57f46b9f7",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "Txt_ItemName",
+          "export_index": 306,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "value_offset": 70996,
+          "expected": 232.0,
+          "value": 268.0
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_TiShi/WB_Tips_BaoGuoItem",
+      "pak_uasset": "pakchunk16-Windows_0_P.pak",
+      "pak_uexp": "pakchunk16-Windows_0_P.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "scalar_edits": [
+        {
+          "export": "Txt_ItemName",
+          "property": "WrapTextAt",
+          "kind": "float",
+          "expected": 203.981,
+          "value": 260.0
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_TiShi/WB_Tips_BaoGuoItem",
+      "source_uasset_bytes": 40501,
+      "source_uasset_sha256": "011ad792fab47813324408c4d8602683c71604f7d1bb3b626ad6344c0ee02eb6",
+      "source_uexp_bytes": 59632,
+      "source_uexp_sha256": "772c09ac09ce92875f1397646d2936d34b6c18211d5f4b459d8f0904e28481e5",
+      "output_uasset_bytes": 40501,
+      "output_uasset_sha256": "011ad792fab47813324408c4d8602683c71604f7d1bb3b626ad6344c0ee02eb6",
+      "output_uexp_bytes": 59632,
+      "output_uexp_sha256": "c36f0a70040a0caec94bdb3ae1be1e243b566c4bebb82a8dfbdf05bcb28c851f",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "Txt_ItemName",
+          "export_index": 115,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "value_offset": 24889,
+          "expected": 203.981,
+          "value": 260.0
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_DengLu/WB_AccountLogin",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows_0_P.pak",
+      "target_font": [
+        "FZLanTYJW_Font",
+        "FZShengSKSJW_Zhong_Font"
+      ],
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Txt_ServerName",
+        "EdiTxt_Server"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_DengLu/WB_AccountLogin",
+      "source_uasset_bytes": 57550,
+      "source_uasset_sha256": "264b751adfe106fa0360426b7d1b4f49e2320d33e9761d3a05f6db303567b0c6",
+      "source_uexp_bytes": 145213,
+      "source_uexp_sha256": "987fc239e5746b8a2ade24422a3b67781d70f0e37c277620aeee79b52c35fa4e",
+      "output_uasset_bytes": 57706,
+      "output_uasset_sha256": "fd72848e36106c9b95d932b4086ff280bd676fc0e62a0ba79b1bb590f7b2c8b5",
+      "output_uexp_bytes": 145213,
+      "output_uexp_sha256": "952171bfa9d44459e85cbb2a9b21d86b97169d4642f10eadefb3f91c4bf1f4c2",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -64,
+        -65
+      ],
+      "bound_font_ref": -198,
+      "changes": [
+        {
+          "widget": "Txt_ServerName",
+          "export_index": 255,
+          "source_font_ref": -64,
+          "bound_font_ref": -198,
+          "property_offset": 130366,
+          "dependency_offsets": [
+            56870
+          ]
+        },
+        {
+          "widget": "EdiTxt_Server",
+          "export_index": 281,
+          "source_font_ref": -65,
+          "bound_font_ref": -198,
+          "property_offset": 144609,
+          "dependency_offsets": [
+            57526
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_DengLu/WB_ServerList",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Txt_ServerName",
+        "Txt_ServerName_1",
+        "Txt_ServerName_2",
+        "Txt_ServerName_3"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_DengLu/WB_ServerList",
+      "source_uasset_bytes": 15350,
+      "source_uasset_sha256": "d3b26297e26b097b380d0b1e5d92f5939bffa2c511112555427fd8f3bdf942e2",
+      "source_uexp_bytes": 17486,
+      "source_uexp_sha256": "0ee277fda513faf023935fba590df2438c61d8ea5f8cbb18351a1f8e98a0998a",
+      "output_uasset_bytes": 15506,
+      "output_uasset_sha256": "f07293d5bec16a26c18c187bd639d27b8ff86c2c529e7f3f9c6629f3dbe13904",
+      "output_uexp_bytes": 17486,
+      "output_uexp_sha256": "60b96c9d1c566e4f2974ea636ff929f553016c1c3e6b321c7f88501150d23848",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -25
+      ],
+      "bound_font_ref": -66,
+      "changes": [
+        {
+          "widget": "Txt_ServerName",
+          "export_index": 53,
+          "source_font_ref": -25,
+          "bound_font_ref": -66,
+          "property_offset": 13844,
+          "dependency_offsets": [
+            15082
+          ]
+        },
+        {
+          "widget": "Txt_ServerName_1",
+          "export_index": 54,
+          "source_font_ref": -25,
+          "bound_font_ref": -66,
+          "property_offset": 14304,
+          "dependency_offsets": [
+            15102
+          ]
+        },
+        {
+          "widget": "Txt_ServerName_2",
+          "export_index": 55,
+          "source_font_ref": -25,
+          "bound_font_ref": -66,
+          "property_offset": 14764,
+          "dependency_offsets": [
+            15122
+          ]
+        },
+        {
+          "widget": "Txt_ServerName_3",
+          "export_index": 56,
+          "source_font_ref": -25,
+          "bound_font_ref": -66,
+          "property_offset": 15224,
+          "dependency_offsets": [
+            15142
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_DengLu/WB_ServerList_Item",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Txt_ServerName"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_DengLu/WB_ServerList_Item",
+      "source_uasset_bytes": 14198,
+      "source_uasset_sha256": "132fd328b460189679898ea43d440582e3df678d8d1373000afe95dff0f90e73",
+      "source_uexp_bytes": 14928,
+      "source_uexp_sha256": "5b79c8022606a88b1a6c77a62806a25ce3c8438795d50655818ed2fe32752c92",
+      "output_uasset_bytes": 14354,
+      "output_uasset_sha256": "b1a51207775fabce587de052bc2f71711c2ae3a969724138185e5eaca529f028",
+      "output_uexp_bytes": 14928,
+      "output_uexp_sha256": "ce24c08af502c676322155c1caef085d21121d2826ae451d3a6d3a960ee9bbac",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -33
+      ],
+      "bound_font_ref": -66,
+      "changes": [
+        {
+          "widget": "Txt_ServerName",
+          "export_index": 35,
+          "source_font_ref": -33,
+          "bound_font_ref": -66,
+          "property_offset": 11617,
+          "dependency_offsets": [
+            13830
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_DengLu/WB_ServerList_Group_Item",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Txt_ServerGroupName"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_DengLu/WB_ServerList_Group_Item",
+      "source_uasset_bytes": 5643,
+      "source_uasset_sha256": "8a0cbcaac093ed646966533ff348f13435450f82b67f5b280b630e2f4477f4e1",
+      "source_uexp_bytes": 3147,
+      "source_uexp_sha256": "fa177955e23065bde1ad78e224116020a8b33c948e24fae1e4d553ad2ce733c7",
+      "output_uasset_bytes": 5799,
+      "output_uasset_sha256": "4262ccea1cbac81c11773a942c99586629a37a876438ffd0534ad7c06f6d6c56",
+      "output_uexp_bytes": 3147,
+      "output_uexp_sha256": "44384aa9b738739fe4ba83113e173d29d8a63febd95b5affd6e985819fcad72f",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -15
+      ],
+      "bound_font_ref": -32,
+      "changes": [
+        {
+          "widget": "Txt_ServerGroupName",
+          "export_index": 11,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 2632,
+          "dependency_offsets": [
+            5567
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_DengLu/WB_XuanZeJueSe",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows_0_P.pak",
+      "login_back_audio_sync": true,
+      "widgets": [
+        "Btn_QuitGame"
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_DengLu/WB_XuanZeJueSe",
+      "source_uasset_bytes": 68761,
+      "source_uasset_sha256": "536cedc6fdb9d50a63f7dc7dd1ec1a4fcbf72ce370c82021ddb409a60aed898c",
+      "source_uexp_bytes": 126848,
+      "source_uexp_sha256": "6cdb19e82edcc968e3ad27b60b582d5953c500800bbf1acec5e8830b4a366aae",
+      "output_uasset_bytes": 68915,
+      "output_uasset_sha256": "7d1f7b88de0e24ac494c3745befc070617ff840aa3c7ae4c85cf0e856884f4cd",
+      "output_uexp_bytes": 126848,
+      "output_uexp_sha256": "e6562343d5d1c6321ba52d3b77ac9c3059299b12f2dba5f5c9e5375cae8cd85d",
+      "header_delta": 154,
+      "added_names": 2,
+      "added_imports": 2,
+      "bound_event_ref": -271,
+      "property_offset": 23963,
+      "dependency_offset": 63293
+    },
+    {
+      "rel_path": "UI_DengLu/WB_XuanZeJueSeItem",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Txt_PlayerName"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_DengLu/WB_XuanZeJueSeItem",
+      "source_uasset_bytes": 11634,
+      "source_uasset_sha256": "081ffe38f0afa632a7bbb4ac2bbdd3e8aeac5fc27b2bbbf67521719b4c0885bb",
+      "source_uexp_bytes": 14266,
+      "source_uexp_sha256": "79ac59fd760c7afc7e149c1bb076b74242d6437a0d004e448a4e18e127d68a6a",
+      "output_uasset_bytes": 11790,
+      "output_uasset_sha256": "20f687ae9bf8118f11cc9a45be8dfe77f27fadb5b9f9447c0357253234d92494",
+      "output_uexp_bytes": 14266,
+      "output_uexp_sha256": "97d8c59b72d7903a4f54349551a6e8ca6e130da42737d12d1cf1364ec609d142",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -27
+      ],
+      "bound_font_ref": -55,
+      "changes": [
+        {
+          "widget": "Txt_PlayerName",
+          "export_index": 32,
+          "source_font_ref": -27,
+          "bound_font_ref": -55,
+          "property_offset": 9213,
+          "dependency_offsets": [
+            11430
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_DengLu/WB_JueSeList_Item",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZLanTYJW_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Txt_PlayerName"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_DengLu/WB_JueSeList_Item",
+      "source_uasset_bytes": 15455,
+      "source_uasset_sha256": "b25146a0ea89336daa21dbf0fcbe906a60f23d25dc84708af93b0cb96091e586",
+      "source_uexp_bytes": 16159,
+      "source_uexp_sha256": "495b19c18b89560b5ae251fa02dd83f5c48b4b1071e2343a1e0a26bf76c9c7f0",
+      "output_uasset_bytes": 15611,
+      "output_uasset_sha256": "2920fbbcf729abba6c8172e3400933985fc91751f20523b627bd4b5f39418035",
+      "output_uexp_bytes": 16159,
+      "output_uexp_sha256": "3b5f26983ca29e582a209d20163f384bf1252fcb4eda9f6a3b5cbd622097fc03",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -31
+      ],
+      "bound_font_ref": -84,
+      "changes": [
+        {
+          "widget": "Txt_PlayerName",
+          "export_index": 40,
+          "source_font_ref": -31,
+          "bound_font_ref": -84,
+          "property_offset": 12746,
+          "dependency_offsets": [
+            15107
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_DengLu/CharacterManager/WB_CharacterManagerList_Group",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Txt_OriginalServer"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_DengLu/CharacterManager/WB_CharacterManagerList_Group",
+      "source_uasset_bytes": 14767,
+      "source_uasset_sha256": "52d3cde7141043fa8bdfa782a70d8f701ea231fc0f172afdbc3be5e13c39e690",
+      "source_uexp_bytes": 12741,
+      "source_uexp_sha256": "5488c78c069f75ee47aa6097b8ef940d8798127f841be958ab0cb06bfa183986",
+      "output_uasset_bytes": 14923,
+      "output_uasset_sha256": "4d3999808cbed2789faca9e2d89b797f561e6dda4af0f6621133ad4c5f22bbfc",
+      "output_uexp_bytes": 12741,
+      "output_uexp_sha256": "eda07d250487d9df2c2874f038b4c33a126913a23de3609ae2d50f5e40450006",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -31
+      ],
+      "bound_font_ref": -74,
+      "changes": [
+        {
+          "widget": "Txt_OriginalServer",
+          "export_index": 26,
+          "source_font_ref": -31,
+          "bound_font_ref": -74,
+          "property_offset": 7963,
+          "dependency_offsets": [
+            14271
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_DengLu/CharacterManager/WB_CharacterManagerList_Item",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Txt_CharacterName"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_DengLu/CharacterManager/WB_CharacterManagerList_Item",
+      "source_uasset_bytes": 13925,
+      "source_uasset_sha256": "95cc005f0d3e38bff9bd7df0402acce7c321e8a91e8036d0aa6cdfe3ba694ba3",
+      "source_uexp_bytes": 18800,
+      "source_uexp_sha256": "e30a90095c9efa7918cdcefd5e507fb3ddb43b8ef1b9dba23c63626615d0be4e",
+      "output_uasset_bytes": 14081,
+      "output_uasset_sha256": "41c8395b6e07df8cf9ffa8a7f72de63419e3a0a08a36933b4025eeac0c6f658d",
+      "output_uexp_bytes": 18800,
+      "output_uexp_sha256": "5aa3ffdf8b73c886ab554c025f67ccdef3afaf5ae8d1bab7629eab6932df5b1a",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -23
+      ],
+      "bound_font_ref": -73,
+      "changes": [
+        {
+          "widget": "Txt_CharacterName",
+          "export_index": 38,
+          "source_font_ref": -23,
+          "bound_font_ref": -73,
+          "property_offset": 15088,
+          "dependency_offsets": [
+            13661
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_Entertainment/WB_XiuXian_DaTing",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Text_Name"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_Entertainment/WB_XiuXian_DaTing",
+      "source_uasset_bytes": 19744,
+      "source_uasset_sha256": "f90a5c104c9ba91cc2c470af56f6307cb67d79e714195ba44d615b3136fa3a34",
+      "source_uexp_bytes": 18906,
+      "source_uexp_sha256": "897f9470aebacf79643c43466b5e7baf9ba222f6169549e084a1033fb7a76e6e",
+      "output_uasset_bytes": 19900,
+      "output_uasset_sha256": "aada304e201dd55095d2007604ced5d44a632d30ad16ae4cf13ed7b17d8f0d68",
+      "output_uexp_bytes": 18906,
+      "output_uexp_sha256": "c27b10ce476e104fa253fbb7a6446fcbda228f3e1280594a5c079cc9ad3970d2",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -32
+      ],
+      "bound_font_ref": -117,
+      "changes": [
+        {
+          "widget": "Text_Name",
+          "export_index": 34,
+          "source_font_ref": -32,
+          "bound_font_ref": -117,
+          "property_offset": 14647,
+          "dependency_offsets": [
+            19260
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_PaiHangBang/WB_PaiHangBang",
+      "pak_uasset": "pakchunk16-Windows_0_P.pak",
+      "pak_uexp": "pakchunk16-Windows_0_P.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Txt_Name",
+        "Txt_BangPaiName"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_PaiHangBang/WB_PaiHangBang",
+      "source_uasset_bytes": 73293,
+      "source_uasset_sha256": "122cdf80d2c4b0a8a96f18f2fa2b15fbaeb6fa5bb8f9f90198755b7d5af9817e",
+      "source_uexp_bytes": 160142,
+      "source_uexp_sha256": "2a6a4b3996ccd251fd755d2c30d2b9e1c49fc659fa0a6fc1fc65179042b2d676",
+      "output_uasset_bytes": 73449,
+      "output_uasset_sha256": "f540968e01eff9b1d408f14d0916e6f4fb5c19d606b2ca1c82bbb3caf4933329",
+      "output_uexp_bytes": 160142,
+      "output_uexp_sha256": "ff3e6f29736b645898c2937e655f2334f88bb38ca58a8b0fd81ecc6d06f34d8e",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -52
+      ],
+      "bound_font_ref": -216,
+      "changes": [
+        {
+          "widget": "Txt_Name",
+          "export_index": 317,
+          "source_font_ref": -52,
+          "bound_font_ref": -216,
+          "property_offset": 145116,
+          "dependency_offsets": [
+            71897
+          ]
+        },
+        {
+          "widget": "Txt_BangPaiName",
+          "export_index": 308,
+          "source_font_ref": -52,
+          "bound_font_ref": -216,
+          "property_offset": 140781,
+          "dependency_offsets": [
+            71713
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_PaiHangBang/WB_PaiHangBang_Detail_Item_4",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Txt_Detail",
+        "Txt_Detail_1"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_PaiHangBang/WB_PaiHangBang_Detail_Item_4",
+      "source_uasset_bytes": 5908,
+      "source_uasset_sha256": "9ee34e8b84ed299f0235cc98740607953dd7d05a2aae5ee649a1950ea1077744",
+      "source_uexp_bytes": 4146,
+      "source_uexp_sha256": "6f3999bc99fbc523b7946fecaf842650140bac5c54581626b6fc060591fed29d",
+      "output_uasset_bytes": 6064,
+      "output_uasset_sha256": "a39a013ccbd1b30c22aadd7693a589ec79e79ed9c4f8dd8ed878cdae8e35d19d",
+      "output_uexp_bytes": 4146,
+      "output_uexp_sha256": "d836aaeb126cd4c95f9126311254026e0e25c0fb801c33dbc12577bf2b793bbd",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -15
+      ],
+      "bound_font_ref": -31,
+      "changes": [
+        {
+          "widget": "Txt_Detail",
+          "export_index": 14,
+          "source_font_ref": -15,
+          "bound_font_ref": -31,
+          "property_offset": 2784,
+          "dependency_offsets": [
+            5772
+          ]
+        },
+        {
+          "widget": "Txt_Detail_1",
+          "export_index": 15,
+          "source_font_ref": -15,
+          "bound_font_ref": -31,
+          "property_offset": 3215,
+          "dependency_offsets": [
+            5792
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_PaiHangBang/WB_PaiHangBang_Detail_Item_5",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Txt_Name_1",
+        "Txt_Name_2",
+        "Txt_Name_3",
+        "Txt_Name_4",
+        "Txt_Name_5"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_PaiHangBang/WB_PaiHangBang_Detail_Item_5",
+      "source_uasset_bytes": 9922,
+      "source_uasset_sha256": "c227bb83a14b5b2e37cf1d2bb09c1ac3d6ef98ed57a9b0edaa7ad51ec05939cc",
+      "source_uexp_bytes": 12544,
+      "source_uexp_sha256": "eaaa9ca2cd864dc79204554d9abb119771857da0679586403f48eb1695e09fe2",
+      "output_uasset_bytes": 10078,
+      "output_uasset_sha256": "40217386f658fe3b8112a1f15110a7d4408b75eff71f9b03cb466522769d48f3",
+      "output_uexp_bytes": 12544,
+      "output_uexp_sha256": "3885c08491c95c6b6ba463e3dc1719a24aecba5d8971df00377f63480ea460f4",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -13
+      ],
+      "bound_font_ref": -28,
+      "changes": [
+        {
+          "widget": "Txt_Name_1",
+          "export_index": 49,
+          "source_font_ref": -13,
+          "bound_font_ref": -28,
+          "property_offset": 9336,
+          "dependency_offsets": [
+            9762
+          ]
+        },
+        {
+          "widget": "Txt_Name_2",
+          "export_index": 50,
+          "source_font_ref": -13,
+          "bound_font_ref": -28,
+          "property_offset": 9767,
+          "dependency_offsets": [
+            9782
+          ]
+        },
+        {
+          "widget": "Txt_Name_3",
+          "export_index": 51,
+          "source_font_ref": -13,
+          "bound_font_ref": -28,
+          "property_offset": 10198,
+          "dependency_offsets": [
+            9802
+          ]
+        },
+        {
+          "widget": "Txt_Name_4",
+          "export_index": 52,
+          "source_font_ref": -13,
+          "bound_font_ref": -28,
+          "property_offset": 10629,
+          "dependency_offsets": [
+            9822
+          ]
+        },
+        {
+          "widget": "Txt_Name_5",
+          "export_index": 53,
+          "source_font_ref": -13,
+          "bound_font_ref": -28,
+          "property_offset": 11060,
+          "dependency_offsets": [
+            9842
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_PaiHangBang/WB_PaiHangBang_Detail_Item_7",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Txt_Detail"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_PaiHangBang/WB_PaiHangBang_Detail_Item_7",
+      "source_uasset_bytes": 4364,
+      "source_uasset_sha256": "124a082b9af74d62200a6369e0f6babd06419f191541fc653b37daf213862bd7",
+      "source_uexp_bytes": 1935,
+      "source_uexp_sha256": "0fca025c1a5efa1a1671d6741b367bfe9e2ae17bc014666dbd8d240768f3b877",
+      "output_uasset_bytes": 4520,
+      "output_uasset_sha256": "91e6e345beb4f53299f052781186a89b2c991476355b3120a87a5550ddb7b83a",
+      "output_uexp_bytes": 1935,
+      "output_uexp_sha256": "9c7e672a1d78317b2f92b8eeb9bb9ec7bb0aaaad286ff1fad36e0452cfeee4b2",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -10
+      ],
+      "bound_font_ref": -25,
+      "changes": [
+        {
+          "widget": "Txt_Detail",
+          "export_index": 8,
+          "source_font_ref": -10,
+          "bound_font_ref": -25,
+          "property_offset": 1242,
+          "dependency_offsets": [
+            4268
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_PaiHangBang/WB_PaiHangBang_Detail_Item_8",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Txt_Name_1",
+        "Txt_Name_2",
+        "Txt_Name_3",
+        "Txt_Name_4",
+        "Txt_Name_5",
+        "Txt_Name_6",
+        "Txt_Name_7",
+        "Txt_Name_8",
+        "Txt_Name_9",
+        "Txt_Name_10",
+        "Txt_Name_11",
+        "Txt_Name_12",
+        "Txt_Name_13",
+        "Txt_Name_14",
+        "Txt_Name_15",
+        "Txt_Name_16",
+        "Txt_Name_17",
+        "Txt_Name_18",
+        "Txt_Name_19",
+        "Txt_Name_20",
+        "Txt_Name_21",
+        "Txt_Name_22",
+        "Txt_Name_23",
+        "Txt_Name_24",
+        "Txt_Name_25"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_PaiHangBang/WB_PaiHangBang_Detail_Item_8",
+      "source_uasset_bytes": 35111,
+      "source_uasset_sha256": "0a80716319e910ebbb98c2a7a2ca428a28e12087b154bd0b3198b20eb2fc1755",
+      "source_uexp_bytes": 60900,
+      "source_uexp_sha256": "662d8cfc63a1fd3ccd8a8dfcd8b66de8bd43246725bb79246b77484625c7ab11",
+      "output_uasset_bytes": 35267,
+      "output_uasset_sha256": "0555b9792b5708cbc073b451ebb2e589d0b1d812d09ab9a8a80dab40faad8fd6",
+      "output_uexp_bytes": 60900,
+      "output_uexp_sha256": "aeeffd248ed884040267fa26acb492e0d24098cbea5df2c409c35abc8b079cdf",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -15
+      ],
+      "bound_font_ref": -32,
+      "changes": [
+        {
+          "widget": "Txt_Name_1",
+          "export_index": 233,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 44544,
+          "dependency_offsets": [
+            34435
+          ]
+        },
+        {
+          "widget": "Txt_Name_2",
+          "export_index": 244,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 49285,
+          "dependency_offsets": [
+            34655
+          ]
+        },
+        {
+          "widget": "Txt_Name_3",
+          "export_index": 251,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 52302,
+          "dependency_offsets": [
+            34795
+          ]
+        },
+        {
+          "widget": "Txt_Name_4",
+          "export_index": 252,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 52733,
+          "dependency_offsets": [
+            34815
+          ]
+        },
+        {
+          "widget": "Txt_Name_5",
+          "export_index": 253,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 53164,
+          "dependency_offsets": [
+            34835
+          ]
+        },
+        {
+          "widget": "Txt_Name_6",
+          "export_index": 254,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 53595,
+          "dependency_offsets": [
+            34855
+          ]
+        },
+        {
+          "widget": "Txt_Name_7",
+          "export_index": 255,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 54026,
+          "dependency_offsets": [
+            34875
+          ]
+        },
+        {
+          "widget": "Txt_Name_8",
+          "export_index": 256,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 54457,
+          "dependency_offsets": [
+            34895
+          ]
+        },
+        {
+          "widget": "Txt_Name_9",
+          "export_index": 257,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 54888,
+          "dependency_offsets": [
+            34915
+          ]
+        },
+        {
+          "widget": "Txt_Name_10",
+          "export_index": 234,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 44975,
+          "dependency_offsets": [
+            34455
+          ]
+        },
+        {
+          "widget": "Txt_Name_11",
+          "export_index": 235,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 45406,
+          "dependency_offsets": [
+            34475
+          ]
+        },
+        {
+          "widget": "Txt_Name_12",
+          "export_index": 236,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 45837,
+          "dependency_offsets": [
+            34495
+          ]
+        },
+        {
+          "widget": "Txt_Name_13",
+          "export_index": 237,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 46268,
+          "dependency_offsets": [
+            34515
+          ]
+        },
+        {
+          "widget": "Txt_Name_14",
+          "export_index": 238,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 46699,
+          "dependency_offsets": [
+            34535
+          ]
+        },
+        {
+          "widget": "Txt_Name_15",
+          "export_index": 239,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 47130,
+          "dependency_offsets": [
+            34555
+          ]
+        },
+        {
+          "widget": "Txt_Name_16",
+          "export_index": 240,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 47561,
+          "dependency_offsets": [
+            34575
+          ]
+        },
+        {
+          "widget": "Txt_Name_17",
+          "export_index": 241,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 47992,
+          "dependency_offsets": [
+            34595
+          ]
+        },
+        {
+          "widget": "Txt_Name_18",
+          "export_index": 242,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 48423,
+          "dependency_offsets": [
+            34615
+          ]
+        },
+        {
+          "widget": "Txt_Name_19",
+          "export_index": 243,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 48854,
+          "dependency_offsets": [
+            34635
+          ]
+        },
+        {
+          "widget": "Txt_Name_20",
+          "export_index": 245,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 49716,
+          "dependency_offsets": [
+            34675
+          ]
+        },
+        {
+          "widget": "Txt_Name_21",
+          "export_index": 246,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 50147,
+          "dependency_offsets": [
+            34695
+          ]
+        },
+        {
+          "widget": "Txt_Name_22",
+          "export_index": 247,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 50578,
+          "dependency_offsets": [
+            34715
+          ]
+        },
+        {
+          "widget": "Txt_Name_23",
+          "export_index": 248,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 51009,
+          "dependency_offsets": [
+            34735
+          ]
+        },
+        {
+          "widget": "Txt_Name_24",
+          "export_index": 249,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 51440,
+          "dependency_offsets": [
+            34755
+          ]
+        },
+        {
+          "widget": "Txt_Name_25",
+          "export_index": 250,
+          "source_font_ref": -15,
+          "bound_font_ref": -32,
+          "property_offset": 51871,
+          "dependency_offsets": [
+            34775
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_PaiHangBang/WB_PaiHangBang_Detail_Item_Content",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Txt_Name_1"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_PaiHangBang/WB_PaiHangBang_Detail_Item_Content",
+      "source_uasset_bytes": 4370,
+      "source_uasset_sha256": "1886d100675824ffc063f52dd262c9ad62474db316b97b6f7fb55b5d6b64c1cd",
+      "source_uexp_bytes": 2436,
+      "source_uexp_sha256": "7c54af6ccb976066f4780f6b4e8592fcb3f7206c3b89a178041d66b2f6b5730d",
+      "output_uasset_bytes": 4526,
+      "output_uasset_sha256": "a7d4d6af7bf7eec6c0a3d0dfe99c697dce3c93023e9bc77889ea73c6f3c9a920",
+      "output_uexp_bytes": 2436,
+      "output_uexp_sha256": "6b18e12e8d3f85fcc55710fd1100f21e7d80e17ed9f74f342a66b2fb157b4ffe",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -11
+      ],
+      "bound_font_ref": -24,
+      "changes": [
+        {
+          "widget": "Txt_Name_1",
+          "export_index": 9,
+          "source_font_ref": -11,
+          "bound_font_ref": -24,
+          "property_offset": 1819,
+          "dependency_offsets": [
+            4290
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_Common/WB_SeasonLabel_Detailed",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "scalar_edits": [
+        {
+          "export": "OverlaySlot_0",
+          "export_index": 6,
+          "property": "Left",
+          "kind": "float",
+          "expected": 70.0,
+          "value": 48.0
+        },
+        {
+          "export": "Txt_SeasonName",
+          "export_index": 11,
+          "property": "Size",
+          "kind": "int",
+          "expected": 12,
+          "value": 10
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_Common/WB_SeasonLabel_Detailed",
+      "source_uasset_bytes": 6431,
+      "source_uasset_sha256": "059e67304edd56c4431a7cd28ed0f6b6eac8dea0a797bab93f5cffd780e833eb",
+      "source_uexp_bytes": 3641,
+      "source_uexp_sha256": "72531e3aa21da9b0cf1a7b1292d24955271f148674a740d1466ea2aaa70dea28",
+      "output_uasset_bytes": 6431,
+      "output_uasset_sha256": "059e67304edd56c4431a7cd28ed0f6b6eac8dea0a797bab93f5cffd780e833eb",
+      "output_uexp_bytes": 3641,
+      "output_uexp_sha256": "4ac8c8a584b83ca41a929e36f5dd3178d99f9c790ca9c3a37c114f97e4ef8e81",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "OverlaySlot_0",
+          "export_index": 6,
+          "property": "Left",
+          "kind": "float",
+          "value_offset": 1228,
+          "expected": 70.0,
+          "value": 48.0
+        },
+        {
+          "export": "Txt_SeasonName",
+          "export_index": 11,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 2526,
+          "expected": 12,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_Common/WB_SeasonComboBox",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "scalar_edits": [
+        {
+          "export": "Txt_SeasonName",
+          "export_index": 17,
+          "property": "Size",
+          "kind": "int",
+          "expected": 12,
+          "value": 10
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_Common/WB_SeasonComboBox",
+      "source_uasset_bytes": 8693,
+      "source_uasset_sha256": "f0bee20dae3b34956efc9d4fdd04b78c17e390b2713bc29b1f859ab59512b192",
+      "source_uexp_bytes": 6059,
+      "source_uexp_sha256": "23497590eb4251380e9f2ce6b91f4a064365f5c117be809f7ffa15be463fa746",
+      "output_uasset_bytes": 8693,
+      "output_uasset_sha256": "f0bee20dae3b34956efc9d4fdd04b78c17e390b2713bc29b1f859ab59512b192",
+      "output_uexp_bytes": 6059,
+      "output_uexp_sha256": "8fb38d5dcf23edadc0997c432d88d013e6154cf6966d989c90c8bbd4b1c0d296",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "Txt_SeasonName",
+          "export_index": 17,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 5243,
+          "expected": 12,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_Common/WB_SeasonComboBox_Menu_Item",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "scalar_edits": [
+        {
+          "export": "Txt_SeasonName",
+          "export_index": 9,
+          "property": "Size",
+          "kind": "int",
+          "expected": 12,
+          "value": 10
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_Common/WB_SeasonComboBox_Menu_Item",
+      "source_uasset_bytes": 6166,
+      "source_uasset_sha256": "044825d548361b4edfd9e8a0668789c930ab1e1571473944241e6befa1f8b411",
+      "source_uexp_bytes": 4623,
+      "source_uexp_sha256": "f40f8bfc4c05c9f8c790ee41eb7438595f63745d6c27e31d7a33ceec8a78fdab",
+      "output_uasset_bytes": 6166,
+      "output_uasset_sha256": "044825d548361b4edfd9e8a0668789c930ab1e1571473944241e6befa1f8b411",
+      "output_uexp_bytes": 4623,
+      "output_uexp_sha256": "caea02d9bbb7f2c87973215628309668686a2288d1d79c2ff8028f16eeb3fd0a",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "Txt_SeasonName",
+          "export_index": 9,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 4078,
+          "expected": 12,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_BaoGuo/WB_BaoGuo_Resourse_Item",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "resourse_item_wrap": true,
+      "extra_names": [
+        "AutoWrapText",
+        "WrapTextAt",
+        "Justification",
+        "ETextJustify",
+        "ETextJustify::Center"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_BaoGuo/WB_BaoGuo_Resourse_Item",
+      "source_uasset_bytes": 7344,
+      "source_uasset_sha256": "3867ac0e39efd2fe948ceb949ec7ba76e037c5db1d9898ecd1d7564f1d94e081",
+      "source_uexp_bytes": 4497,
+      "source_uexp_sha256": "faa50d69e32bad7b32d7d43b3897e3af40b18ede97007b1bb8d956808b29038b",
+      "output_uasset_bytes": 7456,
+      "output_uasset_sha256": "e3e08da02bac9bf802eb0a2bbaa2132610c9cc0360c9085535461dcc7fca71a5",
+      "output_uexp_bytes": 4593,
+      "output_uexp_sha256": "45ea7928df1589acd9e019ff034a5422f6d803ae8c0ed824749d094443734ebb",
+      "header_delta": 112,
+      "added_names": 5,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [],
+      "ordered_splice_exports": [
+        8,
+        11,
+        12,
+        16,
+        17
+      ],
+      "payload_delta": 96
+    },
+    {
+      "rel_path": "UI_FeaturedEvent/WB_NewVersionPreview_Item_S5",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZBWK",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "scalar_edits": [
+        {
+          "export": "CanvasPanelSlot_12",
+          "export_index": 10,
+          "property": "Top",
+          "kind": "float",
+          "expected": 430.0,
+          "value": 418.0
+        },
+        {
+          "export": "Txt_Title",
+          "export_index": 61,
+          "property": "Size",
+          "kind": "int",
+          "expected": 20,
+          "value": 15
+        },
+        {
+          "export": "Txt_TtileSub",
+          "export_index": 63,
+          "property": "Size",
+          "kind": "int",
+          "expected": 12,
+          "value": 11
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_FeaturedEvent/WB_NewVersionPreview_Item_S5",
+      "source_uasset_bytes": 23640,
+      "source_uasset_sha256": "7a7d55745a8a43c9db188d879bcc8d1b230b8f6e1e0742f54a02ef2a826f2928",
+      "source_uexp_bytes": 42259,
+      "source_uexp_sha256": "29015e0f2863629a355f925b84942be81f3e7db7162ca6ff3a238ccbffddcd5d",
+      "output_uasset_bytes": 23640,
+      "output_uasset_sha256": "7a7d55745a8a43c9db188d879bcc8d1b230b8f6e1e0742f54a02ef2a826f2928",
+      "output_uexp_bytes": 42259,
+      "output_uexp_sha256": "c968742bfc9aa0353deb86e6323ee97af2e232526449d3711fa60e551fd538f2",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "CanvasPanelSlot_12",
+          "export_index": 10,
+          "property": "Top",
+          "kind": "float",
+          "value_offset": 5124,
+          "expected": 430.0,
+          "value": 418.0
+        },
+        {
+          "export": "Txt_Title",
+          "export_index": 61,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 35484,
+          "expected": 20,
+          "value": 15
+        },
+        {
+          "export": "Txt_TtileSub",
+          "export_index": 63,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 36231,
+          "expected": 12,
+          "value": 11
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_ChapterReview/WB_ChapterReview_Item_1",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "scalar_edits": [
+        {
+          "export": "OverlaySlot_1",
+          "export_index": 71,
+          "property": "Left",
+          "kind": "float",
+          "expected": -6.0,
+          "value": -18.0
+        },
+        {
+          "export": "SizeBox_107",
+          "export_index": 79,
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 48.0,
+          "value": 76.0
+        },
+        {
+          "export": "Txt_Chapter",
+          "export_index": 89,
+          "property": "Size",
+          "kind": "int",
+          "expected": 14,
+          "value": 11
+        },
+        {
+          "export": "Txt_Chapter",
+          "export_index": 89,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "expected": 30.0,
+          "value": 72.0
+        },
+        {
+          "export": "Txt_Name",
+          "export_index": 90,
+          "property": "Size",
+          "kind": "int",
+          "expected": 28,
+          "value": 17
+        },
+        {
+          "export": "Txt_Name",
+          "export_index": 90,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "expected": 50.0,
+          "value": 96.0
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_ChapterReview/WB_ChapterReview_Item_1",
+      "source_uasset_bytes": 24098,
+      "source_uasset_sha256": "de30b240f4d3789599856bb39babeec7e40c3e36a9171090108a7f57b4d0250b",
+      "source_uexp_bytes": 54425,
+      "source_uexp_sha256": "cd25616a9652d9155b334437824c7619e978cccf21316e610311c2cfd5bbb090",
+      "output_uasset_bytes": 24098,
+      "output_uasset_sha256": "de30b240f4d3789599856bb39babeec7e40c3e36a9171090108a7f57b4d0250b",
+      "output_uexp_bytes": 54425,
+      "output_uexp_sha256": "3c72a6b86298c1b362b149a8448b59e3eefbe6da67e6e2b8e4dfbf7916ad5a23",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "OverlaySlot_1",
+          "export_index": 71,
+          "property": "Left",
+          "kind": "float",
+          "value_offset": 45897,
+          "expected": -6.0,
+          "value": -18.0
+        },
+        {
+          "export": "SizeBox_107",
+          "export_index": 79,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 47397,
+          "expected": 48.0,
+          "value": 76.0
+        },
+        {
+          "export": "Txt_Chapter",
+          "export_index": 89,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 49305,
+          "expected": 14,
+          "value": 11
+        },
+        {
+          "export": "Txt_Chapter",
+          "export_index": 89,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "value_offset": 49342,
+          "expected": 30.0,
+          "value": 72.0
+        },
+        {
+          "export": "Txt_Name",
+          "export_index": 90,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 49693,
+          "expected": 28,
+          "value": 17
+        },
+        {
+          "export": "Txt_Name",
+          "export_index": 90,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "value_offset": 49730,
+          "expected": 50.0,
+          "value": 96.0
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_ChapterReview/WB_ChapterReview_Item_2",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "scalar_edits": [
+        {
+          "export": "OverlaySlot_14",
+          "export_index": 17,
+          "property": "Left",
+          "kind": "float",
+          "expected": 24.0,
+          "value": 4.0
+        },
+        {
+          "export": "Txt_Name",
+          "export_index": 29,
+          "property": "Size",
+          "kind": "int",
+          "expected": 18,
+          "value": 12
+        },
+        {
+          "export": "Txt_Name",
+          "export_index": 29,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "expected": 30.0,
+          "value": 72.0
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_ChapterReview/WB_ChapterReview_Item_2",
+      "source_uasset_bytes": 9714,
+      "source_uasset_sha256": "56cf351186cfc1233e3542fff8572938465c70b6112365a12a432106753eecc8",
+      "source_uexp_bytes": 8323,
+      "source_uexp_sha256": "d3dc216220b953bff9e745dfc95d81ffade9761fc9f299e533536995b73cc9b6",
+      "output_uasset_bytes": 9714,
+      "output_uasset_sha256": "56cf351186cfc1233e3542fff8572938465c70b6112365a12a432106753eecc8",
+      "output_uexp_bytes": 8323,
+      "output_uexp_sha256": "9e763fea804fa253d13a243bb5929b285fd2402fe29f043192b7966f3d86bc44",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "OverlaySlot_14",
+          "export_index": 17,
+          "property": "Left",
+          "kind": "float",
+          "value_offset": 4987,
+          "expected": 24.0,
+          "value": 4.0
+        },
+        {
+          "export": "Txt_Name",
+          "export_index": 29,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 7060,
+          "expected": 18,
+          "value": 12
+        },
+        {
+          "export": "Txt_Name",
+          "export_index": 29,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "value_offset": 7097,
+          "expected": 30.0,
+          "value": 72.0
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_ChapterReview/WB_ChapterReview_Item_3",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "scalar_edits": [
+        {
+          "export": "OverlaySlot_1",
+          "export_index": 31,
+          "property": "Left",
+          "kind": "float",
+          "expected": -6.0,
+          "value": -18.0
+        },
+        {
+          "export": "SizeBox_107",
+          "export_index": 43,
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 48.0,
+          "value": 76.0
+        },
+        {
+          "export": "Txt_Chapter",
+          "export_index": 54,
+          "property": "Size",
+          "kind": "int",
+          "expected": 16,
+          "value": 11
+        },
+        {
+          "export": "Txt_Chapter",
+          "export_index": 54,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "expected": 30.0,
+          "value": 72.0
+        },
+        {
+          "export": "Txt_Name_1",
+          "export_index": 56,
+          "property": "Size",
+          "kind": "int",
+          "expected": 28,
+          "value": 17
+        },
+        {
+          "export": "Txt_Name_1",
+          "export_index": 56,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "expected": 50.0,
+          "value": 96.0
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_ChapterReview/WB_ChapterReview_Item_3",
+      "source_uasset_bytes": 14534,
+      "source_uasset_sha256": "cd4b909f1b641735781fce6a11b40c72d18b782b04379afa4cf78827bc99b4bf",
+      "source_uexp_bytes": 15220,
+      "source_uexp_sha256": "eb788303a4176e86241513f7ca53f8a64b336cd07fdf79e8a4a9218e60b32c76",
+      "output_uasset_bytes": 14534,
+      "output_uasset_sha256": "cd4b909f1b641735781fce6a11b40c72d18b782b04379afa4cf78827bc99b4bf",
+      "output_uexp_bytes": 15220,
+      "output_uexp_sha256": "bcf9c52fe29d02648c29135f241fb8763ea3dd68259aaca917c3837f23a29e1a",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "OverlaySlot_1",
+          "export_index": 31,
+          "property": "Left",
+          "kind": "float",
+          "value_offset": 7895,
+          "expected": -6.0,
+          "value": -18.0
+        },
+        {
+          "export": "SizeBox_107",
+          "export_index": 43,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 10033,
+          "expected": 48.0,
+          "value": 76.0
+        },
+        {
+          "export": "Txt_Chapter",
+          "export_index": 54,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 11741,
+          "expected": 16,
+          "value": 11
+        },
+        {
+          "export": "Txt_Chapter",
+          "export_index": 54,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "value_offset": 11778,
+          "expected": 30.0,
+          "value": 72.0
+        },
+        {
+          "export": "Txt_Name_1",
+          "export_index": 56,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 12430,
+          "expected": 28,
+          "value": 17
+        },
+        {
+          "export": "Txt_Name_1",
+          "export_index": 56,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "value_offset": 12467,
+          "expected": 50.0,
+          "value": 96.0
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_RenWu/WB_RenWuZhuiZong",
+      "pak_uasset": "pakchunk16-Windows_0_P.pak",
+      "pak_uexp": "pakchunk16-Windows_0_P.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "scalar_edits": [
+        {
+          "export": "VerticalBoxSlot_1",
+          "export_index": 184,
+          "property": "Right",
+          "kind": "float",
+          "expected": 45.0,
+          "value": 12.0
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_RenWu/WB_RenWuZhuiZong",
+      "source_uasset_bytes": 53047,
+      "source_uasset_sha256": "04f18e95541ca878d07d10a33d6697fff399cf60244e2bda11d955040ece763f",
+      "source_uexp_bytes": 122715,
+      "source_uexp_sha256": "50a9eb970188ce604cbe510afc438786e4431cb504b88aa205bfc40340cc705d",
+      "output_uasset_bytes": 53047,
+      "output_uasset_sha256": "04f18e95541ca878d07d10a33d6697fff399cf60244e2bda11d955040ece763f",
+      "output_uexp_bytes": 122715,
+      "output_uexp_sha256": "26767f45fed77470a0be533ac5eb1a94c9d176fc2f3a8384ef87aa5e02822e33",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "VerticalBoxSlot_1",
+          "export_index": 184,
+          "property": "Right",
+          "kind": "float",
+          "value_offset": 113529,
+          "expected": 45.0,
+          "value": 12.0
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_DengLu/ShapeRole/WB_Verdict",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZXKJW_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "Txt_Face_Juechen",
+        "Txt_Face_Yibing",
+        "Txt_Face_Zhuojue",
+        "Txt_Innate_Juechen",
+        "Txt_Innate_Yibing",
+        "Txt_Innate_Zhuojue",
+        "Txt_title_gengu",
+        "Txt_title_gengu_1",
+        "Txt_title_gengu_2",
+        "Txt_title_mianxiang",
+        "Txt_title_mianxiang_1",
+        "Txt_title_mianxiang_2"
+      ],
+      "scalar_edits": [
+        {
+          "export": "Txt_Face_Juechen",
+          "export_index": 249,
+          "property": "Size",
+          "kind": "int",
+          "expected": 20,
+          "value": 13
+        },
+        {
+          "export": "Txt_Face_Juechen",
+          "export_index": 249,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "expected": 1.0,
+          "value": 116.0
+        },
+        {
+          "export": "Txt_Face_Yibing",
+          "export_index": 250,
+          "property": "Size",
+          "kind": "int",
+          "expected": 20,
+          "value": 13
+        },
+        {
+          "export": "Txt_Face_Yibing",
+          "export_index": 250,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "expected": 1.0,
+          "value": 116.0
+        },
+        {
+          "export": "Txt_Face_Zhuojue",
+          "export_index": 251,
+          "property": "Size",
+          "kind": "int",
+          "expected": 20,
+          "value": 13
+        },
+        {
+          "export": "Txt_Face_Zhuojue",
+          "export_index": 251,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "expected": 1.0,
+          "value": 116.0
+        },
+        {
+          "export": "Txt_Innate_Juechen",
+          "export_index": 252,
+          "property": "Size",
+          "kind": "int",
+          "expected": 20,
+          "value": 13
+        },
+        {
+          "export": "Txt_Innate_Juechen",
+          "export_index": 252,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "expected": 1.0,
+          "value": 116.0
+        },
+        {
+          "export": "Txt_Innate_Yibing",
+          "export_index": 253,
+          "property": "Size",
+          "kind": "int",
+          "expected": 20,
+          "value": 13
+        },
+        {
+          "export": "Txt_Innate_Yibing",
+          "export_index": 253,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "expected": 1.0,
+          "value": 116.0
+        },
+        {
+          "export": "Txt_Innate_Zhuojue",
+          "export_index": 254,
+          "property": "Size",
+          "kind": "int",
+          "expected": 20,
+          "value": 13
+        },
+        {
+          "export": "Txt_Innate_Zhuojue",
+          "export_index": 254,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "expected": 1.0,
+          "value": 116.0
+        },
+        {
+          "export": "Txt_title_gengu",
+          "export_index": 255,
+          "property": "Size",
+          "kind": "int",
+          "expected": 20,
+          "value": 13
+        },
+        {
+          "export": "Txt_title_gengu",
+          "export_index": 255,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "expected": 1.0,
+          "value": 116.0
+        },
+        {
+          "export": "Txt_title_gengu_1",
+          "export_index": 256,
+          "property": "Size",
+          "kind": "int",
+          "expected": 20,
+          "value": 13
+        },
+        {
+          "export": "Txt_title_gengu_1",
+          "export_index": 256,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "expected": 1.0,
+          "value": 116.0
+        },
+        {
+          "export": "Txt_title_gengu_2",
+          "export_index": 257,
+          "property": "Size",
+          "kind": "int",
+          "expected": 20,
+          "value": 13
+        },
+        {
+          "export": "Txt_title_gengu_2",
+          "export_index": 257,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "expected": 1.0,
+          "value": 116.0
+        },
+        {
+          "export": "Txt_title_mianxiang",
+          "export_index": 258,
+          "property": "Size",
+          "kind": "int",
+          "expected": 20,
+          "value": 13
+        },
+        {
+          "export": "Txt_title_mianxiang",
+          "export_index": 258,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "expected": 1.0,
+          "value": 116.0
+        },
+        {
+          "export": "Txt_title_mianxiang_1",
+          "export_index": 259,
+          "property": "Size",
+          "kind": "int",
+          "expected": 20,
+          "value": 13
+        },
+        {
+          "export": "Txt_title_mianxiang_1",
+          "export_index": 259,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "expected": 1.0,
+          "value": 116.0
+        },
+        {
+          "export": "Txt_title_mianxiang_2",
+          "export_index": 260,
+          "property": "Size",
+          "kind": "int",
+          "expected": 20,
+          "value": 13
+        },
+        {
+          "export": "Txt_title_mianxiang_2",
+          "export_index": 260,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "expected": 1.0,
+          "value": 116.0
+        },
+        {
+          "export": "Img_bing",
+          "export_index": 53,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            100.0,
+            160.0
+          ],
+          "value": [
+            180.0,
+            160.0
+          ]
+        },
+        {
+          "export": "Img_chen",
+          "export_index": 54,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            120.0,
+            120.0
+          ],
+          "value": [
+            180.0,
+            120.0
+          ]
+        },
+        {
+          "export": "Img_jue",
+          "export_index": 55,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            160.0,
+            160.0
+          ],
+          "value": [
+            210.0,
+            160.0
+          ]
+        },
+        {
+          "export": "Img_jue1",
+          "export_index": 56,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            120.0,
+            120.0
+          ],
+          "value": [
+            196.0,
+            120.0
+          ]
+        },
+        {
+          "export": "Img_yi",
+          "export_index": 58,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            148.0,
+            250.0
+          ],
+          "value": [
+            160.0,
+            250.0
+          ]
+        },
+        {
+          "export": "Img_zhuo",
+          "export_index": 60,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            120.0,
+            200.0
+          ],
+          "value": [
+            186.0,
+            200.0
+          ]
+        },
+        {
+          "export": "CanvasPanelSlot_2",
+          "export_index": 25,
+          "property": "Left",
+          "kind": "float",
+          "expected": 78.0,
+          "value": 48.0
+        },
+        {
+          "export": "CanvasPanelSlot_4",
+          "export_index": 27,
+          "property": "Left",
+          "kind": "float",
+          "expected": 21.0,
+          "value": -4.0
+        },
+        {
+          "export": "CanvasPanelSlot_2",
+          "export_index": 28,
+          "property": "Left",
+          "kind": "float",
+          "expected": 90.0,
+          "value": 50.0
+        },
+        {
+          "export": "CanvasPanelSlot_2",
+          "export_index": 31,
+          "property": "Left",
+          "kind": "float",
+          "expected": 78.0,
+          "value": 40.0
+        },
+        {
+          "export": "CanvasPanelSlot_4",
+          "export_index": 33,
+          "property": "Left",
+          "kind": "float",
+          "expected": 26.0,
+          "value": -7.0
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_DengLu/ShapeRole/WB_Verdict",
+      "source_uasset_bytes": 54008,
+      "source_uasset_sha256": "b8562bbeba59d9b5a5657d27fcbcf99e0ef05359f4b5535fc7b966e2b3ec1cf8",
+      "source_uexp_bytes": 215351,
+      "source_uexp_sha256": "8f81a44279f26c6082d85d73f0ba42c72c7aa184d1fc35c1efba781cf6d433e1",
+      "output_uasset_bytes": 54164,
+      "output_uasset_sha256": "1940ce5db1672529726fb4a60f0febed4c05cf456088fb4d3fc63b83f5de124b",
+      "output_uexp_bytes": 215351,
+      "output_uexp_sha256": "01f270cb712b157caf0184b3663e10a1ef06997ac90f3db717af21ecaf2c240b",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -54
+      ],
+      "bound_font_ref": -135,
+      "changes": [
+        {
+          "widget": "Txt_Face_Juechen",
+          "export_index": 249,
+          "source_font_ref": -54,
+          "bound_font_ref": -135,
+          "property_offset": 199340,
+          "dependency_offsets": [
+            52936
+          ]
+        },
+        {
+          "widget": "Txt_Face_Yibing",
+          "export_index": 250,
+          "source_font_ref": -54,
+          "bound_font_ref": -135,
+          "property_offset": 199818,
+          "dependency_offsets": [
+            52956
+          ]
+        },
+        {
+          "widget": "Txt_Face_Zhuojue",
+          "export_index": 251,
+          "source_font_ref": -54,
+          "bound_font_ref": -135,
+          "property_offset": 200296,
+          "dependency_offsets": [
+            52976
+          ]
+        },
+        {
+          "widget": "Txt_Innate_Juechen",
+          "export_index": 252,
+          "source_font_ref": -54,
+          "bound_font_ref": -135,
+          "property_offset": 200774,
+          "dependency_offsets": [
+            52996
+          ]
+        },
+        {
+          "widget": "Txt_Innate_Yibing",
+          "export_index": 253,
+          "source_font_ref": -54,
+          "bound_font_ref": -135,
+          "property_offset": 201252,
+          "dependency_offsets": [
+            53016
+          ]
+        },
+        {
+          "widget": "Txt_Innate_Zhuojue",
+          "export_index": 254,
+          "source_font_ref": -54,
+          "bound_font_ref": -135,
+          "property_offset": 201730,
+          "dependency_offsets": [
+            53036
+          ]
+        },
+        {
+          "widget": "Txt_title_gengu",
+          "export_index": 255,
+          "source_font_ref": -54,
+          "bound_font_ref": -135,
+          "property_offset": 202206,
+          "dependency_offsets": [
+            53056
+          ]
+        },
+        {
+          "widget": "Txt_title_gengu_1",
+          "export_index": 256,
+          "source_font_ref": -54,
+          "bound_font_ref": -135,
+          "property_offset": 202656,
+          "dependency_offsets": [
+            53076
+          ]
+        },
+        {
+          "widget": "Txt_title_gengu_2",
+          "export_index": 257,
+          "source_font_ref": -54,
+          "bound_font_ref": -135,
+          "property_offset": 203106,
+          "dependency_offsets": [
+            53096
+          ]
+        },
+        {
+          "widget": "Txt_title_mianxiang",
+          "export_index": 258,
+          "source_font_ref": -54,
+          "bound_font_ref": -135,
+          "property_offset": 203556,
+          "dependency_offsets": [
+            53116
+          ]
+        },
+        {
+          "widget": "Txt_title_mianxiang_1",
+          "export_index": 259,
+          "source_font_ref": -54,
+          "bound_font_ref": -135,
+          "property_offset": 204006,
+          "dependency_offsets": [
+            53136
+          ]
+        },
+        {
+          "widget": "Txt_title_mianxiang_2",
+          "export_index": 260,
+          "source_font_ref": -54,
+          "bound_font_ref": -135,
+          "property_offset": 204456,
+          "dependency_offsets": [
+            53156
+          ]
+        }
+      ],
+      "scalar_changes": [
+        {
+          "export": "Txt_Face_Juechen",
+          "export_index": 249,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 199402,
+          "expected": 20,
+          "value": 13
+        },
+        {
+          "export": "Txt_Face_Juechen",
+          "export_index": 249,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "value_offset": 199465,
+          "expected": 1.0,
+          "value": 116.0
+        },
+        {
+          "export": "Txt_Face_Yibing",
+          "export_index": 250,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 199880,
+          "expected": 20,
+          "value": 13
+        },
+        {
+          "export": "Txt_Face_Yibing",
+          "export_index": 250,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "value_offset": 199943,
+          "expected": 1.0,
+          "value": 116.0
+        },
+        {
+          "export": "Txt_Face_Zhuojue",
+          "export_index": 251,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 200358,
+          "expected": 20,
+          "value": 13
+        },
+        {
+          "export": "Txt_Face_Zhuojue",
+          "export_index": 251,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "value_offset": 200421,
+          "expected": 1.0,
+          "value": 116.0
+        },
+        {
+          "export": "Txt_Innate_Juechen",
+          "export_index": 252,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 200836,
+          "expected": 20,
+          "value": 13
+        },
+        {
+          "export": "Txt_Innate_Juechen",
+          "export_index": 252,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "value_offset": 200899,
+          "expected": 1.0,
+          "value": 116.0
+        },
+        {
+          "export": "Txt_Innate_Yibing",
+          "export_index": 253,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 201314,
+          "expected": 20,
+          "value": 13
+        },
+        {
+          "export": "Txt_Innate_Yibing",
+          "export_index": 253,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "value_offset": 201377,
+          "expected": 1.0,
+          "value": 116.0
+        },
+        {
+          "export": "Txt_Innate_Zhuojue",
+          "export_index": 254,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 201792,
+          "expected": 20,
+          "value": 13
+        },
+        {
+          "export": "Txt_Innate_Zhuojue",
+          "export_index": 254,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "value_offset": 201855,
+          "expected": 1.0,
+          "value": 116.0
+        },
+        {
+          "export": "Txt_title_gengu",
+          "export_index": 255,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 202268,
+          "expected": 20,
+          "value": 13
+        },
+        {
+          "export": "Txt_title_gengu",
+          "export_index": 255,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "value_offset": 202331,
+          "expected": 1.0,
+          "value": 116.0
+        },
+        {
+          "export": "Txt_title_gengu_1",
+          "export_index": 256,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 202718,
+          "expected": 20,
+          "value": 13
+        },
+        {
+          "export": "Txt_title_gengu_1",
+          "export_index": 256,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "value_offset": 202781,
+          "expected": 1.0,
+          "value": 116.0
+        },
+        {
+          "export": "Txt_title_gengu_2",
+          "export_index": 257,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 203168,
+          "expected": 20,
+          "value": 13
+        },
+        {
+          "export": "Txt_title_gengu_2",
+          "export_index": 257,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "value_offset": 203231,
+          "expected": 1.0,
+          "value": 116.0
+        },
+        {
+          "export": "Txt_title_mianxiang",
+          "export_index": 258,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 203618,
+          "expected": 20,
+          "value": 13
+        },
+        {
+          "export": "Txt_title_mianxiang",
+          "export_index": 258,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "value_offset": 203681,
+          "expected": 1.0,
+          "value": 116.0
+        },
+        {
+          "export": "Txt_title_mianxiang_1",
+          "export_index": 259,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 204068,
+          "expected": 20,
+          "value": 13
+        },
+        {
+          "export": "Txt_title_mianxiang_1",
+          "export_index": 259,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "value_offset": 204131,
+          "expected": 1.0,
+          "value": 116.0
+        },
+        {
+          "export": "Txt_title_mianxiang_2",
+          "export_index": 260,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 204518,
+          "expected": 20,
+          "value": 13
+        },
+        {
+          "export": "Txt_title_mianxiang_2",
+          "export_index": 260,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "value_offset": 204581,
+          "expected": 1.0,
+          "value": 116.0
+        },
+        {
+          "export": "Img_bing",
+          "export_index": 53,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 16372,
+          "expected": [
+            100.0,
+            160.0
+          ],
+          "value": [
+            180.0,
+            160.0
+          ]
+        },
+        {
+          "export": "Img_chen",
+          "export_index": 54,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 16686,
+          "expected": [
+            120.0,
+            120.0
+          ],
+          "value": [
+            180.0,
+            120.0
+          ]
+        },
+        {
+          "export": "Img_jue",
+          "export_index": 55,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 17000,
+          "expected": [
+            160.0,
+            160.0
+          ],
+          "value": [
+            210.0,
+            160.0
+          ]
+        },
+        {
+          "export": "Img_jue1",
+          "export_index": 56,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 17312,
+          "expected": [
+            120.0,
+            120.0
+          ],
+          "value": [
+            196.0,
+            120.0
+          ]
+        },
+        {
+          "export": "Img_yi",
+          "export_index": 58,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 17950,
+          "expected": [
+            148.0,
+            250.0
+          ],
+          "value": [
+            160.0,
+            250.0
+          ]
+        },
+        {
+          "export": "Img_zhuo",
+          "export_index": 60,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 18704,
+          "expected": [
+            120.0,
+            200.0
+          ],
+          "value": [
+            186.0,
+            200.0
+          ]
+        },
+        {
+          "export": "CanvasPanelSlot_2",
+          "export_index": 25,
+          "property": "Left",
+          "kind": "float",
+          "value_offset": 9606,
+          "expected": 78.0,
+          "value": 48.0
+        },
+        {
+          "export": "CanvasPanelSlot_4",
+          "export_index": 27,
+          "property": "Left",
+          "kind": "float",
+          "value_offset": 10142,
+          "expected": 21.0,
+          "value": -4.0
+        },
+        {
+          "export": "CanvasPanelSlot_2",
+          "export_index": 28,
+          "property": "Left",
+          "kind": "float",
+          "value_offset": 10410,
+          "expected": 90.0,
+          "value": 50.0
+        },
+        {
+          "export": "CanvasPanelSlot_2",
+          "export_index": 31,
+          "property": "Left",
+          "kind": "float",
+          "value_offset": 11042,
+          "expected": 78.0,
+          "value": 40.0
+        },
+        {
+          "export": "CanvasPanelSlot_4",
+          "export_index": 33,
+          "property": "Left",
+          "kind": "float",
+          "value_offset": 11578,
+          "expected": 26.0,
+          "value": -7.0
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_DengLu/ShapeRole/WB_Naming",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "EdiTxt_MainName",
+        "EdiTxt_SubName",
+        "Text_Name",
+        "Text_Name_1"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_DengLu/ShapeRole/WB_Naming",
+      "source_uasset_bytes": 23825,
+      "source_uasset_sha256": "8ac5c63095f8696e11870662a079d9c6648b356225f0966696b737f2445bf096",
+      "source_uexp_bytes": 33684,
+      "source_uexp_sha256": "4fc0f31efaae6d902e02c67c716672ac3a62c948a84b4cbbea120ed298269104",
+      "output_uasset_bytes": 23981,
+      "output_uasset_sha256": "4e2e56b2663ce46871c464ab023151ceb7c66402728833246d08009c6e5aa2bf",
+      "output_uexp_bytes": 33684,
+      "output_uexp_sha256": "8061d03d08ff2716318db407d0ac640fde0776f50aa85010d186cfa5de97b321",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -43
+      ],
+      "bound_font_ref": -116,
+      "changes": [
+        {
+          "widget": "EdiTxt_MainName",
+          "export_index": 31,
+          "source_font_ref": -43,
+          "bound_font_ref": -116,
+          "property_offset": 20538,
+          "dependency_offsets": [
+            22821
+          ]
+        },
+        {
+          "widget": "EdiTxt_SubName",
+          "export_index": 32,
+          "source_font_ref": -43,
+          "bound_font_ref": -116,
+          "property_offset": 21720,
+          "dependency_offsets": [
+            22845
+          ]
+        },
+        {
+          "widget": "Text_Name",
+          "export_index": 66,
+          "source_font_ref": -43,
+          "bound_font_ref": -116,
+          "property_offset": 28657,
+          "dependency_offsets": [
+            23425
+          ]
+        },
+        {
+          "widget": "Text_Name_1",
+          "export_index": 67,
+          "source_font_ref": -43,
+          "bound_font_ref": -116,
+          "property_offset": 28928,
+          "dependency_offsets": [
+            23445
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_DengLu/ShapeRole/WB_NamingVerdict",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": [
+        "FZLanTYJW_Font",
+        "FZShengSKSJW_Zhong_Font"
+      ],
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [
+        "TextBlock_41",
+        "Txt_banji",
+        "Txt_daji",
+        "Txt_shenhou",
+        "Txt_xiaoji",
+        "Txt_zhongji"
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_DengLu/ShapeRole/WB_NamingVerdict",
+      "source_uasset_bytes": 11333,
+      "source_uasset_sha256": "4a68118ec985e4c92ec93b818d064db30cd99eca996aa91d9407cad7deeb1644",
+      "source_uexp_bytes": 12982,
+      "source_uexp_sha256": "62ff6e5682f89b9c5ed2c468faf90d003b92847ee0e1f905a592e1439a8577c1",
+      "output_uasset_bytes": 11489,
+      "output_uasset_sha256": "8ece6b8415237f34f152342cc4e821cca1f2b54025b7718b1a8237b6436c8cd9",
+      "output_uexp_bytes": 12982,
+      "output_uexp_sha256": "563121d40b192c4ef6b29c196faee2dd48b0cfe14d1715eae5a98536293ed945",
+      "header_delta": 156,
+      "added_names": 2,
+      "added_imports": 2,
+      "source_font_refs": [
+        -25,
+        -26
+      ],
+      "bound_font_ref": -61,
+      "changes": [
+        {
+          "widget": "TextBlock_41",
+          "export_index": 22,
+          "source_font_ref": -26,
+          "bound_font_ref": -61,
+          "property_offset": 8576,
+          "dependency_offsets": [
+            10997
+          ]
+        },
+        {
+          "widget": "Txt_banji",
+          "export_index": 24,
+          "source_font_ref": -25,
+          "bound_font_ref": -61,
+          "property_offset": 9333,
+          "dependency_offsets": [
+            11033
+          ]
+        },
+        {
+          "widget": "Txt_daji",
+          "export_index": 25,
+          "source_font_ref": -25,
+          "bound_font_ref": -61,
+          "property_offset": 9803,
+          "dependency_offsets": [
+            11053
+          ]
+        },
+        {
+          "widget": "Txt_shenhou",
+          "export_index": 26,
+          "source_font_ref": -25,
+          "bound_font_ref": -61,
+          "property_offset": 10519,
+          "dependency_offsets": [
+            11073
+          ]
+        },
+        {
+          "widget": "Txt_xiaoji",
+          "export_index": 27,
+          "source_font_ref": -25,
+          "bound_font_ref": -61,
+          "property_offset": 11018,
+          "dependency_offsets": [
+            11093
+          ]
+        },
+        {
+          "widget": "Txt_zhongji",
+          "export_index": 28,
+          "source_font_ref": -25,
+          "bound_font_ref": -61,
+          "property_offset": 11488,
+          "dependency_offsets": [
+            11113
+          ]
+        }
+      ],
+      "scalar_changes": []
+    },
+    {
+      "rel_path": "UI_DengLu/TianRenWuWen/WB_TianRenWuWen_New",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "scalar_edits": [
+        {
+          "export": "CanvasPanelSlot_1",
+          "export_index": 3,
+          "property": "Left",
+          "kind": "float",
+          "expected": -108.0,
+          "value": -158.0
+        },
+        {
+          "export": "CanvasPanelSlot_1",
+          "export_index": 3,
+          "property": "Top",
+          "kind": "float",
+          "expected": -380.0,
+          "value": -210.0
+        },
+        {
+          "export": "CanvasPanelSlot_1",
+          "export_index": 3,
+          "property": "Right",
+          "kind": "float",
+          "expected": 183.42857,
+          "value": 312.0
+        },
+        {
+          "export": "VerticalBoxSlot_1",
+          "export_index": 143,
+          "property": "Top",
+          "kind": "float",
+          "expected": 5.0,
+          "value": 0.0
+        },
+        {
+          "export": "Image_1",
+          "export_index": 18,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            47.0,
+            180.0
+          ],
+          "value": [
+            300.0,
+            44.0
+          ]
+        },
+        {
+          "export": "Image_2",
+          "export_index": 19,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            47.0,
+            43.0
+          ],
+          "value": [
+            300.0,
+            82.0
+          ]
+        },
+        {
+          "export": "Image_3",
+          "export_index": 20,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            47.0,
+            110.0
+          ],
+          "value": [
+            300.0,
+            82.0
+          ]
+        },
+        {
+          "export": "Image_4",
+          "export_index": 21,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            47.0,
+            141.0
+          ],
+          "value": [
+            300.0,
+            82.0
+          ]
+        },
+        {
+          "export": "Image_5",
+          "export_index": 22,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            47.0,
+            40.0
+          ],
+          "value": [
+            300.0,
+            44.0
+          ]
+        },
+        {
+          "export": "ZCMatAnim_Q",
+          "export_index": 156,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "expected": [
+            47.0,
+            559.0
+          ],
+          "value": [
+            300.0,
+            334.0
+          ]
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_DengLu/TianRenWuWen/WB_TianRenWuWen_New",
+      "source_uasset_bytes": 31600,
+      "source_uasset_sha256": "5de5e7cf7f0b20d1331d3489b7705b013b0aae2f4b23160d0d0dfa0c11ba470f",
+      "source_uexp_bytes": 120555,
+      "source_uexp_sha256": "7265f97fcc331279c8f4e4ea109de5f721ba4acedc358e29c1a783b55e10790d",
+      "output_uasset_bytes": 31600,
+      "output_uasset_sha256": "5de5e7cf7f0b20d1331d3489b7705b013b0aae2f4b23160d0d0dfa0c11ba470f",
+      "output_uexp_bytes": 120555,
+      "output_uexp_sha256": "7f309c8036f66f386e54ee0b85e3b12360e9965ef013567e8aa1a8355e43412c",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "CanvasPanelSlot_1",
+          "export_index": 3,
+          "property": "Left",
+          "kind": "float",
+          "value_offset": 1304,
+          "expected": -108.0,
+          "value": -158.0
+        },
+        {
+          "export": "CanvasPanelSlot_1",
+          "export_index": 3,
+          "property": "Top",
+          "kind": "float",
+          "value_offset": 1333,
+          "expected": -380.0,
+          "value": -210.0
+        },
+        {
+          "export": "CanvasPanelSlot_1",
+          "export_index": 3,
+          "property": "Right",
+          "kind": "float",
+          "value_offset": 1362,
+          "expected": 183.42857,
+          "value": 312.0
+        },
+        {
+          "export": "VerticalBoxSlot_1",
+          "export_index": 143,
+          "property": "Top",
+          "kind": "float",
+          "value_offset": 113792,
+          "expected": 5.0,
+          "value": 0.0
+        },
+        {
+          "export": "Image_1",
+          "export_index": 18,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 4426,
+          "expected": [
+            47.0,
+            180.0
+          ],
+          "value": [
+            300.0,
+            44.0
+          ]
+        },
+        {
+          "export": "Image_2",
+          "export_index": 19,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 4761,
+          "expected": [
+            47.0,
+            43.0
+          ],
+          "value": [
+            300.0,
+            82.0
+          ]
+        },
+        {
+          "export": "Image_3",
+          "export_index": 20,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 5218,
+          "expected": [
+            47.0,
+            110.0
+          ],
+          "value": [
+            300.0,
+            82.0
+          ]
+        },
+        {
+          "export": "Image_4",
+          "export_index": 21,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 5553,
+          "expected": [
+            47.0,
+            141.0
+          ],
+          "value": [
+            300.0,
+            82.0
+          ]
+        },
+        {
+          "export": "Image_5",
+          "export_index": 22,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 5888,
+          "expected": [
+            47.0,
+            40.0
+          ],
+          "value": [
+            300.0,
+            44.0
+          ]
+        },
+        {
+          "export": "ZCMatAnim_Q",
+          "export_index": 156,
+          "property": "ImageSize",
+          "kind": "vector2d",
+          "value_offset": 120445,
+          "expected": [
+            47.0,
+            559.0
+          ],
+          "value": [
+            300.0,
+            334.0
+          ]
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_FeaturedEvent/WB_NewVersionPreview_S5",
+      "pak_uasset": "pakchunk16-Windows_0_P.pak",
+      "pak_uexp": "pakchunk16-Windows_0_P.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "inline_ftext_replacements": [
+        {
+          "old_text": "*新赛季更多信息仙友可访问官方网站查看。",
+          "new_text": "*Xem thêm thông tin mùa giải mới tại trang chủ chính thức."
+        }
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_FeaturedEvent/WB_NewVersionPreview_S5",
+      "source_uasset_bytes": 29496,
+      "source_uasset_sha256": "cb3dae518c55ceca0c8bddd74c69ed01409685a6608e36e48cfbeca4410c90c3",
+      "source_uexp_bytes": 57967,
+      "source_uexp_sha256": "c450d0615b233924ea6e7844e343d61df85c115583cd6ca015f9eaa174d391b4",
+      "output_uasset_bytes": 29496,
+      "output_uasset_sha256": "b060b8c806dd4dc43bf69c2bd0cb5a4a854007b601dab2dc6abfdd96b4853b25",
+      "output_uexp_bytes": 58043,
+      "output_uexp_sha256": "e6308063267b3553280e377fa25ded3a058b94926f3f6b548032b4a52da60f05",
+      "header_delta": 0,
+      "inline_ftext_applied": [
+        {
+          "export": "TextBlock",
+          "export_index": 94,
+          "uexp_off": 51472,
+          "delta": 76
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_TongYongTuJian/WB_TongYongTuJian_Main",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows_0_P.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "guid_remaps": [
+        {
+          "old": "A2D7CB824D50543A5E718FBCEE9CB02E",
+          "new": "A2D7CB824D50543A5E718FBCEE9CB02F"
+        }
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_TongYongTuJian/WB_TongYongTuJian_Main",
+      "source_uasset_bytes": 39511,
+      "source_uasset_sha256": "26fd4b643859606f4071c992f2823d888e2feea4754be48d6f5deb687888dd9b",
+      "source_uexp_bytes": 63308,
+      "source_uexp_sha256": "2cc258b07cc498fee3534fab6d13fe8b591c9463ee199ad48ba3c5f2f72198c5",
+      "output_uasset_bytes": 39511,
+      "output_uasset_sha256": "26fd4b643859606f4071c992f2823d888e2feea4754be48d6f5deb687888dd9b",
+      "output_uexp_bytes": 63308,
+      "output_uexp_sha256": "25bd40498ae4014bf9d31b360754c5a9ff2e0d90b107b3175443b383f76d0c03",
+      "header_delta": 0,
+      "guid_remaps_applied": [
+        {
+          "old": "A2D7CB824D50543A5E718FBCEE9CB02E",
+          "new": "A2D7CB824D50543A5E718FBCEE9CB02F",
+          "offset": 55902
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_XunBao/WB_XunBao_Main",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows_0_P.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "guid_remaps": [
+        {
+          "old": "A2D7CB824D50543A5E718FBCEE9CB02E",
+          "new": "A2D7CB824D50543A5E718FBCEE9CB030"
+        }
+      ],
+      "scalar_edits": [],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_XunBao/WB_XunBao_Main",
+      "source_uasset_bytes": 49449,
+      "source_uasset_sha256": "2d80bf8d9906e6bbe3a6d2b815bc0d82b681f8e655b9cd857d387fc145cb4ebd",
+      "source_uexp_bytes": 204419,
+      "source_uexp_sha256": "424ddbca3d1cfc16b43d5724c789df620e8604e132d165ba9c47919392dfe900",
+      "output_uasset_bytes": 49449,
+      "output_uasset_sha256": "2d80bf8d9906e6bbe3a6d2b815bc0d82b681f8e655b9cd857d387fc145cb4ebd",
+      "output_uexp_bytes": 204419,
+      "output_uexp_sha256": "20b5979b8d52363ff4087c32e2ff2a0c3232bcf5eb2ca6e1c8e5a55fb5f86e75",
+      "header_delta": 0,
+      "guid_remaps_applied": [
+        {
+          "old": "A2D7CB824D50543A5E718FBCEE9CB02E",
+          "new": "A2D7CB824D50543A5E718FBCEE9CB030",
+          "offset": 194928
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_RenWu/UI_RenWu_Memory/WB_Memory_Node_Scene_Item",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "scalar_edits": [
+        {
+          "export": "SizeBox_26",
+          "export_index": 49,
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 53.67875,
+          "value": 118.0
+        },
+        {
+          "export": "Txt_NodeName",
+          "export_index": 57,
+          "property": "Size",
+          "kind": "int",
+          "expected": 12,
+          "value": 10
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_RenWu/UI_RenWu_Memory/WB_Memory_Node_Scene_Item",
+      "source_uasset_bytes": 24839,
+      "source_uasset_sha256": "335e53559a2c7b3608ffddaf838728fef0bfb0a26f169d0a488ac74017eb2c6b",
+      "source_uexp_bytes": 40823,
+      "source_uexp_sha256": "7e0a7a9909d33ac7dbcefd6ad9b5ff9803557141a2ca7c0dcd6afc35769ba3d4",
+      "output_uasset_bytes": 24839,
+      "output_uasset_sha256": "335e53559a2c7b3608ffddaf838728fef0bfb0a26f169d0a488ac74017eb2c6b",
+      "output_uexp_bytes": 40823,
+      "output_uexp_sha256": "459f8e9497acf86ee668ad8547b3aba8b49f4d74db91a29d118a1a7eb0d07ffd",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "SizeBox_26",
+          "export_index": 49,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 26479,
+          "expected": 53.67875,
+          "value": 118.0
+        },
+        {
+          "export": "Txt_NodeName",
+          "export_index": 57,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 29028,
+          "expected": 12,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_TongYongTuJian/WB_TuJian_YiJiXiaoRukou_item1",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "scalar_edits": [
+        {
+          "export": "Txt_ShangMingZi",
+          "export_index": 145,
+          "property": "Size",
+          "kind": "int",
+          "expected": 18,
+          "value": 13
+        },
+        {
+          "export": "Txt_XiaMingZi",
+          "export_index": 146,
+          "property": "Size",
+          "kind": "int",
+          "expected": 18,
+          "value": 13
+        },
+        {
+          "export": "Txt_YouShangMingZi",
+          "export_index": 147,
+          "property": "Size",
+          "kind": "int",
+          "expected": 18,
+          "value": 13
+        },
+        {
+          "export": "Txt_YouXiaMingZi",
+          "export_index": 148,
+          "property": "Size",
+          "kind": "int",
+          "expected": 18,
+          "value": 13
+        },
+        {
+          "export": "Txt_ZuoShangMingZi",
+          "export_index": 149,
+          "property": "Size",
+          "kind": "int",
+          "expected": 18,
+          "value": 13
+        },
+        {
+          "export": "Txt_ZuoXiaMingZi",
+          "export_index": 150,
+          "property": "Size",
+          "kind": "int",
+          "expected": 18,
+          "value": 13
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_TongYongTuJian/WB_TuJian_YiJiXiaoRukou_item1",
+      "source_uasset_bytes": 28480,
+      "source_uasset_sha256": "b6c62b12fca67c8ed4833327ea0c65493bcd038e8ebbdcebe59c7adbc7bfc210",
+      "source_uexp_bytes": 101169,
+      "source_uexp_sha256": "a740fadfa401197114d1c67df62199217acfbcb940b7fadede0fa0c2407acef9",
+      "output_uasset_bytes": 28480,
+      "output_uasset_sha256": "b6c62b12fca67c8ed4833327ea0c65493bcd038e8ebbdcebe59c7adbc7bfc210",
+      "output_uexp_bytes": 101169,
+      "output_uexp_sha256": "16fcbd374d376a9765c8334800c304b35ef79c7bb1db18e3a3326b51ea23f1f2",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "Txt_ShangMingZi",
+          "export_index": 145,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 95771,
+          "expected": 18,
+          "value": 13
+        },
+        {
+          "export": "Txt_XiaMingZi",
+          "export_index": 146,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 96235,
+          "expected": 18,
+          "value": 13
+        },
+        {
+          "export": "Txt_YouShangMingZi",
+          "export_index": 147,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 96699,
+          "expected": 18,
+          "value": 13
+        },
+        {
+          "export": "Txt_YouXiaMingZi",
+          "export_index": 148,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 97163,
+          "expected": 18,
+          "value": 13
+        },
+        {
+          "export": "Txt_ZuoShangMingZi",
+          "export_index": 149,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 97627,
+          "expected": 18,
+          "value": 13
+        },
+        {
+          "export": "Txt_ZuoXiaMingZi",
+          "export_index": 150,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 98091,
+          "expected": 18,
+          "value": 13
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_PlayCenter/WB_PlayCenter_Main",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows_0_P.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "scalar_edits": [
+        {
+          "export": "SizeBox",
+          "export_index": 169,
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 144.0,
+          "value": 184.0
+        },
+        {
+          "export": "SizeBox_1",
+          "export_index": 170,
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 144.0,
+          "value": 184.0
+        },
+        {
+          "export": "SizeBox_5",
+          "export_index": 171,
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 144.0,
+          "value": 184.0
+        },
+        {
+          "export": "SizeBox_6",
+          "export_index": 172,
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 144.0,
+          "value": 184.0
+        },
+        {
+          "export": "SizeBox_8",
+          "export_index": 173,
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 144.0,
+          "value": 184.0
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_PlayCenter/WB_PlayCenter_Main",
+      "source_uasset_bytes": 49553,
+      "source_uasset_sha256": "ab33fd3e9f362464a9895c20801b4766b45e7649dad5be82b9173b0e68f6cd46",
+      "source_uexp_bytes": 123161,
+      "source_uexp_sha256": "14d272a38f44611842cbe81025b606826970499b4e5c8877569bb8978a9e24a5",
+      "output_uasset_bytes": 49553,
+      "output_uasset_sha256": "ab33fd3e9f362464a9895c20801b4766b45e7649dad5be82b9173b0e68f6cd46",
+      "output_uexp_bytes": 123161,
+      "output_uexp_sha256": "59f99471275bd29b72b7ef68d6edf9cd143cf680eec3aa48a495b381298e32af",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "SizeBox",
+          "export_index": 169,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 102859,
+          "expected": 144.0,
+          "value": 184.0
+        },
+        {
+          "export": "SizeBox_1",
+          "export_index": 170,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 103051,
+          "expected": 144.0,
+          "value": 184.0
+        },
+        {
+          "export": "SizeBox_5",
+          "export_index": 171,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 103243,
+          "expected": 144.0,
+          "value": 184.0
+        },
+        {
+          "export": "SizeBox_6",
+          "export_index": 172,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 103435,
+          "expected": 144.0,
+          "value": 184.0
+        },
+        {
+          "export": "SizeBox_8",
+          "export_index": 173,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 103627,
+          "expected": 144.0,
+          "value": 184.0
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_Activity/WB_Activity_Table1_Item",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "scalar_edits": [
+        {
+          "export": "SizeBox_9",
+          "export_index": 6,
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 102.0,
+          "value": 134.0
+        },
+        {
+          "export": "Txt_Table1",
+          "export_index": 8,
+          "property": "Size",
+          "kind": "int",
+          "expected": 14,
+          "value": 11
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_Activity/WB_Activity_Table1_Item",
+      "source_uasset_bytes": 7352,
+      "source_uasset_sha256": "bb006a513edc569658b5ca7802d78272f328f5ba4e3e3b500f9584d4f335d18d",
+      "source_uexp_bytes": 4889,
+      "source_uexp_sha256": "2461c16cf3a98ad119f95b5ae4e5fd8198f051bdd9af2f4187f1667baeb93d40",
+      "output_uasset_bytes": 7352,
+      "output_uasset_sha256": "bb006a513edc569658b5ca7802d78272f328f5ba4e3e3b500f9584d4f335d18d",
+      "output_uexp_bytes": 4889,
+      "output_uexp_sha256": "be9eda2f2d4d967b0fe554bdff4b839544ad2077f822e8049d89e7d395af26fb",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "SizeBox_9",
+          "export_index": 6,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 3537,
+          "expected": 102.0,
+          "value": 134.0
+        },
+        {
+          "export": "Txt_Table1",
+          "export_index": 8,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 4159,
+          "expected": 14,
+          "value": 11
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_Gacha/WB_Gacha_Main",
+      "pak_uasset": "pakchunk16-Windows_0_P.pak",
+      "pak_uexp": "pakchunk16-Windows_0_P.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "scalar_edits": [
+        {
+          "export": "Txt_JackpotRemain_GuYu",
+          "export_index": 444,
+          "property": "Size",
+          "kind": "int",
+          "expected": 32,
+          "value": 28
+        },
+        {
+          "export": "Txt_JackpotRemain_Timed",
+          "export_index": 447,
+          "property": "Size",
+          "kind": "int",
+          "expected": 32,
+          "value": 28
+        },
+        {
+          "export": "Txt_JackpotRemain_YunShang",
+          "export_index": 448,
+          "property": "Size",
+          "kind": "int",
+          "expected": 32,
+          "value": 28
+        },
+        {
+          "export": "Txt_PrizeName_Tail",
+          "export_index": 451,
+          "property": "Size",
+          "kind": "int",
+          "expected": 14,
+          "value": 11
+        },
+        {
+          "export": "Txt_Tips",
+          "export_index": 456,
+          "property": "Size",
+          "kind": "int",
+          "expected": 12,
+          "value": 10
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_Gacha/WB_Gacha_Main",
+      "source_uasset_bytes": 96950,
+      "source_uasset_sha256": "1050c9b8311e8c4d9fa640dd13705bd9095f22385075151379440ce761ded52c",
+      "source_uexp_bytes": 248192,
+      "source_uexp_sha256": "d257a6365469d8d036396a62bccd394ca7540a0f62cb12e075197a4f4ae60741",
+      "output_uasset_bytes": 96950,
+      "output_uasset_sha256": "1050c9b8311e8c4d9fa640dd13705bd9095f22385075151379440ce761ded52c",
+      "output_uexp_bytes": 248192,
+      "output_uexp_sha256": "4e3f57fedfe9496bac2a32f05fb4b041e17d887768ed792cbdd70f07a628615d",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "Txt_JackpotRemain_GuYu",
+          "export_index": 444,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 222095,
+          "expected": 32,
+          "value": 28
+        },
+        {
+          "export": "Txt_JackpotRemain_Timed",
+          "export_index": 447,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 223466,
+          "expected": 32,
+          "value": 28
+        },
+        {
+          "export": "Txt_JackpotRemain_YunShang",
+          "export_index": 448,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 224004,
+          "expected": 32,
+          "value": 28
+        },
+        {
+          "export": "Txt_PrizeName_Tail",
+          "export_index": 451,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 225432,
+          "expected": 14,
+          "value": 11
+        },
+        {
+          "export": "Txt_Tips",
+          "export_index": 456,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 227660,
+          "expected": 12,
+          "value": 10
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_Map/MapChapter/WB_MapChapter_Item",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "scalar_edits": [
+        {
+          "export": "SizeBox_36",
+          "export_index": 27,
+          "property": "WidthOverride",
+          "kind": "float",
+          "expected": 240.0,
+          "value": 268.0
+        },
+        {
+          "export": "Txt_MapName",
+          "export_index": 32,
+          "property": "Size",
+          "kind": "int",
+          "expected": 12,
+          "value": 10
+        },
+        {
+          "export": "Txt_UnlockLv",
+          "export_index": 34,
+          "property": "Size",
+          "kind": "int",
+          "expected": 10,
+          "value": 8
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_Map/MapChapter/WB_MapChapter_Item",
+      "source_uasset_bytes": 17115,
+      "source_uasset_sha256": "b775c8026dcf2ae77324d2d2f4d4d0dd13627ca17f19aa39d1e0550294f008f5",
+      "source_uexp_bytes": 17963,
+      "source_uexp_sha256": "d6117e2df395431a215dd2f9c5c9b44aad0d3caf073a837c50d8c734f764d2a3",
+      "output_uasset_bytes": 17115,
+      "output_uasset_sha256": "b775c8026dcf2ae77324d2d2f4d4d0dd13627ca17f19aa39d1e0550294f008f5",
+      "output_uexp_bytes": 17963,
+      "output_uexp_sha256": "63866ce086bb59501ec8c2faf3b662983e6c429b590bacf90fb98c6fabdf0953",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "SizeBox_36",
+          "export_index": 27,
+          "property": "WidthOverride",
+          "kind": "float",
+          "value_offset": 12066,
+          "expected": 240.0,
+          "value": 268.0
+        },
+        {
+          "export": "Txt_MapName",
+          "export_index": 32,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 14045,
+          "expected": 12,
+          "value": 10
+        },
+        {
+          "export": "Txt_UnlockLv",
+          "export_index": 34,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 14876,
+          "expected": 10,
+          "value": 8
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_Map/MapChapter/WB_MapChapter_Content_Item",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "scalar_edits": [
+        {
+          "export": "Txt_Content",
+          "export_index": 60,
+          "property": "Size",
+          "kind": "int",
+          "expected": 12,
+          "value": 10
+        },
+        {
+          "export": "Txt_Content",
+          "export_index": 60,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "expected": 300.0,
+          "value": 215.0
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_Map/MapChapter/WB_MapChapter_Content_Item",
+      "source_uasset_bytes": 21354,
+      "source_uasset_sha256": "d9db21b3639cb9ebec3e7aa03ba0cd409afacade4ba7ba529655e20332d4f1d9",
+      "source_uexp_bytes": 20735,
+      "source_uexp_sha256": "5014a663156ce00dc1df9e639169589316518f7977568251fbaee0588f4ebc9b",
+      "output_uasset_bytes": 21354,
+      "output_uasset_sha256": "d9db21b3639cb9ebec3e7aa03ba0cd409afacade4ba7ba529655e20332d4f1d9",
+      "output_uexp_bytes": 20735,
+      "output_uexp_sha256": "4fe9ae329a38485cca4a240a84dfcd8c4a0c783949f621ab924b6e0a4c9e0d5f",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "Txt_Content",
+          "export_index": 60,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 16367,
+          "expected": 12,
+          "value": 10
+        },
+        {
+          "export": "Txt_Content",
+          "export_index": 60,
+          "property": "WrapTextAt",
+          "kind": "float",
+          "value_offset": 16404,
+          "expected": 300.0,
+          "value": 215.0
+        }
+      ]
+    },
+    {
+      "rel_path": "UI_HuiLiu/WB_HuiLiu_Main",
+      "pak_uasset": "pakchunk16-Windows.pak",
+      "pak_uexp": "pakchunk16-Windows_0_P.pak",
+      "target_font": "FZShengSKSJW_Zhong_Font",
+      "bind_font": "WOJD_HV_PlayerName_Font",
+      "bind_package": "/Game/UI/UI_Texture/UI_ziti/WOJD_HV_PlayerName_Font",
+      "widgets": [],
+      "scalar_edits": [
+        {
+          "export": "Txt_HuiLiuDes_5",
+          "export_index": 258,
+          "property": "Size",
+          "kind": "int",
+          "expected": 12,
+          "value": 10
+        },
+        {
+          "export": "Txt_HuiLiuDes_6",
+          "export_index": 259,
+          "property": "Size",
+          "kind": "int",
+          "expected": 12,
+          "value": 9
+        },
+        {
+          "export": "Txt_TimeTitle",
+          "export_index": 269,
+          "property": "Size",
+          "kind": "int",
+          "expected": 10,
+          "value": 9
+        },
+        {
+          "export": "Txt_TimeTitle2",
+          "export_index": 270,
+          "property": "Size",
+          "kind": "int",
+          "expected": 10,
+          "value": 8
+        }
+      ],
+      "emit_hud": true,
+      "asset_path": "ZhuxianClient/Content/UI/UI_HuiLiu/WB_HuiLiu_Main",
+      "source_uasset_bytes": 66040,
+      "source_uasset_sha256": "8f494efc7ccc51a4db2bd60cf6d01e89e34c1defd398b36ac73610e04d1fc286",
+      "source_uexp_bytes": 150344,
+      "source_uexp_sha256": "539029a73e496ec0cef27ebc0e4b602b57a634f007222f0ae34761623f311786",
+      "output_uasset_bytes": 66040,
+      "output_uasset_sha256": "8f494efc7ccc51a4db2bd60cf6d01e89e34c1defd398b36ac73610e04d1fc286",
+      "output_uexp_bytes": 150344,
+      "output_uexp_sha256": "4be298c218e84344c3b55e373451f7a544c6576ace35e9e5fedac9ff9a485412",
+      "header_delta": 0,
+      "added_names": 0,
+      "added_imports": 0,
+      "source_font_refs": [],
+      "bound_font_ref": null,
+      "changes": [],
+      "scalar_changes": [
+        {
+          "export": "Txt_HuiLiuDes_5",
+          "export_index": 258,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 128978,
+          "expected": 12,
+          "value": 10
+        },
+        {
+          "export": "Txt_HuiLiuDes_6",
+          "export_index": 259,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 129477,
+          "expected": 12,
+          "value": 9
+        },
+        {
+          "export": "Txt_TimeTitle",
+          "export_index": 269,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 133773,
+          "expected": 10,
+          "value": 9
+        },
+        {
+          "export": "Txt_TimeTitle2",
+          "export_index": 270,
+          "property": "Size",
+          "kind": "int",
+          "value_offset": 134224,
+          "expected": 10,
+          "value": 8
+        }
+      ]
+    }
+  ]
+}

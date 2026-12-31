@@ -1,3 +1,8 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:b2c3c00b04a837c74dc5fe78575530c6b43ba646fa297b01c30f36d26acce7a9
-size 112
+1 = 无限制
+2 = 未知职业
+3 = 全部门派
+4 = 无
+5 = 全部阵营
+6 = 中立
+7 = 逍遥
+8 = 天衡

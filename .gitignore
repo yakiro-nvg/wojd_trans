@@ -29,3 +29,11 @@ translations/*.conflicts.ndjson
 /reports/*.sources.ndjson
 /reports/*.json
 !/reports/quality-vi.json
+/translations/vi.residual.ndjson
+/translations/vi.quality.ndjson
+/translations/vi.native.ndjson
+/translations/legacy/vi.ndjson
+/translations/legacy/en.ndjson
+/resources/legacy-locres/overrides.ndjson
+/resources/locres/gamedata.ndjson
+/resources/locres/content.ndjson

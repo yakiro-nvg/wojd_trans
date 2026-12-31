@@ -1,3 +1,6 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:10200c1b1e872d8ef1433bd7c2c62f50bfd8432cb0144ced38f7de1d11763b09
-size 151
+TitleName = 万象星枢
+LevelText = 等级{0}
+NextLevel = 预计{0}后开放
+DayText = {0}天
+LessDayText = 少于1天
+NoEffect = 当前无效果

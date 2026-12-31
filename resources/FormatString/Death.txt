@@ -1,3 +1,4 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:032c251c91f55b5ea6e0f85d1403dc98ae2ac1924b7a0a932ed4eb8e180caaa4
-size 63
+1 = 正在被{0}复活
+2 = [未知]
+3 = {0}米
+4 = 已就绪

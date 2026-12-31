@@ -1,0 +1,8 @@
+AddEmoji = 添加表情
+AddAction = 添加动作
+
+DeleteTipMsg = 是否要删除该自定义表情
+
+NoneBigEmoji = 无解锁表情
+
+EmojiCountText = {0}/{1}

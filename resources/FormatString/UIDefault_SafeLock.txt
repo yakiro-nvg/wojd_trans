@@ -1,3 +1,9 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:96efea99f3576a8a5e300cc8176e06d6482872e751ad8e4ed9126e8d6655534e
-size 225
+1 = 安全锁简介
+2 = 诛仙世界助手APP下载链接
+3 = 绑定APP教学指引
+4 = 绑定奖励
+5 = 安全锁使用说明
+6 = 诛仙世界助手APP下载链接
+7 = 客服热线
+8 = 绑定规则
+9 = 保护范围

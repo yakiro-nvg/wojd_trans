@@ -1,3 +1,2 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:1cc15ce608e6a9e9903303099385bb6f80178ef1d1e17a77fafcbb884a174e4e
-size 99
+1 = 当前状态下暂时无法切换
+2 = 请关闭主线任务的主机镜头，再尝试修改

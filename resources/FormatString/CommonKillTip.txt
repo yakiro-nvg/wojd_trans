@@ -1,3 +1,7 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:cde2d551fa864efd177728728641815bf20fe2f6b5b74581cbab0b29670c08a9
-size 119
+1 = 击败
+2 = 二连击败
+3 = 三连击败
+4 = 殊死一搏
+5 = 终结
+6 = 势不可挡×{0}
+7 = {0} 击败 {1}

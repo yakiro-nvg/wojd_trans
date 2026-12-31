@@ -1,3 +1,2 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:c20ff48b993a57e2ac305d4c14c729aae13a282595ebc55141cfe432cf31766c
-size 28
+1 = 已知晓
+2 = 下一个

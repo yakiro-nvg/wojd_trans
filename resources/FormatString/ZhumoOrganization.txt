@@ -1,3 +1,17 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:104ddbee6c365ea7c23b0144d6fa387e9c94cbd73a2692364620a1215e7ff0f7
-size 371
+1 = 未揭露
+2 = 已揭露
+3 = 可击杀
+4 = 已击杀
+5 = 揭露来获得奖励
+6 = 击杀目标后直接获取
+7 = 神秘信物
+8 = 尚未找到
+9 = 已寻获
+10 = (@@InputAction)UINormalMode|OpenZhumo|0(/InputAction)
+11 = 戾尊
+12 = 宿卫
+13 = 引渡使
+14 = 戾魔已被发现
+15 = 戾魔已可被揭露
+16 = 戾魔已被诛灭
+17 = 发现新线索

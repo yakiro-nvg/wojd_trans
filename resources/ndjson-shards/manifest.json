@@ -1,0 +1,260 @@
+{
+  "format_version": 1,
+  "max_shard_bytes": 35000000,
+  "targets": [
+    {
+      "slug": "translations-vi-residual",
+      "path": "translations/vi.residual.ndjson",
+      "bytes": 450010207,
+      "sha256": "fdbc9526e3838112230f1e29aaa8c6137b702df8a76f110868c60fb776d5a4a3",
+      "parts": [
+        {
+          "path": "resources/ndjson-shards/translations-vi-residual/part-00.ndjson",
+          "bytes": 34997168,
+          "sha256": "02b8128c9d171af863cd95f974d60cfbc76030488940cb1c877ccbb1e9dc0ccd"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-vi-residual/part-01.ndjson",
+          "bytes": 34997476,
+          "sha256": "9d3c5f420441fa5cbd4b135f9797d62a4ebbeeab87c23159b8a4c8ce20565cba"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-vi-residual/part-02.ndjson",
+          "bytes": 34999506,
+          "sha256": "b5da1b21081c4701eb29f4ff28f92b42aa4a70da4109b846c0159c9dca398ad6"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-vi-residual/part-03.ndjson",
+          "bytes": 34999792,
+          "sha256": "b88f3dd0e9bf8f8df0a4b5eb979f1f5534b39cf5b9db6513d3b8fbb85420e5dc"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-vi-residual/part-04.ndjson",
+          "bytes": 34999262,
+          "sha256": "4196727af4327e48f5b4a289c5890285fa3156fc57ed715e4719b26f3d513eab"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-vi-residual/part-05.ndjson",
+          "bytes": 34999719,
+          "sha256": "f10932cb2c70c2e4c703aa24c5cbe0944ef494cb0fb73cc751440930fc5a1d8c"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-vi-residual/part-06.ndjson",
+          "bytes": 34999129,
+          "sha256": "91ac711ca36ed086b0b1505354b89b8dc259f2e003ef219963952517737e14d0"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-vi-residual/part-07.ndjson",
+          "bytes": 34998960,
+          "sha256": "1e74f48a542978c6527bb713b4e5d47885daf6889b8559e3141aa7486353fee2"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-vi-residual/part-08.ndjson",
+          "bytes": 34999153,
+          "sha256": "9a64e899ab55a327f035b3d7967f21a3b3421566db41c474b6ab2d3c939e43ce"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-vi-residual/part-09.ndjson",
+          "bytes": 34999129,
+          "sha256": "e9b6a4033e1768db8291f6c011dcf1c2880d840a81a8451f6312b9ecfeab11e3"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-vi-residual/part-10.ndjson",
+          "bytes": 34998411,
+          "sha256": "73a8f12855b6de55f2df4eaa3da1e18a9049c27ea81b9361b99b8206af1ae495"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-vi-residual/part-11.ndjson",
+          "bytes": 34999387,
+          "sha256": "e3d428b8ecbccb19762beeff4ca4c43cc26146c7cf963617c7dafa69cae98c77"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-vi-residual/part-12.ndjson",
+          "bytes": 30023115,
+          "sha256": "4fff5bc3444cec4244dba1643ec4c92d46000318770edb55f3de33bd83b94a30"
+        }
+      ]
+    },
+    {
+      "slug": "translations-vi-quality",
+      "path": "translations/vi.quality.ndjson",
+      "bytes": 107591702,
+      "sha256": "40931d446e3dba192afd80d31e53935e2af21d036d8074ee402711903b6da656",
+      "parts": [
+        {
+          "path": "resources/ndjson-shards/translations-vi-quality/part-00.ndjson",
+          "bytes": 34999544,
+          "sha256": "809f145daf8ea55d784cb46a26e18648856bdaf8c064b30ce722662460ea23ad"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-vi-quality/part-01.ndjson",
+          "bytes": 34999659,
+          "sha256": "534de741c521c3b3cdebaa1861e900c4499bf856d2274b3f0b40bd9b2d919eac"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-vi-quality/part-02.ndjson",
+          "bytes": 34999770,
+          "sha256": "28b2cda486a3a729de78ccd6ad79871c76227264d1f7468d025cec3b38d628ad"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-vi-quality/part-03.ndjson",
+          "bytes": 2592729,
+          "sha256": "1e18b2080c7ffdd46b5c5f9e27dd90dbfca049af9a993bfb734258a2539634f1"
+        }
+      ]
+    },
+    {
+      "slug": "translations-vi-native",
+      "path": "translations/vi.native.ndjson",
+      "bytes": 97068289,
+      "sha256": "7c245fb482c4cc3bd18669275daecdc4f59ff41ac3391e55e1459b5a25d3cf6e",
+      "parts": [
+        {
+          "path": "resources/ndjson-shards/translations-vi-native/part-00.ndjson",
+          "bytes": 34999138,
+          "sha256": "485a14eef9d9c1cf28d40f3fab8017b999bc3f340da8161c544f9c615dc1a7a0"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-vi-native/part-01.ndjson",
+          "bytes": 34999865,
+          "sha256": "74f5d6765c855e75388b377d093ee5457a475fc574822777fa971f1a6e2455a3"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-vi-native/part-02.ndjson",
+          "bytes": 27069286,
+          "sha256": "f1876fde3f599fb8c5e19d8b44d7376052045795e25695c090269000d2096d5f"
+        }
+      ]
+    },
+    {
+      "slug": "translations-legacy-vi",
+      "path": "translations/legacy/vi.ndjson",
+      "bytes": 189498015,
+      "sha256": "4bf86d3c91c706205f4d732549f868fa472ceb6410e04866c9b65c72663122cc",
+      "parts": [
+        {
+          "path": "resources/ndjson-shards/translations-legacy-vi/part-00.ndjson",
+          "bytes": 34999795,
+          "sha256": "92df9f590a0e5960460a2c5be46359841912df42ef685919789893a75b01b78a"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-legacy-vi/part-01.ndjson",
+          "bytes": 34999987,
+          "sha256": "fe67727d1ebe957626daee232ac44aae31c6390b564db11821d5885869498a93"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-legacy-vi/part-02.ndjson",
+          "bytes": 34999955,
+          "sha256": "e3e342bb9cd4b9ac20f5902c2e491dd30448d976161ac51e2acb2817d04aa8ab"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-legacy-vi/part-03.ndjson",
+          "bytes": 34999882,
+          "sha256": "6eebe5aa0b444ad3faf5fe015e8a5219fa8dd1cecd78c23efdd6f7b976e10088"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-legacy-vi/part-04.ndjson",
+          "bytes": 34999973,
+          "sha256": "47fb99b9f1aeebb7acf23f2d4a939ba0a4dd05b56e75e2d3bd62a3869caf377c"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-legacy-vi/part-05.ndjson",
+          "bytes": 14498423,
+          "sha256": "81da464bd41b68b01026beddbd37a1683ec31c6005cca8c5db616e0eccd54cef"
+        }
+      ]
+    },
+    {
+      "slug": "translations-legacy-en",
+      "path": "translations/legacy/en.ndjson",
+      "bytes": 127572212,
+      "sha256": "f479d96c59e1cbd986f05ee27f609b4c586f43e925fe8376c87b4df0d9c66792",
+      "parts": [
+        {
+          "path": "resources/ndjson-shards/translations-legacy-en/part-00.ndjson",
+          "bytes": 34999932,
+          "sha256": "5a88ca4ddd5f823fe5070a11b021e9109d3266829e8be9bb4d4a66ae912c2cb0"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-legacy-en/part-01.ndjson",
+          "bytes": 34999943,
+          "sha256": "7cedee3eb4f75fa27acdc430f480115ad39c7f9e4405c750cfc8a42cf2a2e562"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-legacy-en/part-02.ndjson",
+          "bytes": 34999982,
+          "sha256": "2725690ad9e9240c47c83bb1bfdb0c0f521cb2d4304eff958254394cb79b574b"
+        },
+        {
+          "path": "resources/ndjson-shards/translations-legacy-en/part-03.ndjson",
+          "bytes": 22572355,
+          "sha256": "efbc9ae662ca1bd319de071c4c2d8215aecbc6d4dfe268a11ae63d35f0f6a887"
+        }
+      ]
+    },
+    {
+      "slug": "legacy-locres-overrides",
+      "path": "resources/legacy-locres/overrides.ndjson",
+      "bytes": 120561637,
+      "sha256": "3caee1f5082d45094cc34c0ee8f284f77a20e42d2f6495b49d1aa001363f08f8",
+      "parts": [
+        {
+          "path": "resources/ndjson-shards/legacy-locres-overrides/part-00.ndjson",
+          "bytes": 34999917,
+          "sha256": "713f643a8c0425abfe63eef274674b4d60aff58143936f0200cc935f982f1fd2"
+        },
+        {
+          "path": "resources/ndjson-shards/legacy-locres-overrides/part-01.ndjson",
+          "bytes": 34999891,
+          "sha256": "4bd22e368bc374711ae1f44fcf44d1c25968de29583c008b40c6d7de4f5bc834"
+        },
+        {
+          "path": "resources/ndjson-shards/legacy-locres-overrides/part-02.ndjson",
+          "bytes": 34999805,
+          "sha256": "7e495a1684d010a85f74e2739048ef26581643982e2f4766dd307efae30b509e"
+        },
+        {
+          "path": "resources/ndjson-shards/legacy-locres-overrides/part-03.ndjson",
+          "bytes": 15562024,
+          "sha256": "831ab3f64a6efcd26bd99dcb74ef1e3af61a3d23aa33e72521fab5bd5e573481"
+        }
+      ]
+    },
+    {
+      "slug": "locres-gamedata",
+      "path": "resources/locres/gamedata.ndjson",
+      "bytes": 60792210,
+      "sha256": "3ad6911aa596a6abc8b3c82ff6591e0e3d0db1eef9a0896def2f380c8898b853",
+      "parts": [
+        {
+          "path": "resources/ndjson-shards/locres-gamedata/part-00.ndjson",
+          "bytes": 34999833,
+          "sha256": "455922dc1b7fb80396df06abaf232559ed1a7da01c14217358d182bf3d0de3ad"
+        },
+        {
+          "path": "resources/ndjson-shards/locres-gamedata/part-01.ndjson",
+          "bytes": 25792377,
+          "sha256": "c8bdc5aefdca07acff46d929c3652503958b80a0f323d9ee98dd8096d693b922"
+        }
+      ]
+    },
+    {
+      "slug": "locres-content",
+      "path": "resources/locres/content.ndjson",
+      "bytes": 60269112,
+      "sha256": "d13b87800c1c401536bd331c7abbde20c7a3bc5bcdb94a0d138d6f3726999153",
+      "parts": [
+        {
+          "path": "resources/ndjson-shards/locres-content/part-00.ndjson",
+          "bytes": 34999951,
+          "sha256": "0441c4ce38753ccfedc3ba09bfca0f771ba90a281fcfd37e91602cf892c6aa93"
+        },
+        {
+          "path": "resources/ndjson-shards/locres-content/part-01.ndjson",
+          "bytes": 25269161,
+          "sha256": "f97315df522ad1c6cc6d029d24e69727661dd36b03a11695c21c673c8fa3e760"
+        }
+      ]
+    }
+  ]
+}

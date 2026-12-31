@@ -1,3 +1,4 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:15ec0174405739a22b2eb50ecedc69d6987c5a256077c285c4c16a6f8d924dbc
-size 114
+1 = 长按跳过
+2 = 关键内容不可跳过
+3 = 等待其他玩家跳过
+4 = 无法跳过，请耐心观看

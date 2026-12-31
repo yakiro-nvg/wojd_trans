@@ -87,6 +87,7 @@ function methods.NewScrollBox(scroll,button)
   handle.bIsAtBottom=self:IsAtBottom()
  end
  function scroll:ScrollToBottom(flag)
+  assert(flag==false,'ScrollToBottom must be non-animated')
   fixture_scrolls=fixture_scrolls+1;self.offset=math.max(0,self.height-self.viewport)
  end
  handle={Scroll=scroll,bIsAtBottom=true}
@@ -108,7 +109,7 @@ end
 function methods.AddItemToList(scroll,item,flag)
  fixture_originals[#fixture_originals+1]=item
  scroll.rows=scroll.rows or {};scroll.rows[#scroll.rows+1]=item
- if #scroll.rows>GameContext.ChatLogManager.MessageItemLimit then table.remove(scroll.rows,1) end
+ if GameContext.ChatLogManager and GameContext.ChatLogManager.MessageItemLimit and #scroll.rows>GameContext.ChatLogManager.MessageItemLimit then table.remove(scroll.rows,1) end
  scroll.row.content=item.ContentText;return nil,42
 end
 function ProvideChatMessageItem()return methods,nil,77 end
@@ -339,6 +340,16 @@ end
    run('fixture_handle:Reset(false);fixture_receive("你好 '+emoji.replace('"','\\"')+'",false,4);fixture_tick()')
    run('assert(fixture_translated(fixture_scroll.rows[1]) and fixture_scroll.rows[1].ContentText:find("DeepSeek",1,true))')
    check(google()[0]==requests and not http_errors)
+   # Regression: nil ChatLogManager (module loaded at Login before world entry)
+   # and >260 messages must ring-buffer evict without disabling async rendering.
+   run('saved_mgr=GameContext.ChatLogManager;GameContext.ChatLogManager=nil;fixture_handle:Reset(false);fixture_handle.bIsAtBottom=true')
+   run('for i=1,260 do fixture_receive("你好 旧"..i,true,1) end')
+   run('GameContext.ChatLogManager=saved_mgr')
+   before=snapshot()[1]
+   run('fixture_receive("你好 第265 '+emoji.replace('"','\\"')+'",false,3)')
+   pump(before+1)
+   run('assert(fixture_translated(fixture_scroll.rows[#fixture_scroll.rows]),"async rendering stopped after 260 rows")')
+   run('fixture_handle:Reset(false);fixture_handle.bIsAtBottom=true')
   run("local ok,err=pcall(fixture_methods.BuildChatMessageItem,1,'玩家','ERROR',false,1);assert(not ok and err==fixture_error)")
   scroll_stats=(w.LONG*5)()
   scroll_api=bind('WojdChatReceiveFixtureScrollStats',w.DWORD,[c.c_void_p,w.DWORD])

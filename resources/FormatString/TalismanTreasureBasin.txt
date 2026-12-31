@@ -1,3 +1,9 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:4a8dc99d4ead04e67f22ea90592821002f757512499ee65651bdb55acc9e975f
-size 174
+1 = 提前取出
+2 = 全部取出
+3 = 冷却中：{0}秒
+4 = 未解锁
+5 = 已孕育完成
+6 = 存入银两
+8 = 聚宝盆-召唤
+9 = 聚宝盆-loop
+10 = 聚宝盆-end

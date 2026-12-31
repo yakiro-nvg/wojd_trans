@@ -1,16 +1,19 @@
 Vietnamese font credit
 
-League Spartan — Copyright 2020 The League Spartan Project Authors
-https://github.com/theleagueof/league-spartan
-SIL Open Font License 1.1: see OFL-League-Spartan.txt included in the ZIP.
+Noto Sans (SemiCondensed Medium) — Copyright The Noto Project Authors
+https://github.com/google/fonts/tree/main/ofl/notosans
+Instantiated from NotoSans[wdth,wght].ttf at wdth=87.5, wght=500 with
+U+FFFC/U+FFFD removed from cmap so RichText inline icons render cleanly.
+SIL Open Font License 1.1: see OFL-Noto-Sans.txt included in the ZIP.
 Original Latin/Vietnamese outlines, advances and kerning are retained.
-WOJD UI Compact renders them at 2000/2286 of the previous size (about 87.5%)
-by increasing the font em scale. No glyph shapes are replaced or condensed.
+WOJD UI Compact renders them at 1000/1280 of the nominal em size (~78.1%)
+by increasing the font em scale so vertical line box stays below the stock
+FZShengSKSJW_Zhong face (asc/1280=0.835, desc/1280=-0.229, box=1.064).
 Reproduce all UI aliases and both conversion faces with
-scripts/build_compact_ui_font.py from resources/fonts/LeagueSpartan-UI-source.ttf.
+scripts/build_compact_ui_font.py from resources/fonts/NotoSans-UI-source.ttf.
 
 WOJD HV Player Name composes all Han-Viet name syllables solely from the
-main UI League Spartan outlines. Original glyphs and metrics are retained.
+main UI Noto Sans outlines. Original glyphs and metrics are retained.
 No MVH or XF outlines or separate source font files are in this payload.
 Reproduce it with scripts/build_player_name_font.py using the main UI
 font and resources/player-name-readings.ndjson.
@@ -37,3 +40,12 @@ Thanh Sơn Lê and the contributors credited in its source header;
 Phong Phan, hanviet-pinyin-wordlist (MIT, see MIT-HanViet-PhongPhan.txt);
 Unicode Unihan 17.0.0 (see Unicode-LICENSE.txt). Source hashes and selection
 rules are recorded in resources/player-name-readings.source.json.
+
+Charm Bold — Copyright Cadson Demak
+SIL Open Font License 1.1: see OFL-Charm.txt included in the ZIP.
+Cormorant Upright Bold — Copyright Christian Thalmann (Catharsis Fonts)
+SIL Open Font License 1.1: see OFL-CormorantUpright.txt included in the ZIP.
+Water Brush — Copyright Robert E. Leuschke (TypeSETit)
+SIL Open Font License 1.1: see OFL-WaterBrush.txt included in the ZIP.
+Used by scripts/sync_ui_textures.py from resources/fonts/ to render the
+Esc menu gold category headers and separated artistic artwork overlays.

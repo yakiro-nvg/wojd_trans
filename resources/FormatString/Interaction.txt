@@ -1,3 +1,5 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:ac7bff5bf79609bbf0be371a4cae157ae067a03fc7006ed75cea578221aaeef2
-size 144
+1 = 你帮派呢?
+2 = 灵曜玩法20级开启
+3 = 炼丹功能20级以上开放
+4 = 炼丹功能暂不可用
+5 = {0}（剩余次数：{1}）

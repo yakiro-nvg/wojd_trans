@@ -1,3 +1,11 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:378b8f383cb22e4b3ef06d8dc4b061c7061fbbe18afbc4f66cd92de40f87d0f6
-size 240
+0 = 已领取
+1 = 待领取
+2 = 接取当日任务
+3 = 已完成当日任务
+4 = 当日活动已结束
+5 = 12月{0}日开启
+6 = %h小时%m分钟
+7 = {0}天后解锁
+8 = {0}小时后解锁
+9 = 1小时内解锁
+10 = 不到一分钟

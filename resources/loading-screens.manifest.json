@@ -1,0 +1,229 @@
+{
+  "format_version": 1,
+  "screens": [
+    {
+      "rel_path": "client/LoadingScreens/Default/UI_Loading_01.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/Default/UI_Loading_01.png",
+      "title_vi": "Tru Tiên — Vụ Ẩn Trường Sinh",
+      "source_sha256": "da8eb31fef7b63e2e1be495c1236fbdc86da8bce07f0575c2dcf453905c5bc9d",
+      "output_sha256": "ea72e62e37b1ba2d6256de5d88d5966565ad1fd4ca2e1c2878c59c4d49c496bf",
+      "bytes": 3224390
+    },
+    {
+      "rel_path": "client/LoadingScreens/HeYang/UI_Loading_HY.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/HeYang/UI_Loading_HY.png",
+      "title_vi": "Hà Dương",
+      "source_sha256": "b074da412a5e2691244615e3bb3cc0e5f338c4e543b459deba3ec02d084e0245",
+      "output_sha256": "69eeb2e212973146e20bffd25af60c9a22231d509f0c8ba2fae104190b1caa90",
+      "bytes": 3842243
+    },
+    {
+      "rel_path": "client/LoadingScreens/CaoMiaoCun/UI_Loading_CMC.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/CaoMiaoCun/UI_Loading_CMC.png",
+      "title_vi": "Thảo Miếu Thôn",
+      "source_sha256": "cc0ee86e393b94046185a295f3bebb26870ba4dc6a677bd845a8f6bf687d395a",
+      "output_sha256": "0294348a0839ec2336777978d734c26a6c546936fcdac1d46e37b83d9ab01aa4",
+      "bytes": 3038057
+    },
+    {
+      "rel_path": "client/LoadingScreens/QingYun/UI_Loading_QY02.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/QingYun/UI_Loading_QY02.png",
+      "title_vi": "Thanh Vân Sơn Lộc",
+      "source_sha256": "4f0068b49cde48db27d7737105a565ffc01b4a49addfe49fb0713ef42b8b2f23",
+      "output_sha256": "ea6ff9da056521076a3131f23cb6458b71f66d617233ae8d832b192e5f2ddc96",
+      "bytes": 3288602
+    },
+    {
+      "rel_path": "client/LoadingScreens/QingYunMenPai/UI_Loading_QY01.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/QingYunMenPai/UI_Loading_QY01.png",
+      "title_vi": "Thanh Vân Môn",
+      "source_sha256": "42a3c83c4d702560f324d7201ac38fc794581061bd401561aee4112bcf988615",
+      "output_sha256": "3ace30de28f42f045a0dfe831b4f220c384aff6532f8fc26b4013a3192af5aa5",
+      "bytes": 2839708
+    },
+    {
+      "rel_path": "client/LoadingScreens/QingQiu/UI_Loading_QQ.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/QingQiu/UI_Loading_QQ.png",
+      "title_vi": "Thanh Khâu",
+      "source_sha256": "e7dcf92de3a2c83cd6aaa22e8c85502f22d7181ac61c9711a6942b55de4a6c55",
+      "output_sha256": "3586ec1f3b0f5bd241e02015c7e2039a5404faac5d2ce2653828e893e0942e3e",
+      "bytes": 4666651
+    },
+    {
+      "rel_path": "client/LoadingScreens/LiuBo/UI_Loading_hh02.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/LiuBo/UI_Loading_hh02.png",
+      "title_vi": "Lưu Ba",
+      "source_sha256": "9d4eef40826d2051c770b811240a611e0ba444cc881800bcf1fba72d8300634d",
+      "output_sha256": "a13e7fdb8e5f3c8071671d72f0856a41c3710c797d3b5e680d2a45f4f8acd28e",
+      "bytes": 3211919
+    },
+    {
+      "rel_path": "client/LoadingScreens/KongSangShan/UI_Loading_KSS.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/KongSangShan/UI_Loading_KSS.png",
+      "title_vi": "Không Tang Sơn",
+      "source_sha256": "218c791294e9af05f635a74d3b49832f85e5d363f8a26b9fa245367b4535f604",
+      "output_sha256": "06a5da699df44337cc0ff02e5666832cdbb7eab6e5c829700a430361645a7c00",
+      "bytes": 2404996
+    },
+    {
+      "rel_path": "client/LoadingScreens/LangHuan/UI_Loading_LX02.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/LangHuan/UI_Loading_LX02.png",
+      "title_vi": "Lang Hoàn",
+      "source_sha256": "5a986d0c21f7ab474c2f05924b35886d8aa62c4ffbcef7fbcafe4a292cdf7a2e",
+      "output_sha256": "8c29dbf4bf4dc777058d188212d68e99d366a734c1e74f2fc9ba8f26bf8b717b",
+      "bytes": 2870334
+    },
+    {
+      "rel_path": "client/LoadingScreens/World_LingXiMenPai/UI_Loading_LX01.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/World_LingXiMenPai/UI_Loading_LX01.png",
+      "title_vi": "Linh Tịch Các",
+      "source_sha256": "953a39933d2debfe47d9a7783353f252b84b3f8737d8cb9ac317a48f769f2dc9",
+      "output_sha256": "003d18e1576cdee6cc8484fb2dd0bdf50441a4a3756b1aa7697767e4dac89ae4",
+      "bytes": 2517663
+    },
+    {
+      "rel_path": "client/LoadingScreens/World_FenXiangMenPai/UI_Loading_FX01.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/World_FenXiangMenPai/UI_Loading_FX01.png",
+      "title_vi": "Phần Hương Cốc",
+      "source_sha256": "4fb59d00d94c26d5b4293c514cc5db71fdb28190bec5a8e24bfcb12d47f2c279",
+      "output_sha256": "17629ebf3ad5d0a9bd7275c4d013e454c456d662fca15c1d6ec784c6d3798b33",
+      "bytes": 3142579
+    },
+    {
+      "rel_path": "client/LoadingScreens/GuiWangMenPai/UI_Loading_GW01.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/GuiWangMenPai/UI_Loading_GW01.png",
+      "title_vi": "Quỷ Vương Tông",
+      "source_sha256": "284bdeda06471f7859bfcd6ddb80e02d018346fd9d452cf4cf06c24f91a0c4f8",
+      "output_sha256": "abc5a28749c8fe69bed5fb240b929052b41336b559f1418e40292e38b1c123d6",
+      "bytes": 3367693
+    },
+    {
+      "rel_path": "client/LoadingScreens/ManHuang/UI_Loading_GW02.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/ManHuang/UI_Loading_GW02.png",
+      "title_vi": "Man Hoang",
+      "source_sha256": "3c3ed8e5f2ec565e3d7d9019f8919bd0ace642ed5d55c73a92fa0055099de316",
+      "output_sha256": "d76d1ce84ab280c5857b17dda05571a773a410aa833b3f2efa162ae08575da43",
+      "bytes": 3128011
+    },
+    {
+      "rel_path": "client/LoadingScreens/HeHuanMen/UI_Loading_HH01.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/HeHuanMen/UI_Loading_HH01.png",
+      "title_vi": "Hợp Hoan Phái",
+      "source_sha256": "b2633ad06328f3a688131c03d0d7e1275a954d8682a4fb61b732195610b0c614",
+      "output_sha256": "3e16cf2f1838fdf8e0eca7b0297647fbe18fa03e202a8bbd77e6fcd8508416dd",
+      "bytes": 3516457
+    },
+    {
+      "rel_path": "client/LoadingScreens/TianYinGe/UI_Loading_TY01.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/TianYinGe/UI_Loading_TY01.png",
+      "title_vi": "Thiên Âm Các",
+      "source_sha256": "629c0d0bb165b6bd17f19499cda8ba89bdf07802385f986157d15b7368fbae8a",
+      "output_sha256": "f9af3e9194232f032825a870a8725eefd61c6212f709e0f1b3e0466857ea6250",
+      "bytes": 3303805
+    },
+    {
+      "rel_path": "client/LoadingScreens/WuXiangLing/UI_Loading_TY02.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/WuXiangLing/UI_Loading_TY02.png",
+      "title_vi": "Vô Tướng Lĩnh",
+      "source_sha256": "09a1bfdb1c1098b8aaffd5d414c0848ad2567195bca75164b1b5a3e048377ec6",
+      "output_sha256": "6eb615b42b8187449aae7a081e6b6c80c77df6d88d226d4fe1d790b151fe610f",
+      "bytes": 2521723
+    },
+    {
+      "rel_path": "client/LoadingScreens/SiWangZhaoZe/UI_Loading_SWZZ.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/SiWangZhaoZe/UI_Loading_SWZZ.png",
+      "title_vi": "Tử Vong Chiểu Trạch",
+      "source_sha256": "394d41f6ab65af87a7c8323b0365db58546404d52c0b8698147d2b3305fc0dd1",
+      "output_sha256": "d38a80f8b3feeb48a2ecb0624a179f96ef25b5b65979181c5f4cd1385eb5b8b8",
+      "bytes": 3604190
+    },
+    {
+      "rel_path": "client/LoadingScreens/YinLeiDao/UI_Loading_YLD.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/YinLeiDao/UI_Loading_YLD.png",
+      "title_vi": "Ân Lôi Đảo",
+      "source_sha256": "3dc51f165a2a15142e376d6dcba52b7a97a8e2604575851b8ac814fddc7c4dae",
+      "output_sha256": "5ef1f8e9545fdd6b82fb393361363401d96af8f457936a930a29717d18551216",
+      "bytes": 2002907
+    },
+    {
+      "rel_path": "client/LoadingScreens/ZhaiXingLou/UI_Loading_ZXL.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/ZhaiXingLou/UI_Loading_ZXL.png",
+      "title_vi": "Trích Tinh Lâu",
+      "source_sha256": "3ed814e68fcad7f6307f680a2fa5c6afa380600e93623c0954c6d6bfcbba2bb1",
+      "output_sha256": "df5f76b9387eb5950a1664d95974d3b7c5ba9883464907da91d1857940071103",
+      "bytes": 3031632
+    },
+    {
+      "rel_path": "client/LoadingScreens/BP_BangPaiJiDi/UI_Loading_BP.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/BP_BangPaiJiDi/UI_Loading_BP.png",
+      "title_vi": "Vân Gian Phương Thốn",
+      "source_sha256": "226a9bfe7daddcb806bdefcfdeaca0f7ae5e9b64e352eb8c3c0e298efcfba7c9",
+      "output_sha256": "9ff3004be8b4a07fa83cfa31978d6cd67000ea9b492083718ba5e2775672da79",
+      "bytes": 2801201
+    },
+    {
+      "rel_path": "client/LoadingScreens/JY_LBJY/UI_Loading_LBXF.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/JY_LBJY/UI_Loading_LBXF.png",
+      "title_vi": "Lưu Ba Tiên Phủ",
+      "source_sha256": "47d7c0062680987c8f56154bb3071408c0aad24123952025f20bd2376752964e",
+      "output_sha256": "7c33bbd81f54ed4ee605bcd56f8dca2d9ae1ec86f30c0c7fa0a8b2050f706402",
+      "bytes": 3254924
+    },
+    {
+      "rel_path": "client/LoadingScreens/JY_FangWuShiNei/UI_Loading_FWSN.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/JY_FangWuShiNei/UI_Loading_FWSN.png",
+      "title_vi": "Nội Thất Tiên Phủ",
+      "source_sha256": "38849befe057e385f4250c5a1f1a04c07896f68dd2377a0195f0c9ded92dfeb9",
+      "output_sha256": "209a3f68e04ceda4a5738ced4c7cfd932ad71fca3f85b6e02c26121d76eceac5",
+      "bytes": 3214110
+    },
+    {
+      "rel_path": "client/LoadingScreens/FuChaoLiuBo/UI_Loading_FCLB.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/FuChaoLiuBo/UI_Loading_FCLB.png",
+      "title_vi": "Phúc Triều Lưu Ba",
+      "source_sha256": "70f56f37b08f83ddb0844ec91c902d5ce21875118019b216d4771a2b7989a1ca",
+      "output_sha256": "746a62977d2a0e1eb53d5a924f8791e3327362dde7596489c4fab53c0efb9575",
+      "bytes": 3232912
+    },
+    {
+      "rel_path": "client/LoadingScreens/LiZhuDongTian/UI_Loading_LZDT.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/LiZhuDongTian/UI_Loading_LZDT.png",
+      "title_vi": "Kiếm Từ Long Uyên",
+      "source_sha256": "2c407202cf30e6a95bf62b94a71359b5dcf83cd9c27883c5de355ca8d06070a8",
+      "output_sha256": "02adad7d6225d65afba06f701850854a12ecf3056173c827f9b088511ddf4fc4",
+      "bytes": 3150356
+    },
+    {
+      "rel_path": "client/LoadingScreens/WB_BanShanYuan/UI_Loading_LBS.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/WB_BanShanYuan/UI_Loading_LBS.png",
+      "title_vi": "Lạc Ba Sơn",
+      "source_sha256": "d30d53da4c58ecff3239669b1d6762fa27ccb1f71c9ae84c1e4af2e928241506",
+      "output_sha256": "fecd81d151de15a7dc5644a4286e63f8bf2e1c0282efd08c46515087899d3f14",
+      "bytes": 3003005
+    },
+    {
+      "rel_path": "client/LoadingScreens/XingHeZhiShang/UI_Loading_XHZS.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/XingHeZhiShang/UI_Loading_XHZS.png",
+      "title_vi": "Tinh Hà Chi Thượng",
+      "source_sha256": "129015d9a981e4cb064a2bbac0c8b28e4a35fd8f5f37d55fb80629772d03cf50",
+      "output_sha256": "dec6826724697256265f7623e6d58b8ecb8a44d6f751b51d5ba27e7f7eae4cb1",
+      "bytes": 2866117
+    },
+    {
+      "rel_path": "client/LoadingScreens/ZhenTu/UI_Loading_ZTHJ.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/ZhenTu/UI_Loading_ZTHJ.png",
+      "title_vi": "Trận Đồ Ảo Cảnh",
+      "source_sha256": "b8682d076b04a95ad25c835fbc378cec36dd380c6414d264bb578b8e78f4d79d",
+      "output_sha256": "6a01d16d702d147d9a90d04563d83bdb2cdf74b83a8378dacee1c5d4a801c26e",
+      "bytes": 2455470
+    },
+    {
+      "rel_path": "client/LoadingScreens/JieYuan/UI_Loading_JY.png",
+      "pak_path": "ZhuxianClient/gamedata/client/LoadingScreens/JieYuan/UI_Loading_JY.png",
+      "title_vi": "Nguyệt Ẩn Chi Xuyên",
+      "source_sha256": "1d5b29859502dba80108b5c2ab5a3f3416a1bc0d7db2c8a37ce2331a3f60629e",
+      "output_sha256": "841c83cbfc488aba895d72b26b70c35e2a6e723e529d25dab695d0499f0b8416",
+      "bytes": 3045698
+    }
+  ]
+}

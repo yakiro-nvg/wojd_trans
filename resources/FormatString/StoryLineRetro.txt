@@ -1,3 +1,30 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:d8eeb4bebd4e31fab79a89c0b57f1fb88b19929868d0e72b8d18d8b54215be78
-size 1222
+1 = 章节未解锁
+2 = 请手动打开任务详情界面查看进行中的故事
+3 = 剧情回顾
+
+Button_Unfinished = 星象忆尘未集齐，回忆尚未唤醒
+Button_Can_Receive = 领取
+Button_Received = 已领取
+
+Time_Format_String = %Y.%m.%d
+
+Review_Chapter_Locked_PreChapterUnfinished = 请完成【{0}】解锁
+Review_Chapter_Locked_TooEarly = {0}-{1}的探索于{2}开启
+Review_Chapter_Locked_ConditionsUnfinished = 不满足当前章节的解锁条件
+Review_Chapter_Progress = 章节解锁进度：{0}
+Review_Chapter_Puzzle_Ready = 章节解锁进度：100% /n点击开始拼合碎片
+
+Review_Node_NoInfo = 隐藏剧情
+Review_Node_NoInfo_Tip = 未开启，请等待后续剧情
+
+Review_Node_Locked_PreMemoryNodeLocked = 请先解锁剧情{0}再来尝试
+Review_Node_Locked_PreTaskNodeLocked = 请先解锁{0}再来尝试
+Review_MemoryNode_Ask_Play_Again = 是否再次观看此剧情？
+Review_Node_Already_Accept_Task = 已领取任务
+
+Review_Chapter_Reward_Title = 奖励{0}
+Review_Chapter_Reward_Desc = 解锁{0}个节点
+Review_Chapter_Reward_Progress = （{0}/{1}）
+
+Review_Npc_Interact_FormatText = 进入星河途引：{0}
+Review_Npc_Interact_DefaultName = 某段剧情

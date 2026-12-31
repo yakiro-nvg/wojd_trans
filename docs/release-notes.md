@@ -1,4 +1,4 @@
-Bản phát hành này có **Đầy đủ dùng DLL** và **Legacy không DLL**, cùng bộ cài cho phép đổi qua lại khi game đã đóng.
+Bản phát hành này cập nhật **Season 5** và Việt hóa bổ sung nhiều hình ảnh/giao diện, gồm **Đầy đủ dùng DLL** và **Legacy không DLL**, cùng bộ cài cho phép đổi qua lại khi game đã đóng.
 
 Giảm cỡ font Việt hóa chung khoảng **12,5%**, gồm chữ Việt, tên Hán–Việt và font convert Legacy. Giữ nét League Spartan và bảng phiên âm. Settings trở về nhóm lựa chọn gốc, bỏ các khoảng rộng từng làm mỗi tùy chọn chiếm một hàng; 98 nhãn dài được viết gọn, giữ phần giải thích trong tooltip. Đồng bộ các cách ghi Oản Trung Thiên Địa, Phi Chu Vượt Thương Hải và Quỳ Ngưu.
 
@@ -8,8 +8,9 @@ Khung chat giữ chiều rộng gốc và ô tab 24 × 24; chữ được giảm
 
 Legacy có font convert riêng áp dụng chung, lấy lại 45 cách thay chữ theo nghĩa từ bảng MVH như Kéo, Ngươi, Ăn. Tên riêng có các chữ này cũng đổi theo nghĩa; đây vẫn là thay từng chữ, không phải dịch cả câu. Bản Đầy đủ giữ font tên Hán–Việt với Lạp, Nhĩ, Cật. Cả hai dùng nét font chính, không nhập nét MVH/XF.
 
-- **VI_PATCH.zip:** chọn Đầy đủ để dịch các đường dữ liệu riêng của game và dùng dịch chat; cũng có sẵn lựa chọn Legacy.
+- **VI_PATCH.zip:** chọn Đầy đủ để dịch các đường dữ liệu riêng của game và dùng dịch chat; cũng có sẵn lựa chọn Legacy. Gói hình ảnh nặng đã được tách riêng để cập nhật gọn nhẹ.
 - **VI_LEGACY.zip:** gói riêng không chứa DLL. Giữ bản dịch locres/FormatString, các sửa bố cục và font convert riêng, nhưng phạm vi dịch hạn chế hơn và không có dịch chat tự động.
+- **[Tải VI_CONTENT_HD.zip](https://github.com/yakiro-nvg/wojd_trans/releases/download/content-hd-latest/VI_CONTENT_HD.zip) (tùy chọn, tải 1 lần):** dịch phần chữ nằm trên hình ảnh trong game (màn hình chờ, biển hiệu thế giới, sách và cuộn chữ tạo nhân vật, bản đồ khi phóng sát và phụ đề video đăng nhập). Giải nén và chạy `install-hd.bat` sau khi cài gói chính; các lần cập nhật sau không cần tải hay cài lại.
 
 Legacy bổ sung 565.250 ID locres từ lượt log không DLL, tái dùng bản dịch đã có. Các binding widget từ đợt quét tài nguyên trước được giữ lại. Những mục chưa có bản dịch hoặc xung đột nguồn chưa được áp dụng; vẫn có thể hiện chữ Trung hay cách đọc Hán–Việt.
 

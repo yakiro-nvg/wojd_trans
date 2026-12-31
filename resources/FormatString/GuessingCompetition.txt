@@ -1,3 +1,1 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:8fb179a28fe243b9525194670c026a1486920ba7da7046cafc230db7403d2174
-size 67
+1 = 当前支持率，最终结算比例按照竞猜截止时计算

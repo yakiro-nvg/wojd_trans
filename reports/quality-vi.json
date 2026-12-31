@@ -1,20 +1,20 @@
 {
-  "unique_sources": 211072,
+  "unique_sources": 224766,
   "unique_source_quality": {
-    "ignore": 3190,
-    "source_reviewed": 87971,
-    "unreviewed": 119911
+    "ignore": 3458,
+    "source_reviewed": 221159,
+    "unreviewed": 149
   },
-  "catalog_entries": 533654,
+  "catalog_entries": 567263,
   "entry_quality": {
-    "source_reviewed": 192165,
-    "unreviewed": 337003,
-    "ignore": 4486
+    "source_reviewed": 562221,
+    "ignore": 4840,
+    "unreviewed": 202
   },
   "structural_qa_failures": 0,
-  "evidence_records": 88861,
-  "active_evidence_records": 88295,
-  "unused_evidence_records": 566,
+  "evidence_records": 222415,
+  "active_evidence_records": 221345,
+  "unused_evidence_records": 1070,
   "policy": "Lowest active variant level is shown for each source. Same source with a different translation has separate evidence. Structural QA never grants semantic or client verification.",
   "definitions": {
     "untranslated": "Missing or unresolved source in a current route.",

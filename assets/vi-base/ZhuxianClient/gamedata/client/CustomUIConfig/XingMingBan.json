@@ -2,7 +2,7 @@
 	"Type": "Canvas",
 	"FormatVersion": 4,
 	"SourceBlueprint": "/Game/UI/UI_ActorAttached/WB_TargetInfo3D",
-	"Size": "(244,517.799988)",
+	"Size": "(309,794.696838)",
 	"Name": "MainWindow",
 	"Animations": [
 		{
@@ -1775,7 +1775,7 @@
 																{
 																	"Type": "Overlay",
 																	"Name": "Overlay_2",
-																	"SlotAligment": "Left_Up",
+																	"SlotAligment": "Middle_Middle",
 																	"SlotPadding": "(20.0,20.0,20.0,20.0)",
 																	"Visibility": "SelfHitTestInvisible",
 																	"SizeToContent": "(True,True)",
@@ -1801,8 +1801,8 @@
 																			"Visibility": "SelfHitTestInvisible",
 																			"Text": "<BubbleTxt>气泡</>",
 																			"LineSize": 148,
-																			"ColorAndOpacity": "(0.90625,0.888381,0.853263,1.000)",
-																			"ShadowColorAndOpacity": "(0.000,0.000,0.000,1.000)",
+																			"ColorAndOpacity": "(0.871367,0.871367,0.871367,1.000)",
+																			"ShadowColorAndOpacity": "(0.000,0.000,0.000,0.400)",
 																			"ShadowOffset": "(1,1)",
 																			"Size": "(31,19.800001)",
 																			"SizeToContent": "(True,True)"
@@ -1826,6 +1826,26 @@
 													"Size": "(12,13)"
 												}
 											]
+										}
+									]
+								},
+								{
+									"Type": "VerticalBox",
+									"Name": "VBox_EmojiDistanceControl",
+									"SlotAligment": "Fill_Fill",
+									"Visibility": "SelfHitTestInvisible",
+									"SizeToContent": "(True,True)",
+									"Children": [
+										{
+											"Type": "Image",
+											"Name": "Img_Emoji",
+											"SlotAligment": "Middle_Middle",
+											"Visibility": "Visible",
+											"TintColor": "(1.000,1.000,1.000,1.000)",
+											"ColorAndOpacity": "(1.000,1.000,1.000,1.000)",
+											"BrushImageSize": "(134.535767,123.896843)",
+											"BrushDrawAs": "Image",
+											"Size": "(134.535767,123.896843)"
 										}
 									]
 								},
@@ -2709,6 +2729,7 @@
 																													"ColorAndOpacity": "(1.000,1.000,1.000,1.000)",
 																													"ShadowColorAndOpacity": "(0.000,0.000,0.000,0.800)",
 																													"ShadowOffset": "(1,1)",
+																													"Size": "(26,17)",
 																													"SizeToContent": "(True,True)"
 																												}
 																											]
@@ -2818,6 +2839,7 @@
 																															"ColorAndOpacity": "(0.953125,0.044678,0.044678,1.000)",
 																															"ShadowColorAndOpacity": "(0.000,0.000,0.000,0.800)",
 																															"ShadowOffset": "(1,1)",
+																															"Size": "(131,21)",
 																															"SizeToContent": "(True,True)"
 																														},
 																														{
@@ -3369,6 +3391,7 @@
 																													"ColorAndOpacity": "(1.000,1.000,1.000,1.000)",
 																													"ShadowColorAndOpacity": "(0.000,0.000,0.000,0.000)",
 																													"ShadowOffset": "(1,1)",
+																													"Size": "(14,15)",
 																													"SizeToContent": "(True,True)"
 																												}
 																											]
@@ -3378,6 +3401,66 @@
 																							]
 																						}
 																					]
+																				}
+																			]
+																		}
+																	]
+																},
+																{
+																	"Type": "SizeBox",
+																	"Name": "SBox_JiFei",
+																	"SlotAligment": "Middle_Middle",
+																	"SlotPadding": "(1.0,0.0,1.0,0.0)",
+																	"Visibility": "Collapsed",
+																	"bOverride_WidthOverride": true,
+																	"bOverride_HeightOverride": true,
+																	"WidthOverride": 105,
+																	"HeightOverride": 12,
+																	"Size": "(105,12)",
+																	"Children": [
+																		{
+																			"Type": "Overlay",
+																			"Name": "Overlay_5",
+																			"SlotAligment": "Fill_Fill",
+																			"Visibility": "SelfHitTestInvisible",
+																			"SizeToContent": "(True,True)",
+																			"Children": [
+																				{
+																					"Type": "ProgressBar",
+																					"Name": "Prg_TgtJiFei",
+																					"SlotAligment": "Fill_Fill",
+																					"Visibility": "Visible",
+																					"Percent": "0.336",
+																					"BorderPadding": "(0,0)",
+																					"BarSize": "(105,12)",
+																					"FillType": "LeftToRight",
+																					"FillStyle": "Mask",
+																					"IsMarquee": false,
+																					"BrushStyle":
+																					{
+																						"BackgroundImage":
+																						{
+																							"Path": "",
+																							"TintColor": "(1.000,1.000,1.000,1.000)",
+																							"ImageSize": "(0,0)"
+																						},
+																						"FillImage":
+																						{
+																							"Path": "/Game/UI/UI_Texture/0_UI_ZhanDou/0_TargetInfo/UI_Img_xuetiao_GZ_Blue.UI_Img_xuetiao_GZ_Blue",
+																							"TintColor": "(1.000,1.000,1.000,1.000)",
+																							"ImageSize": "(120,12)"
+																						},
+																						"MarqueeImage":
+																						{
+																							"Path": "",
+																							"TintColor": "(1.000,1.000,1.000,1.000)",
+																							"ImageSize": "(20,12)"
+																						},
+																						"FillColorAndOpacity": "(1.000,1.000,1.000,1.000)"
+																					},
+																					"ReverseDisplay": false,
+																					"PropertyTemplateID": 0,
+																					"MaxPropertyTemplateID": 0
 																				}
 																			]
 																		}

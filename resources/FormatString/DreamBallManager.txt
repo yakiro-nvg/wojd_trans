@@ -1,3 +1,5 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:a89d82507ca88cc8e61b07184c1dbd1163b6309d88575f7dda4f58cb4de1e553
-size 96
+1 = 高级BUFF
+2 = 蓝色
+3 = 紫色
+4 = 橙色
+5 = 确定重置【{0} {0}】的等级吗?

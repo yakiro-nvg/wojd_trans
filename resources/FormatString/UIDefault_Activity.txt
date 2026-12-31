@@ -1,3 +1,10 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:2b1ef01efd523d989a0ee3f122e38083f29029bbb2bc75e159a413d3dc80677a
-size 152
+1 = 领取凭证
+2 = 前往查看
+3 = 新春音乐会
+4 = 前往
+5 = 前往购买
+6 = 查看
+7 = 查看
+8 = 前往报名
+9 = 查看
+10 = 查看

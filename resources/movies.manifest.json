@@ -1,0 +1,12 @@
+{
+    "format_version":  1,
+    "movies":  [
+                   {
+                       "pak_path":  "ZhuxianClient/Content/Movies/login.mp4",
+                       "bytes":  168160555,
+                       "sha256":  "bbb7bac186faffef4693a82e39e85f3370f79822e456c345a8e4b76efa114013",
+                       "audio_source":  "Wwise Play_LOGIN / 251124_QingQiu_MIX.wem (73.267s)",
+                       "title":  "Hồ Hỏa Vị Ương (Khúc chủ đề Thanh Khâu)"
+                   }
+               ]
+}

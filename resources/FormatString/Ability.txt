@@ -1,3 +1,4 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:480d36189dd7deaf7c4c9a7ad297a37b5a75bc89534ceef70a94f97627cd7b99
-size 139
+1 = 按住蓄力
+2 = {0}下无法使用该技能
+3 = 当前状态无法使用技能
+4 = 当前持有{0}数量不够，技能释放失败

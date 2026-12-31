@@ -75,8 +75,14 @@ def main():
         for path in legacy_locres:(legacy/path).unlink()
         expected={path:pin for path,pin in json.loads((ROOT/'config/legacy-payload.json').read_bytes()).items() if path not in legacy_locres}
         if file_index(legacy)!=expected:raise ValueError('Diagnostic layer may omit only the two translated locres routes')
+    ui_manifest=json.loads((ROOT/'resources/ui-patches.manifest.json').read_bytes())
+    expected_hud={f"{entry['asset_path']}{ext}" for entry in ui_manifest['patches'] if entry['emit_hud'] for ext in ('.uasset','.uexp')}
+    tex_manifest_path=ROOT/'resources/ui-textures.manifest.json'
+    if tex_manifest_path.is_file():
+        tex_manifest=json.loads(tex_manifest_path.read_bytes())
+        expected_hud|={f"{entry['asset_path']}{ext}" for entry in tex_manifest['textures'] if entry['emit_hud'] for ext in ('.uasset','.uexp')}
     hud=common/'zz_WOJD_HUD_S2_1_P.pak';hud_index=pack_verified(args.repak,ROOT/'assets/vi-hud',hud)
-    if len(hud_index)!=4 or any(p.endswith('.locres') for p in hud_index):raise ValueError('Unexpected HUD layer')
+    if set(hud_index)!=expected_hud or any(p.endswith('.locres') for p in hud_index):raise ValueError('Unexpected HUD layer')
     legacy_pak=common/'legacy.pak';legacy_index=pack_verified(args.repak,legacy,legacy_pak)
     compatibility=json.loads((ROOT/'distribution/compatibility.json').read_bytes());profiles={}
     for variant,rule in selected.items():
@@ -85,10 +91,14 @@ def main():
         expected_profiles=['runtime','legacy'] if variant=='base' else ['legacy']
         if set(rule)!={'archive','description','profile','supported_profiles'} or rule['archive']!=expected_archive or rule['profile']!=expected_profile or rule['supported_profiles']!=expected_profiles:raise ValueError('Unexpected player package configuration')
         target=stage/variant;target.mkdir();payload=target/'payload';payload.mkdir()
-        names=['Installer.ps1','install.bat','verify.bat','uninstall.bat','rollback.bat','README.txt','Collect-LegacyLog.ps1','collect-legacy-log.bat']
+        names=['Installer.ps1','install.bat','verify.bat','uninstall.bat','rollback.bat','README.txt','Collect-LegacyLog.ps1','collect-legacy-log.bat','Apply-LooseArtwork.ps1']
         if variant=='base':names+=['Archive-Session.ps1','ChatSettings.ps1','chat-settings.bat','CHAT_GUIDE.txt']
         for name in names:shutil.copyfile(ROOT/'distribution'/name,target/name)
         shutil.copyfile(hud,payload/hud.name)
+        loose_dir=ROOT/'assets/vi-loose'
+        if loose_dir.is_dir():
+            for lf in sorted(loose_dir.iterdir()):
+                if lf.is_file():shutil.copyfile(lf,payload/lf.name)
         (payload/'legacy').mkdir();shutil.copyfile(legacy_pak,payload/'legacy/zz_WOJD_LOCALIZATION_P.pak')
         pak_index=legacy_index
         if variant=='base':
@@ -97,8 +107,8 @@ def main():
             shutil.copyfile(ROOT/'native/build/runtime/dbghelp.dll',payload/'dbghelp.dll')
             shutil.copyfile(ROOT/'native/vendor/minhook/LICENSE.txt',target/'MinHook-LICENSE.txt')
         shutil.copyfile(ROOT/'LICENSE',target/'LICENSE');shutil.copyfile(ROOT/'docs/font-credits.txt',target/'Font-CREDITS.txt')
-        shutil.copyfile(ROOT/'docs/OFL-League-Spartan.txt',target/'OFL-League-Spartan.txt')
-        for credit in ('MIT-HanViet-PhongPhan.txt','Unicode-LICENSE.txt'):shutil.copyfile(ROOT/'docs'/credit,target/credit)
+        shutil.copyfile(ROOT/'docs/OFL-Noto-Sans.txt',target/'OFL-Noto-Sans.txt')
+        for credit in ('OFL-Charm.txt','OFL-CormorantUpright.txt','OFL-WaterBrush.txt','MIT-HanViet-PhongPhan.txt','Unicode-LICENSE.txt'):shutil.copyfile(ROOT/'docs'/credit,target/credit)
         shutil.copyfile(ROOT/'docs/known-issues.txt',target/'KNOWN_ISSUES.txt')
         (target/'CONFIGURATION.txt').write_text(rule['description']+'\n',encoding='utf-8')
         files=[dict(path=name,**pin) for name,pin in file_index(target).items()]

@@ -1,8 +1,8 @@
 {
   "format_version": 1,
   "input": "overrides.ndjson",
-  "entries": 577433,
-  "sha256": "1c91c67eea1f13cea2558deec63ef79b366b67a0a87564e06c45da9cf682d1e9",
+  "entries": 671644,
+  "sha256": "3caee1f5082d45094cc34c0ee8f284f77a20e42d2f6495b49d1aa001363f08f8",
   "crc_refresh_namespaces": [
     "ZCMailTemplateDoc",
     "ZCTooltipBuffDoc",
@@ -15,18 +15,18 @@
   "translation_catalogs": [
     {
       "name": "vi.native.ndjson",
-      "sha256": "909c1463a9a196f2c21009596a0347295cd444f49fccd0f22abda644cd960759"
+      "sha256": "7c245fb482c4cc3bd18669275daecdc4f59ff41ac3391e55e1459b5a25d3cf6e"
     },
     {
       "name": "vi.residual.ndjson",
-      "sha256": "4a79e130df31879fde0dc855ae28220b79b6460ffc3c49eb445ea9cde9097332"
+      "sha256": "fdbc9526e3838112230f1e29aaa8c6137b702df8a76f110868c60fb776d5a4a3"
     },
     {
       "name": "vi.fmtstring.ndjson",
-      "sha256": "102f4c60b5bfaefeb35c192e31a7855c283d8177b8ed9da5fd804b9aafcd95b3"
+      "sha256": "ec7f12ef90eeb67680a37c2bda3228497f5f62c4bd33c4f231867f7dfce8b560"
     }
   ],
-  "missing_entries": 74,
+  "missing_entries": 0,
   "conflicting_source_variants": 108,
   "native_source_filter": false,
   "provider_requests": 0

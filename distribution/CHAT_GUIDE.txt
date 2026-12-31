@@ -191,7 +191,7 @@ cũng có cách đọc 【…】 đặt cạnh liên kết trong phần [VI], gi
 liên kết. Khi không có phần [VI], không thêm một dòng phiên âm rời.
 Bước chuyển âm tên chạy tại máy, không gửi tên tới API để chuyển âm.
 
-Font tên chỉ ghép nét chữ từ font chính League Spartan hiện hành.
+Font tên chỉ ghép nét chữ từ font chính Noto Sans SemiCondensed Medium hiện hành.
 MVH cung cấp bảng đọc, bổ sung bằng từ điển Hán–Việt và sửa các mục dịch
 nghĩa lọt vào bảng cũ; không nhập nét glyph MVH hay XF. Mỗi chữ dùng một
 âm mặc định thông dụng, không đoán theo tên riêng. Chữ ngoài bảng dùng

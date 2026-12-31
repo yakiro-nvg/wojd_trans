@@ -1,3 +1,8 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:017c75731e2aee71ffa31430de1d129aca1f3d455283968660d44dfff31f4cdc
-size 166
+1 = 我方占领中
+2 = 敌方占领中
+3 = 我方已占领
+4 = 敌方已占领
+5 = 蓝方占领中
+6 = 红方占领中
+7 = 蓝方已占领
+8 = 红方已占领

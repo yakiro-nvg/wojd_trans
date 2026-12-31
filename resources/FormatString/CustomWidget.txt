@@ -1,3 +1,4 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:60e29a9841900fb63906a2070c8ceab57c9c2a73b13dedb225d74f503479b253
-size 49
+1 = {0}分
+2 = {0}时
+3 = {0:f1}秒
+4 = {0}天

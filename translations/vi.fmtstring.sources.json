@@ -16,10 +16,10 @@
     },
     {
       "path": "Activity.txt",
-      "sha256": "fb62688c33a047cbff752f0be87d01e2dff4f89200be3280b7cc703b51feb9d4",
+      "sha256": "70e5523eb10e187a713febf01c7b6428378c0b423e3e0d26947d39d354c3cb99",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 157
+      "entries": 177
     },
     {
       "path": "ActivityTags.txt",
@@ -30,10 +30,10 @@
     },
     {
       "path": "Arena.txt",
-      "sha256": "6a8f9765e3559ca37c9e4238a7534775e004a795108bedf15b88a7b2c629fadb",
+      "sha256": "1fa34a62a721a7312968aa3b69012028eb772d5f49493145c5c2dce533cb8108",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 108
+      "entries": 109
     },
     {
       "path": "ArenaStronghold.txt",
@@ -50,6 +50,13 @@
       "entries": 42
     },
     {
+      "path": "AssembledVehicle.txt",
+      "sha256": "9e3f5c41cd2fdf56158a4b27061d9b1b2a9367817d3abaf9a29194491350b753",
+      "encoding": "utf-8",
+      "bom": "",
+      "entries": 18
+    },
+    {
       "path": "AuraWatcher.txt",
       "sha256": "18576586f9c901ceb27bee0446e991cc0723bb643b4246f1375b2d037eebdf6f",
       "encoding": "utf-8",
@@ -58,10 +65,10 @@
     },
     {
       "path": "BaoGuoItem.txt",
-      "sha256": "4328b5feaef41978cb6496f184e4daa5deb80a56dc55b7cafbdec595edc04b64",
+      "sha256": "bb0bfe9a205735acede01662ba1f37876cddf28e605befbda9f4c13ef306da15",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 8
+      "entries": 10
     },
     {
       "path": "Base.txt",
@@ -72,10 +79,10 @@
     },
     {
       "path": "Battle.txt",
-      "sha256": "63f94a591acdb7c410c0a1a07bb083dba57aa74e1f18068b57c72218802f36e4",
+      "sha256": "a38b9acd453050fb45aa424d2f1b53c1b263ec54d480baaeab014a0f31279eef",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 129
+      "entries": 134
     },
     {
       "path": "BattlePass.txt",
@@ -107,17 +114,17 @@
     },
     {
       "path": "CalendarWeeklyTask.txt",
-      "sha256": "bbdb12706cf9420df86bb6f47a714fb5d95412379bca953d9a61a848d0d1f27b",
+      "sha256": "716ed7b153fac11212308ebe0845aa27a2d5b02d2000fe06c163535327de3fbb",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 22
+      "entries": 29
     },
     {
       "path": "Character.txt",
-      "sha256": "52036436791606b5c0476a4782655e278242fe57cdd8cee84e09569cdb1bcdaf",
+      "sha256": "8489a02152cc80408e43a3edbbe0e2a4519390d7433bdc9980120792d765df58",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 60
+      "entries": 61
     },
     {
       "path": "CharmValue.txt",
@@ -142,17 +149,17 @@
     },
     {
       "path": "CombatPlan.txt",
-      "sha256": "770557ddc02976decbf8f293a3ffa54dc22a5407e7ad343ae405455129f65b05",
+      "sha256": "fde50ebb2bbe8e9eefa709e30284fdbc79738f64fb1687f04424ecea5f2e2b25",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 95
+      "entries": 96
     },
     {
       "path": "ComboMacro.txt",
-      "sha256": "ea78c1e4dfe2c3d10140e895e2fd9a085692c10df5210bffd946f558d6da7e15",
+      "sha256": "66f298a409a7176ddf929435a94ac54946876b8dc713f9f5e2898dc7635b4d43",
       "encoding": "utf-8",
       "bom": "efbbbf",
-      "entries": 50
+      "entries": 51
     },
     {
       "path": "CommonFormatString.txt",
@@ -170,10 +177,10 @@
     },
     {
       "path": "CommonSortAndFilter.txt",
-      "sha256": "759ebe16c1081bae777b16938a8b38be261abeef6d9f11db2b9248f0f35fa06f",
+      "sha256": "0c7ba234d2f026283064b6abe38dd482129fe5479588eb6553c35fa7b5b49ce2",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 3
+      "entries": 5
     },
     {
       "path": "CommonText.txt",
@@ -211,6 +218,13 @@
       "entries": 73
     },
     {
+      "path": "CustomEmote.txt",
+      "sha256": "94bf28777e675a1d672f53d6d51233b6e5439a3434470eb0e6e962166f7f6cca",
+      "encoding": "utf-8",
+      "bom": "",
+      "entries": 5
+    },
+    {
       "path": "CustomWidget.txt",
       "sha256": "60e29a9841900fb63906a2070c8ceab57c9c2a73b13dedb225d74f503479b253",
       "encoding": "utf-8",
@@ -240,10 +254,10 @@
     },
     {
       "path": "DamageTrialZhenTu.txt",
-      "sha256": "6d02225f10d4ee788452587ed48eba550e72f5d3435fef497ec01b7197c5e4d4",
+      "sha256": "6451d47a6b339cad8580b59340d9dc100fe7dc1339f7705640aa57a932f88060",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 8
+      "entries": 10
     },
     {
       "path": "DatingNPC.txt",
@@ -303,10 +317,10 @@
     },
     {
       "path": "DungeonTicket.txt",
-      "sha256": "57e4c3bcf2648763d9f0741c5cdff38ff69fcf1ff4e3a6b6d30eddf64e22a218",
+      "sha256": "e76371c24cdf53848df147527254e0b5c2deafb32cba8ff43f30226504e3693a",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 32
+      "entries": 33
     },
     {
       "path": "EZCGem.txt",
@@ -338,10 +352,10 @@
     },
     {
       "path": "Equipment.txt",
-      "sha256": "334be4e130bc9ad0fe2559b7f6f33ad78a4db58c013537fbe349c4f9d9e27d2d",
+      "sha256": "dc3a95eabb002870158b053e903c9d398611a6fc1caa1b68a08113c2932fc7e5",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 119
+      "entries": 133
     },
     {
       "path": "Error.txt",
@@ -366,10 +380,10 @@
     },
     {
       "path": "Explore.txt",
-      "sha256": "3ca6e4c567d7f8deb48d88204ab65cedc1a1ce07a62fa8f1d3fd94f82b8f40cd",
+      "sha256": "ad89e38ed1705278945611a0dd6ebe7da73299b7b67a7b2a44e433a14addb512",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 147
+      "entries": 163
     },
     {
       "path": "FaceShape.txt",
@@ -387,10 +401,10 @@
     },
     {
       "path": "FactionActivity.txt",
-      "sha256": "ba04652c5fff95d9db05ab14801cf136515284120e226a3783ffe1c4f27973a9",
+      "sha256": "93658b48f7019304c3acae42825433108221441a3c556b00538d53fd7ed3de04",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 43
+      "entries": 45
     },
     {
       "path": "FactionChampionshipCompetition.txt",
@@ -408,10 +422,17 @@
     },
     {
       "path": "FactionLeagueCompetition.txt",
-      "sha256": "8f22ec186cc5b50e1c9cd432bd4898d3fc3a29c4ca45002cba045d23ce351f52",
+      "sha256": "6612ce345e53636d22157c868879d335c63f6a474524c4fdb4f8562fcf11217e",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 131
+      "entries": 137
+    },
+    {
+      "path": "FactionLeaguePeakCompetition.txt",
+      "sha256": "bd6bb41eaddc59405dcc13ebb49a9d6ae8bc870d1583f55f3131106bd3b76f57",
+      "encoding": "utf-8",
+      "bom": "",
+      "entries": 32
     },
     {
       "path": "FactionLeagueTactics.txt",
@@ -443,10 +464,10 @@
     },
     {
       "path": "Fashion.txt",
-      "sha256": "64253a916c41b668f1e0d82a54fab099646b8ff3df59adaae42c2ef2dcc40519",
+      "sha256": "b9d5eb8e25969258cbb82058bac472402d3d1d402878b91ce5d3374ada10f498",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 295
+      "entries": 311
     },
     {
       "path": "FashionCollection.txt",
@@ -464,17 +485,24 @@
     },
     {
       "path": "FashionRefine.txt",
-      "sha256": "4d2bc2da8024a59252c9d8219c6c83417ef571bd143ec81301fe80c8a3d6d11f",
+      "sha256": "f464a9b849ecd4170e1438a2d6e27bac997d6dd61d41a3bee7d92cfb07e5bd9f",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 69
+      "entries": 75
+    },
+    {
+      "path": "FashionRefreshShop.txt",
+      "sha256": "5334c4be2acd7858225151ef9ce766a129ed1b3d1827d727af3145521d235dd1",
+      "encoding": "utf-8",
+      "bom": "",
+      "entries": 31
     },
     {
       "path": "FashionShareScheme.txt",
-      "sha256": "631b1e9adc00fa63cf2495bb12cbd001033f4c2ff0828e1d0ef5767af9bded2c",
+      "sha256": "af2987dae44ec03ef130f6ab0cf4c21ba59cede5dad66b54c7cb5d4cbe1956a8",
       "encoding": "utf-8",
       "bom": "efbbbf",
-      "entries": 12
+      "entries": 13
     },
     {
       "path": "FashionUnbuyableMessage.txt",
@@ -492,7 +520,7 @@
     },
     {
       "path": "FestivalActivity.txt",
-      "sha256": "fb40353aebb260638b2b341a81b11e7a0626808bd2680fd7d0037a74147b197a",
+      "sha256": "bbe53f622c29d9b480ddb087b6b7148075941f59af33f563883653c5b7acd299",
       "encoding": "utf-8",
       "bom": "",
       "entries": 76
@@ -534,10 +562,10 @@
     },
     {
       "path": "ForceMode.txt",
-      "sha256": "2c4516cdf77cb2230780ee6970b62b669685be2a1cd0f323fd7ce3d9dce9fcf8",
+      "sha256": "7aa7d3a4c18cc9f94f4b8a5782b0932e3fd994633c018f7c72179b851bf57e16",
       "encoding": "utf-8",
       "bom": "efbbbf",
-      "entries": 198
+      "entries": 215
     },
     {
       "path": "Friend.txt",
@@ -611,10 +639,10 @@
     },
     {
       "path": "Homeqiyuan.txt",
-      "sha256": "1d80a62feb9400410ae663fb7014cfc1c0dfa3b6c3241eaaf9d61729dff64a7d",
+      "sha256": "5bd204122b6cd198ab955975833feec6d0046becb9c2f9cadefa2367b75c1340",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 11
+      "entries": 24
     },
     {
       "path": "HostPlayerBase.txt",
@@ -632,17 +660,17 @@
     },
     {
       "path": "HuoDongPaiMai.txt",
-      "sha256": "4791772a93b8a3a6b4bc75394d39328196270a0888638c3bf5a5057be6636e08",
+      "sha256": "86a17013aa7c694dce332a83873790c4ae5bae5b2c212f4273705dcfe5b285ef",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 23
+      "entries": 27
     },
     {
       "path": "IdleGame.txt",
-      "sha256": "3215d22ff9f1a346bfddadbb071faf4b4a85ed3d5125f02cc6ea0fedd3a99377",
+      "sha256": "84023e7e1abd9549d47c785621c78a2745e3d691ad8be3266e38e7670832b872",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 49
+      "entries": 52
     },
     {
       "path": "InGameHUD.txt",
@@ -653,10 +681,10 @@
     },
     {
       "path": "InfoPanel.txt",
-      "sha256": "a43f6caa570db46df68bd4b105ed7a8fa82f9b7dca199afc299c19e97d3a0de9",
+      "sha256": "e80b61391a152d160395169a8b36b5d783cb9741d817d63cf3ec176188ce4902",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 140
+      "entries": 143
     },
     {
       "path": "Instrument.txt",
@@ -674,28 +702,35 @@
     },
     {
       "path": "Item.txt",
-      "sha256": "27ff7c68e7b260550a2bea421962e7d63f5d0cbcc1a41f5007f814a0ce185f2c",
+      "sha256": "d8ca53906eff697cc533702466f939f671a574a58ea4620990588ba5915be05c",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 68
+      "entries": 69
     },
     {
       "path": "ItemToolTipWidget.txt",
-      "sha256": "fe0cbe993749f97da972923ff02158545db82d77b9119411c775409e04b36fc9",
+      "sha256": "43d68f9229d8ce1a4ad229321eb39cdcfd90b4e13a5a1e74202aedba3aebeecd",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 25
+      "entries": 28
     },
     {
       "path": "JiaoYiHang.txt",
-      "sha256": "0bf38f0a075dd8befc4a7737a1ffbcb0dc691153f52d07cc727bfd765eac0abb",
+      "sha256": "a78c7a9deb092f28178438af9b2fc36ec5a8324cf3592ffea8a644e4b2c8beec",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 74
+      "entries": 75
+    },
+    {
+      "path": "LegendaryWeaponEvent.txt",
+      "sha256": "699e7e88e148c15dca1b65e9bb6236983a74c4a07f264abaf2e2661c964d2533",
+      "encoding": "utf-8",
+      "bom": "",
+      "entries": 7
     },
     {
       "path": "LeisuerGameCenter.txt",
-      "sha256": "e16beb0e5047f4010f978e768ae14dcab7ec63e0a42cd56c08d5df6c96f5ffa0",
+      "sha256": "df2e029b6edb26554f7e06204e99ea401bc7f4f25c5464d58fd7f7caf4f341eb",
       "encoding": "utf-8",
       "bom": "",
       "entries": 10
@@ -828,7 +863,7 @@
     },
     {
       "path": "LoadingTips/Common.txt",
-      "sha256": "3e5068ec3d1a74a81eb314d0505cd99903684b83a4d1a534942098a0b7cdf459",
+      "sha256": "99c4633a3e554cc9e0bfba39391ef0aa7deae3c11a69c6129d75d5cdf58d089d",
       "encoding": "utf-8",
       "bom": "",
       "entries": 89
@@ -1038,10 +1073,17 @@
     },
     {
       "path": "LoadingTips/Fenxiangmenpai-11110.txt",
-      "sha256": "c7ec8921f7c0c58dc0389662d8d0b25d9f1d99f39a26c25c387418970cfb6a6f",
+      "sha256": "92509127df7842a7f251ecb1072fa7e0c32b1a56a94e638d7c143f6114c5c099",
       "encoding": "utf-8",
       "bom": "",
       "entries": 90
+    },
+    {
+      "path": "LoadingTips/GVG_MingTanWenZhan.txt",
+      "sha256": "002f79ecdef3afcc62fc5b68be3fb5b30f1ab108be76ae849f239a8b7aae4571",
+      "encoding": "utf-8",
+      "bom": "",
+      "entries": 11
     },
     {
       "path": "LoadingTips/JiaYuan-146887.txt",
@@ -1052,35 +1094,35 @@
     },
     {
       "path": "LoadingTips/Judianzhan-langhuan-148743.txt",
-      "sha256": "a0c51f86935e5236f6fbd59535b1be40c8cb8397df62520162bc5a9576859a4a",
+      "sha256": "3dc177de6118e4b26ff443fe8a94ec78290212ee5c969c9e2f349fec1c99568d",
       "encoding": "utf-8",
       "bom": "",
       "entries": 16
     },
     {
       "path": "LoadingTips/Judianzhan-liubo-58736.txt",
-      "sha256": "a0c51f86935e5236f6fbd59535b1be40c8cb8397df62520162bc5a9576859a4a",
+      "sha256": "3dc177de6118e4b26ff443fe8a94ec78290212ee5c969c9e2f349fec1c99568d",
       "encoding": "utf-8",
       "bom": "",
       "entries": 16
     },
     {
       "path": "LoadingTips/Judianzhan-manhuang-148742.txt",
-      "sha256": "a0c51f86935e5236f6fbd59535b1be40c8cb8397df62520162bc5a9576859a4a",
+      "sha256": "3dc177de6118e4b26ff443fe8a94ec78290212ee5c969c9e2f349fec1c99568d",
       "encoding": "utf-8",
       "bom": "",
       "entries": 16
     },
     {
       "path": "LoadingTips/Judianzhan-qingyun-22164.txt",
-      "sha256": "a0c51f86935e5236f6fbd59535b1be40c8cb8397df62520162bc5a9576859a4a",
+      "sha256": "3dc177de6118e4b26ff443fe8a94ec78290212ee5c969c9e2f349fec1c99568d",
       "encoding": "utf-8",
       "bom": "",
       "entries": 16
     },
     {
       "path": "LoadingTips/Kongsangshan-4842.txt",
-      "sha256": "467c9bebca911c4191c92e5204fbff4f27a74c85d8239ec72a32bfe8c16162ac",
+      "sha256": "d04d403da6781be0d2b39b2dfc8a349e2857795b18b8a5e4267b40f0e133b740",
       "encoding": "utf-8",
       "bom": "",
       "entries": 88
@@ -1094,21 +1136,28 @@
     },
     {
       "path": "LoadingTips/Langhuan-9441.txt",
-      "sha256": "bae62971ba45eec43286f7f17f51263a22fd78a587972583a5b3aef269c5621e",
+      "sha256": "4024edfa036026f447e5fe7a1b0bc335cc28df9832bdbd24b40b31e170659b84",
       "encoding": "utf-8",
       "bom": "",
       "entries": 93
     },
     {
       "path": "LoadingTips/Lingximenpai-19902.txt",
-      "sha256": "6189cfe012462582db24e79b0d8199eaa6501fa3f00b678866d070baf0f2c4f4",
+      "sha256": "f82a580a3ea9b98fe9dd161f14919385c066d0dee0205393622a5ace3492bc01",
       "encoding": "utf-8",
       "bom": "",
       "entries": 93
     },
     {
+      "path": "LoadingTips/SiWangZhaoZe-496471.txt",
+      "sha256": "76e940cc2b942afaab5d2e04beaa7ade659515b69354db672650c4f3aefbaeee",
+      "encoding": "utf-8",
+      "bom": "",
+      "entries": 11
+    },
+    {
       "path": "LoadingTips/qingyunmen-15928.txt",
-      "sha256": "adbcffa806e19bd17df7162e679fa940913646588ff80088848663e2ce585fec",
+      "sha256": "d538366b6c370d53dae9e04a1f8622667846e86bdc8c8dd33feb0b9d14d2da8f",
       "encoding": "utf-8",
       "bom": "",
       "entries": 90
@@ -1122,10 +1171,10 @@
     },
     {
       "path": "Lottery.txt",
-      "sha256": "3ddfecc410fc38fcf0374185e63960053654ce0ee976421f641c7d670beb1b74",
+      "sha256": "6a43e65568d531798ccc910613b44b73f117af902b658c987f2f8d66ab0bca1b",
       "encoding": "utf-8",
       "bom": "efbbbf",
-      "entries": 32
+      "entries": 41
     },
     {
       "path": "Mahjong.txt",
@@ -1157,17 +1206,17 @@
     },
     {
       "path": "MapEditorBlockName.txt",
-      "sha256": "ce2047cebf3a280ba8edff5dc6c19a96c5c96ace02bafd5fc760e063cade3ece",
+      "sha256": "1938eae002e23e28ea8d1b466a47cf6fae139b16e22a52694c736e08a1d4944f",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 7069
+      "entries": 7258
     },
     {
       "path": "MapEditorMapName.txt",
-      "sha256": "d33e9a31e40b246a835f4975e8ce6805fb88c88c0eef3297237c651d41acf875",
+      "sha256": "1a57e5999c0fd5689f859d2fa0003155074383f40be480c0f31ec5b9691a480b",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 808
+      "entries": 870
     },
     {
       "path": "MapGuide.txt",
@@ -1192,10 +1241,10 @@
     },
     {
       "path": "MessageList.txt",
-      "sha256": "c4d3700e583282c6ee91f8090ba1b43c2158c4eee5b44ab6d314f4ba27a3f2b2",
+      "sha256": "dd151a3dd1e2419f1bb26a47982b8762e84fd774d3ceaa9a8cf438e1fcf3a1f0",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 63
+      "entries": 65
     },
     {
       "path": "MindTechnique.txt",
@@ -1276,10 +1325,17 @@
     },
     {
       "path": "NewPlayerBuff.txt",
-      "sha256": "5b6b454d9bdfe2a95c79821c71c8b2bc190e0fbf2c9acc47634c87e81fc0968b",
+      "sha256": "88e2c1501683629eaaf65eaa0c8b98f460a156aeb3c736761d0cff9a5f6acf58",
       "encoding": "utf-8",
       "bom": "",
       "entries": 18
+    },
+    {
+      "path": "NewYear2027.txt",
+      "sha256": "89e24a52c4238a6f03e5787bf1ba7cd7be4831e739dfa9539dfac2320d597693",
+      "encoding": "utf-8",
+      "bom": "",
+      "entries": 7
     },
     {
       "path": "NightRogue.txt",
@@ -1297,10 +1353,10 @@
     },
     {
       "path": "Package.txt",
-      "sha256": "d597223e24275a72bdc4bf95ea5539de76f1ba0719babe5f6b8b403426236388",
+      "sha256": "5799362412a575bc44f98e7c0ccdd806e42f1961484dc3c78b1c20fc534954cd",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 149
+      "entries": 157
     },
     {
       "path": "PaiHangBang.txt",
@@ -1317,6 +1373,13 @@
       "entries": 14
     },
     {
+      "path": "PersonalEvent.txt",
+      "sha256": "814eabbf102b5a2b6fb7087815155e48660c244050415b85f413d5f776b3f53a",
+      "encoding": "utf-8",
+      "bom": "",
+      "entries": 25
+    },
+    {
       "path": "Pet.txt",
       "sha256": "08afe332d15f50eb4fd61e0f263c140b36d5528a4387c971d0af9bb3e2042128",
       "encoding": "utf-8",
@@ -1325,10 +1388,10 @@
     },
     {
       "path": "PlayCenter.txt",
-      "sha256": "9cfd5863aec6fccbd5f118ba60c897d3c78d9216a704d8d7dbd4985a34b2b50e",
+      "sha256": "d9d0478f4d96486d7edf6680afb71b0891ff0bac0d8664524576c21c9c9049e0",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 73
+      "entries": 74
     },
     {
       "path": "PlayerHomeBp.txt",
@@ -1360,10 +1423,10 @@
     },
     {
       "path": "Portal.txt",
-      "sha256": "845638e138e809179cb51f0348df36aeb7076988a36f243ac3be1ddb5913dfd3",
+      "sha256": "8107ab3877343ef3733440a3d56b0cee9cec22b151b18845015fc53fec5befd5",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 3
+      "entries": 4
     },
     {
       "path": "PortalManager.txt",
@@ -1374,10 +1437,17 @@
     },
     {
       "path": "Prediction.txt",
-      "sha256": "ddd84d49bc94859207a90b52fecd5ce0eb1b287526f6e2413b45111b6447f1a0",
+      "sha256": "a5daec9c038dfbfe9f74130923e8a90653ef8057bcd623538a951d081fd18da9",
       "encoding": "utf-8",
       "bom": "",
       "entries": 10
+    },
+    {
+      "path": "ProgressChest.txt",
+      "sha256": "886ee363229eeca201fa862dd9f902d2cff5a92fd1799da32f614359cab375b2",
+      "encoding": "utf-8",
+      "bom": "",
+      "entries": 7
     },
     {
       "path": "PublicEvent.txt",
@@ -1423,10 +1493,10 @@
     },
     {
       "path": "Raid.txt",
-      "sha256": "c66125a2d7769f11087dd8593f3d79a27ad025a6f129406b4abd66ac94323055",
+      "sha256": "ba6b523b44c8c9ac441856d01a804248051335647bd1e0eac9d03c83db98ebf8",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 594
+      "entries": 596
     },
     {
       "path": "RaidCareer.txt",
@@ -1437,10 +1507,10 @@
     },
     {
       "path": "Realm.txt",
-      "sha256": "a4cd413486c5421dbdd99b75a9bfe59556b99158c92a637d82f465635bb4ae6b",
+      "sha256": "51d9f79c4b6f941db5c304ac94346f8e68d2d6f4331c3b5d81123b2146548704",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 42
+      "entries": 85
     },
     {
       "path": "RealmAdvance.txt",
@@ -1458,10 +1528,10 @@
     },
     {
       "path": "Replay.txt",
-      "sha256": "29ef3be6cae28136378fcda9469d032f5de50c5e2b684a97cb6a0493b5f86593",
+      "sha256": "43a94eee8dc162a9567b75158ce910910fe6a47c70451de9e6718456c91bf6a9",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 18
+      "entries": 19
     },
     {
       "path": "Reputation.txt",
@@ -1493,10 +1563,10 @@
     },
     {
       "path": "RightClick.txt",
-      "sha256": "b722e30d8d799f1e3b6f2230863ab103381192a0a7c0a49911602be4503a2d9f",
+      "sha256": "28ef91b801e88254352d3dcedfafd98a0e15433416a79bc1d210485e92dd024d",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 27
+      "entries": 28
     },
     {
       "path": "RuNian.txt",
@@ -1504,6 +1574,13 @@
       "encoding": "utf-8",
       "bom": "",
       "entries": 1
+    },
+    {
+      "path": "SWZZ.txt",
+      "sha256": "2de4dea4d40dd2ec7c4b448666ee66b82dbe26d45e4f2207d26864c750109281",
+      "encoding": "utf-8",
+      "bom": "",
+      "entries": 118
     },
     {
       "path": "SeamlessPortal.txt",
@@ -1535,10 +1612,10 @@
     },
     {
       "path": "Shop.txt",
-      "sha256": "017bdb9c4e9384e57b5762b4e9169b29e1cc0350c750f47fd2a1bed57c19ac49",
+      "sha256": "41695c2764b3256786fe1f21d6e8eebde4e7de293cb5474c4ca37ef597a5e9a0",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 90
+      "entries": 101
     },
     {
       "path": "ShopTool.txt",
@@ -1555,6 +1632,13 @@
       "entries": 8
     },
     {
+      "path": "ShuangJingZhuFeng.txt",
+      "sha256": "d233ed036f95981d464c5cd2d850c1e901bf6a5bdbcfeefddf6a4dfe70dc4c3c",
+      "encoding": "utf-8",
+      "bom": "",
+      "entries": 100
+    },
+    {
       "path": "SignIn.txt",
       "sha256": "e2f6e371f9e28d70427d460f45fe9545c35bb62851f4473457bf6e35a3b4446b",
       "encoding": "utf-8",
@@ -1563,10 +1647,10 @@
     },
     {
       "path": "Skill.txt",
-      "sha256": "f0e76d174667f18affd3cf983f81d854ca582e1b3c436ed3ab7381250f2741d1",
+      "sha256": "85f7ba7038d0340d08c61cf7baafe4cfe4cef5711a0d72cef1eb82896de81de9",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 106
+      "entries": 108
     },
     {
       "path": "Snowman.txt",
@@ -1640,10 +1724,10 @@
     },
     {
       "path": "SystemSettingConfig.txt",
-      "sha256": "ddc90f4f4cac218cd87ac3134f57d8f276520bbaf5b6f1adba3638586c91e4dc",
+      "sha256": "0e90badabe2b12df73ec73fda79105d822a60938cd030b3bb02da931256d1c2b",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 773
+      "entries": 795
     },
     {
       "path": "TakePicture.txt",
@@ -1661,10 +1745,10 @@
     },
     {
       "path": "Talisman.txt",
-      "sha256": "345b73ae6d50c8d8c742dd07689cc2277523548ad86f20057cb44d623c47fa07",
+      "sha256": "d0335c9c7196b3ba290b23d20286138d07fde6f75d0c3b75ae7e43266a648533",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 167
+      "entries": 171
     },
     {
       "path": "TalismanAstrolabe.txt",
@@ -1738,10 +1822,10 @@
     },
     {
       "path": "TianFu.txt",
-      "sha256": "7ff41e5548a6257ca8603def0d0185059e1f599edb00b13a4bf85c7e6d3e4ace",
+      "sha256": "6371e8ba1bec52337f80dd039842b6b28e9ac51ddb8a727ab81d646859a288a1",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 49
+      "entries": 58
     },
     {
       "path": "ToolMenu.txt",
@@ -1752,10 +1836,10 @@
     },
     {
       "path": "ToolTipWidget.txt",
-      "sha256": "aec42718e898170161723051b357f1436aed8a6a104ba988338035c8af45c3a4",
+      "sha256": "6a11755208338ca4d78d71bf0bc28f37439b2a597290635bfb763505f9383f01",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 8
+      "entries": 10
     },
     {
       "path": "Tower.txt",
@@ -1773,10 +1857,10 @@
     },
     {
       "path": "TransferOccupation.txt",
-      "sha256": "5ff4ec0e81635c6d5a57487935c533d808cda9cefd4ffde7fd5847f061ff730d",
+      "sha256": "9abbc127529499d644038b1e6582f3b097c78e2fdb435e2b0540aea0adbc8bbe",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 23
+      "entries": 26
     },
     {
       "path": "TreasureSeek.txt",
@@ -1850,10 +1934,10 @@
     },
     {
       "path": "UIDefault_Esc.txt",
-      "sha256": "77aac6f362a6a7b2809d466f308dfda90be6164319289ba06ed99b6a2bae8bc9",
+      "sha256": "686adf998a9141d2b14d1b3cba9a7dc2b3b997ee61ed968aaa2bd3a6add4087e",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 46
+      "entries": 48
     },
     {
       "path": "UIDefault_FaBao.txt",
@@ -1903,6 +1987,13 @@
       "encoding": "utf-8",
       "bom": "",
       "entries": 46
+    },
+    {
+      "path": "UIDefault_NewVersionPreviewS5.txt",
+      "sha256": "caec85f67a6bd036882e07788116662d796e4c4f8ea9cffa1bbd61fae72c65e8",
+      "encoding": "utf-8",
+      "bom": "",
+      "entries": 52
     },
     {
       "path": "UIDefault_PaiZhao.txt",
@@ -2011,24 +2102,24 @@
     },
     {
       "path": "YbShop.txt",
-      "sha256": "7b594e0c12f91602263682df57a9f47bb17929afd3b57c0d9b7ed32c9c51730d",
+      "sha256": "9a9f83bead61281b6a92d52d377fbd29c3fd27a0cfe06f9f56d3e4f1187c682d",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 124
+      "entries": 129
     },
     {
       "path": "ZCPrintf.txt",
-      "sha256": "708639cc8973954bc500d18e63cd44dce74a2221b093d03c336d176f0e3bb784",
+      "sha256": "d7c7a506a305ed564baa55a761bd0c05a5385f413c0d8a6ef2588f651dd1a4f2",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 427
+      "entries": 431
     },
     {
       "path": "ZhenTu.txt",
-      "sha256": "e62b323be577a9a40ae7266b381ff44cff5d0d5e52dea53ccd1936b15fd4dea4",
+      "sha256": "d1e082a12f3f98e95fd1fac34c4b566c9fe7194b8f06431da077683150172399",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 79
+      "entries": 83
     },
     {
       "path": "Zhumo.txt",
@@ -2046,24 +2137,24 @@
     },
     {
       "path": "action_name.txt",
-      "sha256": "327443fd51cf53788b1d91c22d60299b1845c2f66e736d6cf8b14a4ba379ff8b",
+      "sha256": "b1ce11af2e7c9422e68c4be96d921d49150c4aa6a750b6b8ef150318a766ce6d",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 95
+      "entries": 98
     },
     {
       "path": "ai.txt",
-      "sha256": "d5bead8aeecbeedf70e0ff2cb932f2036a106b3e3684d688d32662e9fc98c9ac",
+      "sha256": "14e148c3022a9b24033b5293dd800718386d63ed5e7c030f3830898828909f09",
       "encoding": "utf-8",
       "bom": "efbbbf",
-      "entries": 7449
+      "entries": 7708
     },
     {
       "path": "flag_name.txt",
-      "sha256": "d3a75c9397f4a2ad1294d562a124189bd40101984f997f4e243bed75f574ab3a",
+      "sha256": "a3788d4f052b44a74060e9ce10ad0323f91b69f1ed18e06655714adcd8ba6da7",
       "encoding": "utf-8",
       "bom": "",
-      "entries": 217
+      "entries": 221
     },
     {
       "path": "propwindowcfg.txt",

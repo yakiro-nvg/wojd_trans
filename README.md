@@ -2,7 +2,7 @@
 
 Bản Việt hóa cộng đồng, gồm bản dịch, font tiếng Việt và các sửa giao diện.
 
-**[Đầy đủ / chọn bản — VI_PATCH.zip](https://github.com/yakiro-nvg/wojd_trans/releases/latest/download/VI_PATCH.zip)** · **[Legacy không DLL — VI_LEGACY.zip](https://github.com/yakiro-nvg/wojd_trans/releases/latest/download/VI_LEGACY.zip)** · [Xem bản phát hành](https://github.com/yakiro-nvg/wojd_trans/releases/latest)
+**[Đầy đủ / chọn bản — VI_PATCH.zip](https://github.com/yakiro-nvg/wojd_trans/releases/latest/download/VI_PATCH.zip)** · **[Legacy không DLL — VI_LEGACY.zip](https://github.com/yakiro-nvg/wojd_trans/releases/latest/download/VI_LEGACY.zip)** · **[Gói hình ảnh HD tùy chọn — VI_CONTENT_HD.zip](https://github.com/yakiro-nvg/wojd_trans/releases/download/content-hd-latest/VI_CONTENT_HD.zip)** · [Xem bản phát hành](https://github.com/yakiro-nvg/wojd_trans/releases/latest)
 
 Bộ cài có hai lựa chọn: **Đầy đủ** dùng DLL để dịch các đường dữ liệu riêng và hỗ trợ dịch chat; **Legacy** chỉ dùng PAK chứa locres, FormatString, bố cục và font convert riêng. `VI_LEGACY.zip` là ZIP riêng không chứa DLL. Legacy dịch được ít nội dung hơn; font lấy lại 45 cách thay chữ theo nghĩa từ MVH như “Ngươi / Ăn / Kéo”, áp dụng chung cả tên riêng, còn lại giữ bảng đọc Hán–Việt. Đây là thay từng chữ, không dịch cả câu chat. Bản Đầy đủ giữ font tên Hán–Việt. [Chi tiết Legacy và cách thu log](docs/legacy-vi.md).
 
@@ -48,6 +48,7 @@ flowchart TD
 3. Chạy **install.bat**, chọn Đầy đủ hoặc Legacy, rồi dán đường dẫn thư mục game khi được hỏi. [Hướng dẫn chọn thư mục](docs/getting-started-vi.md).
 4. Với bản Đầy đủ, ở bước **Dịch chat**, chọn tắt hoặc chọn Google Translate, DeepL, DeepSeek hay Gemini. Lần cài đầu mặc định tắt; Google Translate không cần key, ba dịch vụ còn lại cần API key riêng. DeepSeek/Gemini cho chọn model. Khi bật, phần chữ cần dịch được gửi tới dịch vụ đã chọn. [So sánh giá, chất lượng thử nghiệm và hướng dẫn](distribution/CHAT_GUIDE.txt).
 5. Mở game qua launcher như thường lệ. Nếu bản dịch yêu cầu mở lại game, thoát rồi mở lại.
+6. *(Tùy chọn)* Muốn Việt hóa thêm phần chữ nằm trên hình ảnh trong game (màn hình chờ, biển hiệu, sách tạo nhân vật, bản đồ phóng sát, phụ đề video đăng nhập), tải **VI_CONTENT_HD.zip**, giải nén rồi chạy **install-hd.bat** sau khi đã cài gói chính. Chỉ cần tải và cài một lần; các lần cập nhật gói chính sau không cần cài lại.
 
 Nếu game nằm trong **Program Files** hoặc thư mục bị Windows hạn chế quyền ghi, bạn có thể cần nhấp chuột phải **install.bat → Run as administrator**. Quyền này phụ thuộc nơi cài game và quyền ghi của tài khoản Windows.
 

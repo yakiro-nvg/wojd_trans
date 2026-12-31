@@ -1,3 +1,13 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:9f9e03ead074ecc7c9400f1a90ded5ed522ff3da4bb4c6dcdafc6f64f23ab22e
-size 248
+1 = 特征一
+2 = 特征二
+3 = 特征三
+4 = 特征四
+101 = 精炼进度
+102 = 可突破
+103 = 原始特性
+104 = 精炼特性
+3401 = 升级效果
+3402 = 选择精华数量
+3403 = 聚灵消耗
+3404 = 精炼消耗
+3405 = 突破消耗

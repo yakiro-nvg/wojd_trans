@@ -1,6 +1,6 @@
 # Build and release
 
-Clone with Git LFS and fetch its objects. Python 3.12 with `requirements.txt`, MSVC x64 Build Tools and the pinned repak packer are build dependencies; players need none of these.
+After cloning, run `python scripts/sync_ndjson_shards.py --unpack` to reconstruct the sharded NDJSON catalogs (Git LFS is not used). Python 3.12 with `requirements.txt`, MSVC x64 Build Tools and the pinned repak packer are build dependencies; players need none of these.
 
 `.github/workflows/build.yml` builds on master, release and refactor branches, pull requests and manual dispatch. The Windows job installs pinned dependencies, checks catalogs, executes independent inert installer/archive fixtures, compiles runtime/dump and both test profiles, tests every native dictionary rule in normal/far modes, runs the C8 setup checks and rejects test exports or external MSVC runtime dependencies in production DLLs. Capture and client coverage remain distinct from fixture coverage.
 

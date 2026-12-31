@@ -1,3 +1,5 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:59d5b77e02e867f4cd0dde2e1cbc745d116985021e629eadb2f614af7709ad0e
-size 89
+1 = {0}级
+2 = {0}级开放
+3 = 已开放
+4 = 该章节未解锁
+5 = %m月%d日开启

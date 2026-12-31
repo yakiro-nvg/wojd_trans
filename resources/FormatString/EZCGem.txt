@@ -1,3 +1,7 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:17a06f634e5a6a3778c62165418033a6e0e06be34d9e7f9514d496f0b95ccf86
-size 106
+1 = 力量符
+2 = 灵力符
+4 = 体质符
+8 = 暴击符
+16 = 加速符
+32 = 精神符
+64 = 精通符

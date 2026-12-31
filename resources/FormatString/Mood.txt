@@ -1,3 +1,6 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:c7e9e32812d155b36b6a89c42b6ba703382878f0e6025ef8bb2b419aa9ce16ae
-size 138
+1 = 字数超出限制
+2 = 上传失败
+3 = 超过最大字数限制
+4 = 请输入心情内容
+5 = 正在上传
+6 = 选择新图片

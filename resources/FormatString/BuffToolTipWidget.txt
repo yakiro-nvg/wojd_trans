@@ -1,3 +1,9 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:4752937c683ab47f495bc2199fcaa96ffa1bbbd028f8d07232f29d28d604d6c4
-size 175
+1 = {0}层
+2 = 永久
+3 = 没有名字配置
+4 = 没有配置Tips
+5 = {0}时{1}分{2}秒
+6 = {0}分{1}秒
+7 = {0}秒
+8 = 剩余{0}回合
+9 = {0}天{1}时{2}分{3}秒

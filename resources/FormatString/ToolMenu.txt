@@ -1,3 +1,8 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:9db642673f1f01e9a29c83bd76f37a46f910957393d5c7c263eaa12150fe9110
-size 163
+1 = 兑换码
+2 = 平台没有启动
+3 = 包裹空间不够
+4 = 兑换码长度不对
+5 = 礼包兑换
+6 = 跨服中无法打开邮件
+7 = 开启
+8 = 关闭

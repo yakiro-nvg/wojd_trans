@@ -1,3 +1,11 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:9ac96eb5d22f2e1e8eb0c9f4ccbbb56dd19fc9b11d677df348981cb9f23ba7c2
-size 168
+1 = 环境
+2 = 其他
+3 = {0}秒前
+4 = 重伤
+5 = 未知技能{0}
+6 = 环境伤害
+7 = 其他伤害
+8 = 吸血
+9 = 致命伤害
+10 = 攻击
+11 = 致命攻击

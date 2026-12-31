@@ -1,3 +1,4 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:9cc901f865d4fcd7f727521daa5c63d8705c7148ee9016700e9dccddf4197bfb
-size 107
+1 = 布局有修改，是否保存？
+2 = 文件错误
+3 = 自定义界面_{0}_
+4 = 选择文件路径

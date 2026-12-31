@@ -1,0 +1,1675 @@
+{
+  "format_version": 3,
+  "tile_bytes": 262292,
+  "bundle_file": "worldmap-tiles.bin",
+  "bundle_bytes": 10399952,
+  "bundle_sha256": "7edddc94102d8531fbd2e8bde013fe4ff1c07f6b07d3d22566748cddb902563d",
+  "tiles": [
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 12,
+      "tx": 0,
+      "ty": 0,
+      "offset": 18420048,
+      "bytes": 262292,
+      "source_sha256": "4b0ce9444b39e99f2ffe3b994b6b40b10cd4f8e4518baa5fd3fc6d5454a5e563",
+      "patched_sha256": "44e7f76ba8f328930bd56252f354014fcb4cd885eb8547092768353dc09ca92f",
+      "rect": [
+        118,
+        109,
+        128,
+        128
+      ],
+      "bundle_offset": 0
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 12,
+      "tx": 1,
+      "ty": 0,
+      "offset": 38354240,
+      "bytes": 262292,
+      "source_sha256": "a2d632e72c1cd4c982b18804851edd9263c2c668fffdb037e934b680e0d36806",
+      "patched_sha256": "67e8880cd7468f6b1754ae1b6b4bb80f3af37b341a22dad52018d24d6c9208a9",
+      "rect": [
+        118,
+        0,
+        128,
+        17
+      ],
+      "bundle_offset": 3040
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 12,
+      "tx": 0,
+      "ty": 1,
+      "offset": 18944632,
+      "bytes": 262292,
+      "source_sha256": "322b559dd54a7dfd381c9c6f112417beae6a54cd381ef139b6915360fb17dd8c",
+      "patched_sha256": "d61f730e1588648f0af9b6e3238293eb52f51311e0ef90948c1a4ea6bef0fef7",
+      "rect": [
+        0,
+        37,
+        124,
+        128
+      ],
+      "bundle_offset": 5760
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 12,
+      "tx": 1,
+      "ty": 1,
+      "offset": 38878824,
+      "bytes": 262292,
+      "source_sha256": "3eb12920a6710a029db88cf27fd6efc11dacab5416e71a3fe942842c3b9111ae",
+      "patched_sha256": "437e55b40067f7a6ba6a6781a204b4d3c7132af1848209f351c2886250a0c5f4",
+      "rect": [
+        0,
+        0,
+        119,
+        128
+      ],
+      "bundle_offset": 186304
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 12,
+      "tx": 2,
+      "ty": 1,
+      "offset": 57763848,
+      "bytes": 262292,
+      "source_sha256": "88ae1e480f1a76b654301f4ccecc347e20314e4a2005c9dea57a429d78ca3cfd",
+      "patched_sha256": "f227a0307d60d0ea5c3bcae6db54c7bca7eed54328b1988b248e22cd25beca25",
+      "rect": [
+        32,
+        0,
+        128,
+        110
+      ],
+      "bundle_offset": 430016
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 12,
+      "tx": 0,
+      "ty": 2,
+      "offset": 18682340,
+      "bytes": 262292,
+      "source_sha256": "b9b65cc9dfb70b3271ed0ebf021dfc3c50e53b6244d934038be21f0e945d98ac",
+      "patched_sha256": "4fa3158561b2ca137893edbd819a44a9e86f8957297b246d4e58598dfceffb15",
+      "rect": [
+        106,
+        18,
+        128,
+        128
+      ],
+      "bundle_offset": 598976
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 12,
+      "tx": 1,
+      "ty": 2,
+      "offset": 39141116,
+      "bytes": 262292,
+      "source_sha256": "497c551a948961f3b0775a735d5280c21402cc226b6a960b6a6fe36b9b267ad3",
+      "patched_sha256": "ca3cb6f44488285a88e55d644d4cbdb7dde741cdd5d3447ca31c7ead51aad3f9",
+      "rect": [
+        29,
+        0,
+        128,
+        128
+      ],
+      "bundle_offset": 637696
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 12,
+      "tx": 2,
+      "ty": 2,
+      "offset": 58026140,
+      "bytes": 262292,
+      "source_sha256": "194c4adbd5ac94616c02727fb150774402bcbca10dccf8d41ddace3e411298a7",
+      "patched_sha256": "01dd90df908f832d33e4c790fa2591e99ea0dc353fcea11d58f850077f5545a1",
+      "rect": [
+        0,
+        0,
+        71,
+        110
+      ],
+      "bundle_offset": 840448
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 12,
+      "tx": 0,
+      "ty": 3,
+      "offset": 19206924,
+      "bytes": 262292,
+      "source_sha256": "c9ee3890d0c5f5f0afac52e32f444d265075b9020e2fbc505c00815bb3471de1",
+      "patched_sha256": "71689c561cde839c842e4060ba19c361c2e87d2c5c23984258ac16f8edfcbcb9",
+      "rect": [
+        0,
+        18,
+        31,
+        128
+      ],
+      "bundle_offset": 965408
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 12,
+      "tx": 1,
+      "ty": 3,
+      "offset": 38091948,
+      "bytes": 262292,
+      "source_sha256": "e178e5972bbc39af8525e1c0dd8fac339a3295e6e18187df86919a99dd53b7ba",
+      "patched_sha256": "6e76d58867311554bb0f8daff5332c37b3f8c300f033888a184bf8bb0a3d36ce",
+      "rect": [
+        0,
+        0,
+        123,
+        128
+      ],
+      "bundle_offset": 1019968
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 12,
+      "tx": 2,
+      "ty": 3,
+      "offset": 58550724,
+      "bytes": 262292,
+      "source_sha256": "ca9df74bc05b1a8221fcc2214732c582fce5c060a921d664ae30b7eb4bbebd74",
+      "patched_sha256": "53ec1c8685ecdd2bd5cd13903886a81f9060e80084a3cf79479dc94828ea4f50",
+      "rect": [
+        0,
+        0,
+        128,
+        95
+      ],
+      "bundle_offset": 1271872
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 12,
+      "tx": 0,
+      "ty": 4,
+      "offset": 19469216,
+      "bytes": 262292,
+      "source_sha256": "9c8c118f80cefb2f979c165c4292dce8effee868fc016c39cc03fc5c708145bb",
+      "patched_sha256": "ae4d209720af90a7e723fcccc4f0bef6c684cfc4b1f5491f1ccdfca18f7e846b",
+      "rect": [
+        8,
+        83,
+        49,
+        122
+      ],
+      "bundle_offset": 1466432
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 12,
+      "tx": 1,
+      "ty": 4,
+      "offset": 38616532,
+      "bytes": 262292,
+      "source_sha256": "2f37313424c27c96abe5cc5fc1a762393499fc004d73dd19d99d5b4855a2372a",
+      "patched_sha256": "e6fa22eaa5c3f33a075201ddfab3b117395dc1973cc3bb49dda51d07d1d2850b",
+      "rect": [
+        25,
+        113,
+        68,
+        128
+      ],
+      "bundle_offset": 1492016
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 12,
+      "tx": 2,
+      "ty": 4,
+      "offset": 58813016,
+      "bytes": 262292,
+      "source_sha256": "1c86d82f72df733965e1b0e05330ce144de182ad6f20b44bb6a8cac620c8fcff",
+      "patched_sha256": "776ae01149117a4eff28c3d66b16b6b32c31192754365890327a857375458ced",
+      "rect": [
+        0,
+        0,
+        68,
+        57
+      ],
+      "bundle_offset": 1502336
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 1,
+      "ty": 1,
+      "offset": 36518196,
+      "bytes": 262292,
+      "source_sha256": "d1aff26fb62ebae78744fd38cb11e3d673f195cdbc0451ac25afd1a914081b4c",
+      "patched_sha256": "893fdbfa37fa75e104cbad8d19fa8e75dc52773e0faa8cff3d7d4deba844bd87",
+      "rect": [
+        108,
+        91,
+        128,
+        128
+      ],
+      "bundle_offset": 1564352
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 2,
+      "ty": 1,
+      "offset": 57501556,
+      "bytes": 262292,
+      "source_sha256": "eba21ad95a277f827339a17f3c4c8104d9892045226d95f0d764b6b050d0ced9",
+      "patched_sha256": "09ed1a28c686a7ae870889091589e7db0cc0d24b0385f3811580719240492189",
+      "rect": [
+        108,
+        0,
+        128,
+        34
+      ],
+      "bundle_offset": 1576192
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 0,
+      "ty": 2,
+      "offset": 17633172,
+      "bytes": 262292,
+      "source_sha256": "cbe9ed6290e92eb1ede3d6b501db429342df717cb2aaf192f56b56c9a413eaee",
+      "patched_sha256": "d77a667bd0576adb491792e8602db1ae727a695f72ecb7b01d7c762d6db9d6bc",
+      "rect": [
+        36,
+        75,
+        122,
+        128
+      ],
+      "bundle_offset": 1587072
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 1,
+      "ty": 2,
+      "offset": 36780488,
+      "bytes": 262292,
+      "source_sha256": "48d405d4a84e91a3261324eb254bade15ddcccb6fb81c8b2f69bdd0b0cc015b8",
+      "patched_sha256": "76cf7e8b07ac6ebd59608ffb3cc9536cf476bb85dc6a2e5afc2ed6e60d5c6a4e",
+      "rect": [
+        0,
+        0,
+        122,
+        128
+      ],
+      "bundle_offset": 1660000
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 2,
+      "ty": 2,
+      "offset": 55927804,
+      "bytes": 262292,
+      "source_sha256": "325f72c4885896af338eba25460b3904ea371e3a0eb7db78a6f543387a607dd7",
+      "patched_sha256": "3fae656077f98556e529e97620aee3ec5a20043b9173f5dab888b9b5b066df6f",
+      "rect": [
+        0,
+        0,
+        68,
+        34
+      ],
+      "bundle_offset": 1909856
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 4,
+      "ty": 2,
+      "offset": 94484728,
+      "bytes": 262292,
+      "source_sha256": "f189afba6b5d727c44df73795dbad224dfe24f50b2bff3037b54298f05aa6862",
+      "patched_sha256": "0a7d645253f1a8704ef29874ba64ad01e66a0fca95f5c675bed29dafafc1e975",
+      "rect": [
+        65,
+        60,
+        128,
+        128
+      ],
+      "bundle_offset": 1946848
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 5,
+      "ty": 2,
+      "offset": 114681212,
+      "bytes": 262292,
+      "source_sha256": "e13eb371617a1902b9b862a98182e3b37d3e729dbf60e8a2003b065b07fd097a",
+      "patched_sha256": "66859f303fdda8147dfc1c000cc89b93823f34c692c555592dbc7ef95b89cb9c",
+      "rect": [
+        65,
+        0,
+        128,
+        22
+      ],
+      "bundle_offset": 2015392
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 0,
+      "ty": 3,
+      "offset": 17370880,
+      "bytes": 262292,
+      "source_sha256": "87413d55d1cd03ed6f20e927944f72d98a84fed7a42c3616fa0291abcb5637c3",
+      "patched_sha256": "7c2bad41312eb54b6da65e08b0cc776e4f1b3dc8540ea025f647d6e000967ca5",
+      "rect": [
+        35,
+        123,
+        120,
+        128
+      ],
+      "bundle_offset": 2037568
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 1,
+      "ty": 3,
+      "offset": 37042780,
+      "bytes": 262292,
+      "source_sha256": "3b7fe2a0b8eb8ed7fe15ccca0445a1bf67fffdf301c761c53da4ba5401fd797c",
+      "patched_sha256": "d03404e28fe241092ae4094223edea0f5ff390da81d457a33296f6689d6ea4ef",
+      "rect": [
+        35,
+        0,
+        120,
+        73
+      ],
+      "bundle_offset": 2044368
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 3,
+      "ty": 3,
+      "offset": 77173456,
+      "bytes": 262292,
+      "source_sha256": "7c845bb883e601a90e31c327ce2259010f86654cddda304529286f6accd0c55d",
+      "patched_sha256": "662b8ec48be98c5d3cc9753dd32592fc998203152103f8a501179430db51bb8c",
+      "rect": [
+        17,
+        85,
+        109,
+        128
+      ],
+      "bundle_offset": 2143648
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 4,
+      "ty": 3,
+      "offset": 96845356,
+      "bytes": 262292,
+      "source_sha256": "19c6ebc4a2477943265de3718eb0da82e68d4591a4c72a7923482bb2bafaf297",
+      "patched_sha256": "a31ca6d858597521e10d923a9f71d0b1975178f80a470aff5607c7a9a8c737c4",
+      "rect": [
+        0,
+        0,
+        109,
+        128
+      ],
+      "bundle_offset": 2206944
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 5,
+      "ty": 3,
+      "offset": 113369752,
+      "bytes": 262292,
+      "source_sha256": "311e052e86c15fab0355068fe618413fb51dbea1dfe8efad0e7d7965b74db170",
+      "patched_sha256": "945e350a6c782e33aad366964b03929e1ee4eae62d72f81a036249f152b5411e",
+      "rect": [
+        0,
+        0,
+        128,
+        91
+      ],
+      "bundle_offset": 2430176
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 2,
+      "ty": 4,
+      "offset": 55665512,
+      "bytes": 262292,
+      "source_sha256": "eeb206bc2c087217b9d9f6f3184bc1a61aca417a2554cd2d7f065061f471d072",
+      "patched_sha256": "ffabef513ac6e8bb24d2db2502e69071ae444fd3b97b7b510a9f9420321d56fb",
+      "rect": [
+        113,
+        19,
+        128,
+        109
+      ],
+      "bundle_offset": 2616544
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 3,
+      "ty": 4,
+      "offset": 75075120,
+      "bytes": 262292,
+      "source_sha256": "b8d4f4f1b598eeba47aae1b80aa2f251f810fe4a52c010e8a7529c07ea3af087",
+      "patched_sha256": "1a45940450442f32f5ebbd7c00a2603b3ad5f95bcd49f279dcf1b048cc048a2c",
+      "rect": [
+        59,
+        76,
+        128,
+        128
+      ],
+      "bundle_offset": 2638144
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 4,
+      "ty": 4,
+      "offset": 96583064,
+      "bytes": 262292,
+      "source_sha256": "f9fa6996e56aee2c953772ab86e1104173daf770d11d183c5eb9177daba7a653",
+      "patched_sha256": "a9d250b382550cb0ab7e368d8a5e7ec86cb61e842eb58736e2675dc6e9b853ff",
+      "rect": [
+        59,
+        0,
+        128,
+        26
+      ],
+      "bundle_offset": 2695552
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 5,
+      "ty": 4,
+      "offset": 114943504,
+      "bytes": 262292,
+      "source_sha256": "cb9f55e4e4fceedd977edab2fb1f02f584158beab091b6abe2beeac3d628dcee",
+      "patched_sha256": "de6afb20e09b69e95cfc63176775f8d5f4b55c38f800267280cd76bea0129000",
+      "rect": [
+        0,
+        13,
+        87,
+        91
+      ],
+      "bundle_offset": 2724256
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 0,
+      "ty": 5,
+      "offset": 16846296,
+      "bytes": 262292,
+      "source_sha256": "04dea7e03fbd93f151d3948d656cccc2d85d7d34b619eed75a1b5160273fdc34",
+      "patched_sha256": "8a4838eded8f7bdf3407749175a4daf093efc8413bdaae69d813716f35f20c1b",
+      "rect": [
+        111,
+        36,
+        128,
+        115
+      ],
+      "bundle_offset": 2832832
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 1,
+      "ty": 5,
+      "offset": 37829656,
+      "bytes": 262292,
+      "source_sha256": "6104ccf82ba22bfec8d23f1cb571d7be3b31659b6838bb63ea83f5a5083736d1",
+      "patched_sha256": "91e7b63b3f129b09537415731d4a0cd3dd0328acb23f65f5e545e1d345d94816",
+      "rect": [
+        86,
+        57,
+        128,
+        128
+      ],
+      "bundle_offset": 2854320
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 2,
+      "ty": 5,
+      "offset": 56190096,
+      "bytes": 262292,
+      "source_sha256": "c096cd2d126e8eb1ee5a50672ce1cff95bef922bcf73acda40fe228e640cd37c",
+      "patched_sha256": "b813b88ba568c596bae5877f0a3af0325a689fd949e23dfd7c28d0b8517c8c80",
+      "rect": [
+        0,
+        0,
+        128,
+        128
+      ],
+      "bundle_offset": 2902032
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 3,
+      "ty": 5,
+      "offset": 75861996,
+      "bytes": 262292,
+      "source_sha256": "c76a4e8b2aa6c5b47ce0f4913bb31d64e38cab2774d1e1b0db6c548d484aa27a",
+      "patched_sha256": "97e79c397cc3863f8c42a914dd7e17568bd53f1e2085f48d52176bd67a5d7b05",
+      "rect": [
+        0,
+        0,
+        122,
+        128
+      ],
+      "bundle_offset": 3164176
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 4,
+      "ty": 5,
+      "offset": 95533896,
+      "bytes": 262292,
+      "source_sha256": "f574a00c00c8ab08f6c5ecdf9d1c7844cbe522f634939dae377a5301af8c18ef",
+      "patched_sha256": "a4c2ba42f35283c70502c3846b5b97189bc8e10f1a2796432193aecc4df82d6d",
+      "rect": [
+        0,
+        0,
+        13,
+        26
+      ],
+      "bundle_offset": 3414032
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 0,
+      "ty": 6,
+      "offset": 16059420,
+      "bytes": 262292,
+      "source_sha256": "c3e704d852fa1f9589462faffb1f996174558c87ef46a27b98d5ad089fbffcaf",
+      "patched_sha256": "efda77df71fcf0aa6548b406bb01d83de22c57de8e189623dc012b1f2dd1cd1d",
+      "rect": [
+        0,
+        36,
+        61,
+        115
+      ],
+      "bundle_offset": 3419440
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 1,
+      "ty": 6,
+      "offset": 35469028,
+      "bytes": 262292,
+      "source_sha256": "823607fbc8d0bd3abab3b595da3e5b6e43f14d8599ada35878e0757d4bc72197",
+      "patched_sha256": "a307d884f1a17be4e4225a79bc20d29a67790c956c193941a2e7ce9495b9b904",
+      "rect": [
+        0,
+        57,
+        36,
+        128
+      ],
+      "bundle_offset": 3496544
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 2,
+      "ty": 6,
+      "offset": 55403220,
+      "bytes": 262292,
+      "source_sha256": "0cf9ec6e2b83c032b08671184c5be689118d86bee5bdea720a29f192fe87449c",
+      "patched_sha256": "db4898c815051a8145f6b09f21691f96115bfb8aae73bc0efbfb96b3f9eceba8",
+      "rect": [
+        0,
+        0,
+        104,
+        128
+      ],
+      "bundle_offset": 3537440
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 3,
+      "ty": 6,
+      "offset": 76124288,
+      "bytes": 262292,
+      "source_sha256": "e26f4afb7504d6a7f7234b49cd6e557ecf18968b31487f18cc27c8f20900608b",
+      "patched_sha256": "7fcf24290b04347c1a8b74e0525c5d6ed354565d5c4b3ad4a837567f102efa79",
+      "rect": [
+        0,
+        0,
+        128,
+        128
+      ],
+      "bundle_offset": 3750432
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 4,
+      "ty": 6,
+      "offset": 96058480,
+      "bytes": 262292,
+      "source_sha256": "be714859f4cb57feddbd620f8c638c42aaecac8ea6987ade92136b39d07ace5e",
+      "patched_sha256": "5cd5e8d75d342b3781d954f5a546b9bf9e05547fb446d4bf50b53215b1e52332",
+      "rect": [
+        0,
+        0,
+        128,
+        128
+      ],
+      "bundle_offset": 4012576
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 5,
+      "ty": 6,
+      "offset": 114156628,
+      "bytes": 262292,
+      "source_sha256": "b5abed4bd57811505ef5b3298d3c289d7e9525f68c95ec6290a317c0b6be639b",
+      "patched_sha256": "378f0640c2e3592fd328ff4b995e6a1743fd15ec5778032dcb86f700ddaf543f",
+      "rect": [
+        16,
+        0,
+        100,
+        61
+      ],
+      "bundle_offset": 4274720
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 2,
+      "ty": 7,
+      "offset": 57239264,
+      "bytes": 262292,
+      "source_sha256": "9e49e7adb4b1b07696f12ac7176f70e0c25835841d987e870b43b0e7b5bbd2ff",
+      "patched_sha256": "f5f8853bd6e84c3f7d6c977641e98d955921eb72cde32481328244fb4f99a0cf",
+      "rect": [
+        54,
+        44,
+        119,
+        120
+      ],
+      "bundle_offset": 4356704
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 3,
+      "ty": 7,
+      "offset": 75337412,
+      "bytes": 262292,
+      "source_sha256": "61d2bfd4166334856f2dfa998d7dd0852a1ac9d1ef10e099de32d95d4ddbfc8f",
+      "patched_sha256": "7f8334f45bd83b4a80ff46474a654af0a0d4b3e0786c62813c03b3aeb3c2f63e",
+      "rect": [
+        0,
+        88,
+        86,
+        128
+      ],
+      "bundle_offset": 4435744
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 4,
+      "ty": 7,
+      "offset": 95796188,
+      "bytes": 262292,
+      "source_sha256": "ad3f7795f280e08d6b0873fc02bfd8e0e4f47e5b49cafec243ef80b6c764ed52",
+      "patched_sha256": "a4b302a52384f37e75bbcff21e7906beafcf9668d9572bc66f6fab91990787ef",
+      "rect": [
+        0,
+        0,
+        128,
+        114
+      ],
+      "bundle_offset": 4490784
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 1,
+      "ty": 8,
+      "offset": 35731320,
+      "bytes": 262292,
+      "source_sha256": "ff38560860cb3e82529d0f125e64c65a62bfcd70dbeb6d3a59ad54727f34d2ec",
+      "patched_sha256": "740631d4c359990cd504c6b5e313dd084d39d0dfdfd5a23cc164d33ee4dd5524",
+      "rect": [
+        17,
+        38,
+        96,
+        116
+      ],
+      "bundle_offset": 4724256
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 3,
+      "ty": 8,
+      "offset": 76648872,
+      "bytes": 262292,
+      "source_sha256": "701209c2292f26cde2ccce4f39c922127f8dcc9182040ff8b5da7164eaf1c506",
+      "patched_sha256": "8f9641a389ff1edd4a51509ea68435faf33714864459c007b22446f6b92b61e3",
+      "rect": [
+        51,
+        99,
+        128,
+        128
+      ],
+      "bundle_offset": 4822848
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 4,
+      "ty": 8,
+      "offset": 94747020,
+      "bytes": 262292,
+      "source_sha256": "a1266689add4292ca9343fadcf36928cd9ee792231a2f442ac705b2c515347cf",
+      "patched_sha256": "ad8a7b0110a2769734c2823ba18dfc085e7e77bd1770e6dcc8d2e711e24da525",
+      "rect": [
+        0,
+        0,
+        128,
+        114
+      ],
+      "bundle_offset": 4858576
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 3,
+      "ty": 9,
+      "offset": 76386580,
+      "bytes": 262292,
+      "source_sha256": "589695b402628443deb3c06081c3343938d1df73a1e2e54e93e5058f3c817e45",
+      "patched_sha256": "459ff3f3b514f308dc2da8062699dda177624916ad7178b371d5fbeddef49c07",
+      "rect": [
+        0,
+        99,
+        7,
+        128
+      ],
+      "bundle_offset": 5092048
+    },
+    {
+      "file": "gamedata/mapdata/fog.tilesdata",
+      "lod": 6,
+      "tx": 4,
+      "ty": 9,
+      "offset": 95009312,
+      "bytes": 262292,
+      "source_sha256": "e4524c51a644cde09045078af15960cd551bf7a2ac11afe0986af4e78f265f94",
+      "patched_sha256": "63339d139cd0f5e8e9674df1c06497573d2f89bf8d3a7ca21ab3b7601fa1ccde",
+      "rect": [
+        0,
+        0,
+        7,
+        61
+      ],
+      "bundle_offset": 5095296
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 12,
+      "tx": 0,
+      "ty": 0,
+      "offset": 18420048,
+      "bytes": 262292,
+      "source_sha256": "274a0d2e8ac2bbf2125367f0cde795c699535a8503e27f2ea03e7c155d09e665",
+      "patched_sha256": "fe409d1767b5ebf151e28a7d1494c2e0aa4ff7eedadf2a22193a938d1525765c",
+      "rect": [
+        118,
+        107,
+        128,
+        128
+      ],
+      "bundle_offset": 5102128
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 12,
+      "tx": 1,
+      "ty": 0,
+      "offset": 38354240,
+      "bytes": 262292,
+      "source_sha256": "a915f4e8c73501311c0a48bfcd8b1f56805085e4384ee49171540aa1223bf9fb",
+      "patched_sha256": "840c97a2c9d4a28376b029622e2dcdd39c907726417b2945054ec112dab64884",
+      "rect": [
+        118,
+        0,
+        128,
+        20
+      ],
+      "bundle_offset": 5105488
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 12,
+      "tx": 0,
+      "ty": 1,
+      "offset": 18944632,
+      "bytes": 262292,
+      "source_sha256": "9f3d59f5014dc3526e8a9710c15d564dcd71d6f55f5aff7939607145a8efb3b3",
+      "patched_sha256": "c2f227bdeba07f41fba5445c751a338aba3d655ea8a53c8e1615270bebd7a48c",
+      "rect": [
+        0,
+        35,
+        124,
+        128
+      ],
+      "bundle_offset": 5108688
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 12,
+      "tx": 1,
+      "ty": 1,
+      "offset": 38878824,
+      "bytes": 262292,
+      "source_sha256": "650670b90b370a30a800ba579db6d2bd84973ce8effe19b25a6387996f325bb7",
+      "patched_sha256": "4376293a6d17570672b6de08e19a7d72a7f316c0e03c81fa38f8d6edaf2be229",
+      "rect": [
+        0,
+        0,
+        119,
+        128
+      ],
+      "bundle_offset": 5293200
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 12,
+      "tx": 2,
+      "ty": 1,
+      "offset": 57763848,
+      "bytes": 262292,
+      "source_sha256": "fc5c379d325c898ac57aea953dc6bfba547eccf59027d85b44d7c273ea03eedc",
+      "patched_sha256": "b91ea57afdcee70d22a6a4d7572c4be680ee44435cc4eb7483e08a4284d61c9a",
+      "rect": [
+        32,
+        0,
+        128,
+        112
+      ],
+      "bundle_offset": 5536912
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 12,
+      "tx": 0,
+      "ty": 2,
+      "offset": 18682340,
+      "bytes": 262292,
+      "source_sha256": "d6b731f167ef37aead2f020b66ec2538283d5c3c6638cf88ea26fb3c83364108",
+      "patched_sha256": "d6eb42e93ee478f0a4750e609a0273821e793f7e3530b1d6dec50620dfb37e48",
+      "rect": [
+        106,
+        15,
+        128,
+        128
+      ],
+      "bundle_offset": 5708944
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 12,
+      "tx": 1,
+      "ty": 2,
+      "offset": 39141116,
+      "bytes": 262292,
+      "source_sha256": "3a2c8523df52b15e634f152944302b29c7d3b18c29116b0ce05ae65c2532af23",
+      "patched_sha256": "61e4927b99fa0c68ff4b860e5fd6b2966a01232ff859eea1ba2e84f00192d4b1",
+      "rect": [
+        29,
+        0,
+        128,
+        128
+      ],
+      "bundle_offset": 5748720
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 12,
+      "tx": 2,
+      "ty": 2,
+      "offset": 58026140,
+      "bytes": 262292,
+      "source_sha256": "e35c68be765bd3b82910449b93381032f80fa7e5a47db6b5af5e8f03a4f861fc",
+      "patched_sha256": "4115788401952699c36f034c95640bfd5beb186f906409b48681f35cbe960aae",
+      "rect": [
+        0,
+        0,
+        71,
+        112
+      ],
+      "bundle_offset": 5951472
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 12,
+      "tx": 0,
+      "ty": 3,
+      "offset": 19206924,
+      "bytes": 262292,
+      "source_sha256": "fa2c76197dc037e85165706a6dcbe9bbbae9950e367ff367ab732c8208058546",
+      "patched_sha256": "67f413b4e90e5da2b7069188704ad7749f4916d422d17bf6d0e75171a53da61e",
+      "rect": [
+        0,
+        15,
+        31,
+        128
+      ],
+      "bundle_offset": 6078704
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 12,
+      "tx": 1,
+      "ty": 3,
+      "offset": 38091948,
+      "bytes": 262292,
+      "source_sha256": "878d2b70725ef535bf9908cbe5e4728a25969edd62132417daddb5b80eec4ad0",
+      "patched_sha256": "b5cae8e3334b71395e4b2575050f4dfcf0f5b3c7a3d79c7eabfeafbd1481de65",
+      "rect": [
+        0,
+        0,
+        123,
+        128
+      ],
+      "bundle_offset": 6134752
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 12,
+      "tx": 2,
+      "ty": 3,
+      "offset": 58550724,
+      "bytes": 262292,
+      "source_sha256": "842fc77e17a31eeba6448000583c11eca04a7d5b43662192b2c80869db19837e",
+      "patched_sha256": "75aa52371d62160fd9e8dadbe0cdd703c7bc2562fb929d453f0eedd89f78fe38",
+      "rect": [
+        0,
+        0,
+        128,
+        97
+      ],
+      "bundle_offset": 6386656
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 12,
+      "tx": 0,
+      "ty": 4,
+      "offset": 19469216,
+      "bytes": 262292,
+      "source_sha256": "a71b082cd05ee083de8adb063fbbd333c6916983a99b8d31cb13895188e9bc7b",
+      "patched_sha256": "615028c326ab15237cafa7c9d699d2f2407a8fd65f87b0265a84588e3f7b10f3",
+      "rect": [
+        8,
+        80,
+        49,
+        125
+      ],
+      "bundle_offset": 6585312
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 12,
+      "tx": 1,
+      "ty": 4,
+      "offset": 38616532,
+      "bytes": 262292,
+      "source_sha256": "54af63780e2a8251af84ec08fe2b45568e1670e6b648e2edccb36b9d64384b49",
+      "patched_sha256": "e43e541fdf1e6a91d7cb0a1ba96661eff25275496a3904a454ee8298be92169c",
+      "rect": [
+        25,
+        111,
+        68,
+        128
+      ],
+      "bundle_offset": 6614832
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 12,
+      "tx": 2,
+      "ty": 4,
+      "offset": 58813016,
+      "bytes": 262292,
+      "source_sha256": "b2e0182f390a1d56f73091b07d794d600f8665ff34bfa472d86da05a14e533e6",
+      "patched_sha256": "6999556bb6e44c96e1753d827c2d05583762a856a6b705a436001aa9a6969e18",
+      "rect": [
+        0,
+        0,
+        68,
+        60
+      ],
+      "bundle_offset": 6626528
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 1,
+      "ty": 1,
+      "offset": 36518196,
+      "bytes": 262292,
+      "source_sha256": "b68e3dde2488a04b1aa2ccb46a5fe0347121c5ee6db5e0e7997af15e01809406",
+      "patched_sha256": "b85a33b861d020f8a4520d3cc1f780ee280b05324d7e386ea29155778144d1a0",
+      "rect": [
+        108,
+        86,
+        128,
+        128
+      ],
+      "bundle_offset": 6691808
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 2,
+      "ty": 1,
+      "offset": 57501556,
+      "bytes": 262292,
+      "source_sha256": "ab6e7f2b9efe0ec94ed1612ecef5165cd3d019a3af49da545aa44e81e5630918",
+      "patched_sha256": "6f9c8d4c15201150eb4137cba6931b16a1f0d16682a18fd948e756cbd4bcdb8f",
+      "rect": [
+        108,
+        0,
+        128,
+        39
+      ],
+      "bundle_offset": 6705248
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 0,
+      "ty": 2,
+      "offset": 17633172,
+      "bytes": 262292,
+      "source_sha256": "f0559c4077a96f9269bc6810967f901128ee82f64d63d1ce34f8162f2d975fe3",
+      "patched_sha256": "04ee6b7b6f6efd704cb61274954884f94ef16f630a29a53f2e055c85d1cc741c",
+      "rect": [
+        36,
+        70,
+        122,
+        128
+      ],
+      "bundle_offset": 6717728
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 1,
+      "ty": 2,
+      "offset": 36780488,
+      "bytes": 262292,
+      "source_sha256": "d8666618a2f80baf53fc7468911fd0d0131f1118b3615aa6cdd68b332719a7a5",
+      "patched_sha256": "8cec0ce077afaaf766f1167e03f9ed3d45576902e365918e79e4fab0500ef56d",
+      "rect": [
+        0,
+        0,
+        122,
+        128
+      ],
+      "bundle_offset": 6797536
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 2,
+      "ty": 2,
+      "offset": 55927804,
+      "bytes": 262292,
+      "source_sha256": "eb7b98f4016f51c65ad223158d804e96f99ab7d94575d36085e040709acfb8fb",
+      "patched_sha256": "d964b486fe16c96c59e5c66d51f29dead02f36773d3346c6bf61b038ddab414b",
+      "rect": [
+        0,
+        0,
+        68,
+        39
+      ],
+      "bundle_offset": 7047392
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 4,
+      "ty": 2,
+      "offset": 94484728,
+      "bytes": 262292,
+      "source_sha256": "7b735d9d0a888abf0c1f640e791fa52cee992e08ed349ddf7daf2cd9d16d3fe2",
+      "patched_sha256": "b5fb252a66154ea5cefa1431f6449f076a392f726b9a3f129c0d8030df379ca1",
+      "rect": [
+        65,
+        55,
+        128,
+        128
+      ],
+      "bundle_offset": 7089824
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 5,
+      "ty": 2,
+      "offset": 114681212,
+      "bytes": 262292,
+      "source_sha256": "6a961a25f1b7d9374405647d8a92d8a5ed5db303bf470a7bc098a25eb6ca61c3",
+      "patched_sha256": "3ce5af9738a86142962190db3316919ee79b6fcc6ddabeb6e6ebcd8e73d95010",
+      "rect": [
+        65,
+        0,
+        128,
+        27
+      ],
+      "bundle_offset": 7163408
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 0,
+      "ty": 3,
+      "offset": 17370880,
+      "bytes": 262292,
+      "source_sha256": "6ed5ad6f804a8783cce11fe0b29f4dfaa797e79aefb55c8c9c0ed47532932cf1",
+      "patched_sha256": "7e02a221adaf949baf5827f1e67f887c0154e72aa76d8cf44ed2f96f6673d7f2",
+      "rect": [
+        35,
+        118,
+        120,
+        128
+      ],
+      "bundle_offset": 7190624
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 1,
+      "ty": 3,
+      "offset": 37042780,
+      "bytes": 262292,
+      "source_sha256": "c2efa60160ee6a3e90e236dd182c1dbc90f9cf6121f19dbb702a15efa9f897ef",
+      "patched_sha256": "09b724e8aa20552e855cfe343f096cc675d522eca515334e54d2b57ba31e88c1",
+      "rect": [
+        35,
+        0,
+        120,
+        78
+      ],
+      "bundle_offset": 7204224
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 3,
+      "ty": 3,
+      "offset": 77173456,
+      "bytes": 262292,
+      "source_sha256": "fadccbc5bda809eb1df807650261a77926413929eb8311d2b3d5110d72e6dcd8",
+      "patched_sha256": "30e7a3c16a7793119ae22d458f1f3b0df103fd2479d650e653426d987f981fb7",
+      "rect": [
+        17,
+        80,
+        109,
+        128
+      ],
+      "bundle_offset": 7310304
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 4,
+      "ty": 3,
+      "offset": 96845356,
+      "bytes": 262292,
+      "source_sha256": "a3ce17ac0fd191464b7688beb1b2673c83bcf0ee075b9637768c47bdb728a255",
+      "patched_sha256": "a2cb1522cc2198e62a82d3af752de3db8a2242a0d9c7cf7fd46a0dd7282e5d77",
+      "rect": [
+        0,
+        0,
+        109,
+        128
+      ],
+      "bundle_offset": 7380960
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 5,
+      "ty": 3,
+      "offset": 113369752,
+      "bytes": 262292,
+      "source_sha256": "791870da62c5606e248f9680378d14a108d28709d9416b56a1e9ac72323d05cc",
+      "patched_sha256": "28aea00ab03f0bbecb33acfc1e68bede44d8cf012031a94b8a7a830fb6f607b6",
+      "rect": [
+        0,
+        0,
+        128,
+        96
+      ],
+      "bundle_offset": 7604192
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 2,
+      "ty": 4,
+      "offset": 55665512,
+      "bytes": 262292,
+      "source_sha256": "9857d85996eec3c8c27c9790f8a624a301191505601149480ea28452aa782d61",
+      "patched_sha256": "9f085d80175dcc6e3483070d9b84742c42066f7de69479a2e783338847d0e715",
+      "rect": [
+        113,
+        14,
+        128,
+        114
+      ],
+      "bundle_offset": 7800800
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 3,
+      "ty": 4,
+      "offset": 75075120,
+      "bytes": 262292,
+      "source_sha256": "5619c9d5c06431f07d8c7d24a76f5977b2d90b21e5762c4eecb0be6630169638",
+      "patched_sha256": "de7a3f39d8d7090c3dfecbc8211bc3652feb78fb45e947ea85a607047d9cd73b",
+      "rect": [
+        59,
+        71,
+        128,
+        128
+      ],
+      "bundle_offset": 7824800
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 4,
+      "ty": 4,
+      "offset": 96583064,
+      "bytes": 262292,
+      "source_sha256": "f0d7fff23b713c9070e0d9d13267959572c67f40f26f85d54419191aea077d11",
+      "patched_sha256": "43189c1ee6e910e1451bff776b1043f81acc360270c8c340e49bd03ccfeb5694",
+      "rect": [
+        59,
+        0,
+        128,
+        31
+      ],
+      "bundle_offset": 7887728
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 5,
+      "ty": 4,
+      "offset": 114943504,
+      "bytes": 262292,
+      "source_sha256": "e9be3a11bf07dfeac1adcbbd0fe2833dfd4e21889124c1276d98b09079c26e87",
+      "patched_sha256": "ef9b6dd7b4cfac514e6abee7a69171f6be5a369a7105575f214daff6432f11ce",
+      "rect": [
+        0,
+        8,
+        87,
+        96
+      ],
+      "bundle_offset": 7921952
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 0,
+      "ty": 5,
+      "offset": 16846296,
+      "bytes": 262292,
+      "source_sha256": "04dea7e03fbd93f151d3948d656cccc2d85d7d34b619eed75a1b5160273fdc34",
+      "patched_sha256": "bf73457487b56363e6922f0e7e64f6950dfed248370e9e0f4133b8eb984e8914",
+      "rect": [
+        111,
+        31,
+        128,
+        120
+      ],
+      "bundle_offset": 8044448
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 1,
+      "ty": 5,
+      "offset": 37829656,
+      "bytes": 262292,
+      "source_sha256": "6104ccf82ba22bfec8d23f1cb571d7be3b31659b6838bb63ea83f5a5083736d1",
+      "patched_sha256": "d6ad763e6956c716b087778c6c55184ed809a7d56dbe8a82994cb998fe980f01",
+      "rect": [
+        86,
+        52,
+        128,
+        128
+      ],
+      "bundle_offset": 8068656
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 2,
+      "ty": 5,
+      "offset": 56190096,
+      "bytes": 262292,
+      "source_sha256": "e387371b5860048aa481b873406068e2cbb5e975fe7e53c6b0bd49ccfbff531a",
+      "patched_sha256": "991bcc3cd3132f3b4a9ddb5a9723cd34654cd05b4adf4c9b1abc0204448585ea",
+      "rect": [
+        0,
+        0,
+        128,
+        128
+      ],
+      "bundle_offset": 8119728
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 3,
+      "ty": 5,
+      "offset": 75861996,
+      "bytes": 262292,
+      "source_sha256": "988867ace36694897b8ff146090c8fb9c4afb6cbefcb647b1b7bade45cad50ce",
+      "patched_sha256": "ca1df4f723552b6972bc327e2539d598cb188dc598130db9cd60c5d725986869",
+      "rect": [
+        0,
+        0,
+        122,
+        128
+      ],
+      "bundle_offset": 8381872
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 4,
+      "ty": 5,
+      "offset": 95533896,
+      "bytes": 262292,
+      "source_sha256": "c42aa98751e4030c0859be86553ca2f8dad0934eb881d891a28825e896b3980c",
+      "patched_sha256": "cab939482a16339b0864b2fc23a55a102155c2cf58faa9b86383717b1e0bc56e",
+      "rect": [
+        0,
+        0,
+        13,
+        31
+      ],
+      "bundle_offset": 8631728
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 0,
+      "ty": 6,
+      "offset": 16059420,
+      "bytes": 262292,
+      "source_sha256": "2c9bb2055af1c9cd7741053a2c76f080a743e99739d0226a5ca144bcfac54e05",
+      "patched_sha256": "51bea5cdd014e7169fa282ff70e9fa86e43a6c1c5c218860627dea2df67a50aa",
+      "rect": [
+        0,
+        31,
+        61,
+        120
+      ],
+      "bundle_offset": 8638176
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 1,
+      "ty": 6,
+      "offset": 35469028,
+      "bytes": 262292,
+      "source_sha256": "31fa164ef82cd6b25d894e1e0ef56b2bb1a0d1059affbfc4310fcf3a7903a454",
+      "patched_sha256": "3af41dec80718dd09c743543762434595b1e6829ab357f021c955120425ab21c",
+      "rect": [
+        0,
+        52,
+        36,
+        128
+      ],
+      "bundle_offset": 8725040
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 2,
+      "ty": 6,
+      "offset": 55403220,
+      "bytes": 262292,
+      "source_sha256": "6f3bef9c3d09cb3e08ab4400c69a42cd0009bde265cbd7ee61599919f28c6502",
+      "patched_sha256": "1fa5e6d5a0aeb3d1bb58e3d8c8a7d07acd714915001ef7bfde4ad44afbfae2b2",
+      "rect": [
+        0,
+        0,
+        105,
+        128
+      ],
+      "bundle_offset": 8768816
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 3,
+      "ty": 6,
+      "offset": 76124288,
+      "bytes": 262292,
+      "source_sha256": "dc27d0cec5742a73f3c153c559f56dbbf9abdd80aee399c83914a4171e0d60b3",
+      "patched_sha256": "6c14ffdbc536e5cbad4bc744ceca1f636abc498a892fc9938a41f36fcb162fca",
+      "rect": [
+        0,
+        0,
+        128,
+        128
+      ],
+      "bundle_offset": 8983856
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 4,
+      "ty": 6,
+      "offset": 96058480,
+      "bytes": 262292,
+      "source_sha256": "123de7fd5ab35563d775e909e1cf2ddfa2a284ac2b5ec95b382aed4b5ff74a6e",
+      "patched_sha256": "99168c901a92ae2162c34643b587a83a1bda9ac4515f4349122386160e2bec99",
+      "rect": [
+        0,
+        0,
+        128,
+        128
+      ],
+      "bundle_offset": 9246000
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 5,
+      "ty": 6,
+      "offset": 114156628,
+      "bytes": 262292,
+      "source_sha256": "2f99af1ab2c6f1c442b0ec42268c94dd8a177df6477ff3034f085082770d8488",
+      "patched_sha256": "ea2e58223918a3ebcb5edb0395367e78d79f5dd44e14ba4969c9b24bb09d6281",
+      "rect": [
+        16,
+        0,
+        100,
+        66
+      ],
+      "bundle_offset": 9508144
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 2,
+      "ty": 7,
+      "offset": 57239264,
+      "bytes": 262292,
+      "source_sha256": "f6dd7fc386082fd0d92ed028d9256a919c40a5e92b56db96ef30adfc7e344932",
+      "patched_sha256": "c51ca16e7601c9fce169ae49d7174ec1536ae083ae3b11bc7422a775ffa1ed4a",
+      "rect": [
+        54,
+        39,
+        119,
+        125
+      ],
+      "bundle_offset": 9596848
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 3,
+      "ty": 7,
+      "offset": 75337412,
+      "bytes": 262292,
+      "source_sha256": "be41a58b7ecf4427c8a5570cb2b2304fc8bea4879c4afd521f5d0d428c7bd492",
+      "patched_sha256": "095f2db5953be1430e31a003f729eae4bb9d9f454e239aaaa6c4417a8f85666e",
+      "rect": [
+        0,
+        83,
+        86,
+        128
+      ],
+      "bundle_offset": 9686288
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 4,
+      "ty": 7,
+      "offset": 95796188,
+      "bytes": 262292,
+      "source_sha256": "36cf88035c567de05a10a98a5b071513aeff851034482598e2b104476aee075f",
+      "patched_sha256": "0d440c75dacc88e40c881bf12f3e21c98a20669c9204247f4a745a23148aa4b5",
+      "rect": [
+        0,
+        0,
+        128,
+        119
+      ],
+      "bundle_offset": 9748208
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 1,
+      "ty": 8,
+      "offset": 35731320,
+      "bytes": 262292,
+      "source_sha256": "da18ed9e25690a515f4eb8fd9e98494b5c2b2acdc78201ac795ff3e0f4112bd3",
+      "patched_sha256": "7ccb3c9a2a3fa605120274d08a178d0a78727968c866075555e4fe732c5f09f6",
+      "rect": [
+        17,
+        33,
+        96,
+        121
+      ],
+      "bundle_offset": 9991920
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 3,
+      "ty": 8,
+      "offset": 76648872,
+      "bytes": 262292,
+      "source_sha256": "230297f3bd077cff73bbd1f3905dc7ade8079d71d2a4afc20d7bb1a0b5624814",
+      "patched_sha256": "dcfc6452778b67bad924bbb15bb499f82ba05ef223040146df64a5d4aae8d5e8",
+      "rect": [
+        51,
+        94,
+        128,
+        128
+      ],
+      "bundle_offset": 10103152
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 4,
+      "ty": 8,
+      "offset": 94747020,
+      "bytes": 262292,
+      "source_sha256": "ce5e65a2133e58c0d90f44a709ebdb89f7f9fc33738117fad00812023c2a35a0",
+      "patched_sha256": "3c1e6496ad7c6fc2542dc5ec2c8170f9e4d9c6bba87d26ee5e1eaacc2ee4d436",
+      "rect": [
+        0,
+        0,
+        128,
+        119
+      ],
+      "bundle_offset": 10145040
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 3,
+      "ty": 9,
+      "offset": 76386580,
+      "bytes": 262292,
+      "source_sha256": "596babfa0c1c11fc6618e2a190bc0cc17a7dc6f27a26bb54090fcdbada4b95a6",
+      "patched_sha256": "daed616a6bf371afebfae4e2ae2093bf761cd86546f0d6665203689a922ef8be",
+      "rect": [
+        0,
+        94,
+        7,
+        128
+      ],
+      "bundle_offset": 10388752
+    },
+    {
+      "file": "gamedata/mapdata/map.tilesdata",
+      "lod": 6,
+      "tx": 4,
+      "ty": 9,
+      "offset": 95009312,
+      "bytes": 262292,
+      "source_sha256": "e4524c51a644cde09045078af15960cd551bf7a2ac11afe0986af4e78f265f94",
+      "patched_sha256": "c648fb357d9bb10c1aca0bc283d79c5008ca4d3e7344ae60e5ca8b054188586d",
+      "rect": [
+        0,
+        0,
+        7,
+        66
+      ],
+      "bundle_offset": 10392560
+    }
+  ]
+}

@@ -14,11 +14,13 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
-          lfs: true
+          lfs: false
           persist-credentials: false
       - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97 # v7
         with:
           python-version: '3.12'
+      - name: Reconstruct sharded NDJSON catalogs
+        run: python -X utf8 scripts/sync_ndjson_shards.py --unpack
       - name: Install build dependencies
         run: |
           New-Item -ItemType Directory work/tmp -Force | Out-Null

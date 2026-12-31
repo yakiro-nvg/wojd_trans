@@ -8,8 +8,8 @@
   "inputs": [
     {
       "path": "assets/vi-base/ZhuxianClient/Content/UI/UI_Texture/UI_ziti/FZShengSKSJW_Zhong.ufont",
-      "bytes": 57456,
-      "sha256": "ad86ed45f2e4a0caa574f8846d10a480c207a08109b169a15bf81e5ccd0ca05c"
+      "bytes": 647768,
+      "sha256": "f2b6aa401e75d4481ad10baf6c24b0e35eaaa9985ea863b1b8286e8be61e8708"
     },
     {
       "path": "resources/player-name-readings.ndjson",
@@ -29,17 +29,17 @@
   ],
   "output": {
     "path": "assets/vi-legacy/WOJD_Legacy_Convert.ufont",
-    "bytes": 1734408,
-    "sha256": "44944e7c779b07074331dd6b4a020270cac1458d26ac67d6234cd6fcb2b7fd1b"
+    "bytes": 2317264,
+    "sha256": "f82a186e1067f78f528263b0870414f0cb140354d394134b765265639f294c4d"
   },
   "main_outlines_only": true,
   "mvh_xf_outlines": false,
   "latin_vietnamese_glyphs_and_metrics_preserved": true,
   "runtime_name_font_unchanged": false,
   "compact_ui_scale": {
-    "source_units_per_em": 2000,
-    "output_units_per_em": 2286,
-    "scale": 0.8748906386701663
+    "source_units_per_em": 1000,
+    "output_units_per_em": 1280,
+    "scale": 0.78125
   },
   "runtime_name_readings_unchanged": true
 }

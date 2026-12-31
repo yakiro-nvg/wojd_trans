@@ -3,3 +3,4 @@ binsl==0.1.2
 click==8.5.0
 polib==1.2.0
 fonttools==4.60.1
+pillow==11.3.0

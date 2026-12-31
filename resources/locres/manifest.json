@@ -4,17 +4,17 @@
   "routes": {
     "content": {
       "input": "content.ndjson",
-      "entries": 349373,
-      "source_sha256": "404884b09608cc42a68746efa9573d566b0476631718719bf659d29ad1a1c2bd",
+      "entries": 364350,
+      "source_sha256": "d13b87800c1c401536bd331c7abbde20c7a3bc5bcdb94a0d138d6f3726999153",
       "output": "ZhuxianClient/Content/Localization/Game/zh-Hans/Game.locres",
-      "output_sha256": "19ccab7211ee6fc28bdb2ca0be32d54c81818b41a51b79c00f89af800d4828ca"
+      "output_sha256": "3daf1d84709a701bafe81bcfd4c6324c7b9f2a776be31a4406ce72d3210f169d"
     },
     "gamedata": {
       "input": "gamedata.ndjson",
-      "entries": 353236,
-      "source_sha256": "85388b7627fe9326aaf859a41ef2a0d9df225f5f2e849082f94f5279c212b98f",
+      "entries": 368213,
+      "source_sha256": "3ad6911aa596a6abc8b3c82ff6591e0e3d0db1eef9a0896def2f380c8898b853",
       "output": "ZhuxianClient/gamedata/client/ZCTranslateData/Game/zh-Hans/Game.locres",
-      "output_sha256": "9a89b935a6fbff4ab86c58fc85fe94c900aa833a3cb892b535387c3e32d93363"
+      "output_sha256": "ed38c22c45165dec307558063ce3220b95f81fc9c07a354d4c88b0fab07f3aeb"
     }
   }
 }

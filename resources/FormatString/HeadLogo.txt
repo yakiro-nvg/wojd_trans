@@ -1,3 +1,7 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:d1a426b45df7a56aed9c97e6e6b226e6a9d2b997a9020b10e6c8667ef89f30cc
-size 127
+1 = 总榜头衔
+2 = 省榜头衔
+3 = 市榜头衔
+4 = 未使用头衔
+5 = %d天%h小时%m分%s秒
+6 = 永久
+999 = 无

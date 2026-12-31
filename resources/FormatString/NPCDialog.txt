@@ -1,3 +1,7 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:468b300a8a012440e24daadedb624637a84704ca0e7731ae890c77846db4260e
-size 120
+1 = 帮派炼丹
+2 = 闲聊
+3 = NPC对话
+4 = 对话
+5 = 战斗谜题NPC
+6 = 护送谜题NPC
+7 = 属性谜题NPC

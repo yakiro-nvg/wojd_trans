@@ -1,3 +1,10 @@
-version https://git-lfs.github.com/spec/v1
-oid sha256:85af826cce69e9abd807d5284a9967803ede0aab72e3f8e4668a0dcae3458da9
-size 167
+1 = 你的选择
+2 = 赛事竞猜
+3 = 观战竞猜
+4 = 投注
+5 = 领取奖励
+6 = 竞猜失败
+7 = 竞猜截止
+8 = 已领奖
+9 = 已竞猜
+10 = 竞猜成功

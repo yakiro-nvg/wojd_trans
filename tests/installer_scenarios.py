@@ -13,7 +13,7 @@ AUTHOR = ROOT / 'distribution'
 OUT = ROOT / 'work/installer-scenarios'
 OUT.mkdir(parents=True,exist_ok=True)
 import tempfile
-CASES = pathlib.Path(tempfile.mkdtemp(prefix='run-',dir=OUT)) / 'cases'
+import shutil; CASES = pathlib.Path(tempfile.mkdtemp(prefix='wi-')) / 'c'
 POWERSHELL = str(pathlib.Path(__import__('os').environ['SystemRoot'])/'System32/WindowsPowerShell/v1.0/powershell.exe')
 SOURCE_SHA = hashlib.sha256((AUTHOR/'Installer.ps1').read_bytes()).hexdigest()
 RESULTS = []
@@ -441,4 +441,6 @@ def main():
     case('Legacy fresh log exact archive and stale rejection',legacy_log)
     print(json.dumps(dict(tests=len(RESULTS),calls=len(CALLS),failures=sum(x['status']!='PASS' for x in RESULTS)),ensure_ascii=False))
 
-if __name__=='__main__':main()
+if __name__=='__main__':
+    try: main()
+    finally: shutil.rmtree(CASES.parent, ignore_errors=True)

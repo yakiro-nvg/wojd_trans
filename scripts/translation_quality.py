@@ -91,6 +91,23 @@ def numbered_preset_value(text):
     # numerals. Recognize only these complete labels, not prose or digit tables.
     return {'方案壹':1,'方案贰':2,'方案叁':3,'方案肆':4,'方案伍':5,'方案陆':6}.get(text)
 
+SECT_MASTERY_LABELS = {
+    '青云<剑>': 'Thanh Vân<Kiếm>',
+    '青云<雷>': 'Thanh Vân<Lôi>',
+    '鬼王<煞>': 'Quỷ Vương<Sát>',
+    '鬼王<罡>': 'Quỷ Vương<Cương>',
+    '灵汐<灵>': 'Linh Tịch<Linh>',
+    '灵汐<汐>': 'Linh Tịch<Tịch>',
+    '合欢<月>': 'Hợp Hoan<Nguyệt>',
+    '合欢<影>': 'Hợp Hoan<Ảnh>',
+    '焚香<炎>': 'Phần Hương<Viêm>',
+    '焚香<咒>': 'Phần Hương<Chú>',
+    '天音<净>': 'Thiên Âm<Tịnh>',
+    '天音<镇>': 'Thiên Âm<Trấn>',
+    '青丘<狐>': 'Thanh Khâu<Hồ>',
+    '青丘<翎>': 'Thanh Khâu<Linh>',
+}
+
 def validate(source,target):
     reasons=[]
     if not isinstance(target,str) or not target: return ['empty_target']
@@ -99,7 +116,8 @@ def validate(source,target):
     except UnicodeError:return ['invalid_unicode']
     if '\0' in target:reasons.append('embedded_nul')
     if '[VI]' in target:reasons.append('test_tag')
-    if markup_contract(source)!=markup_contract(target):reasons.append('markup_or_logic_attribute_changed')
+    if markup_contract(source)!=markup_contract(target) and SECT_MASTERY_LABELS.get(source)!=target:
+        reasons.append('markup_or_logic_attribute_changed')
     if technical_contract(source)!=technical_contract(target):reasons.append('resource_or_technical_token_changed')
     if variant_prefix_contract(source)!=variant_prefix_contract(target):reasons.append('dialogue_variant_selector_changed')
     if sexif_prefix_contract(source)!=sexif_prefix_contract(target):reasons.append('numeric_sexif_prefix_changed')
@@ -143,4 +161,8 @@ if __name__=='__main__':
     assert not validate('伤害5%d','Sát thương 5%d')
     assert validate('${Name}造成{0}伤害','${Name} gây {1} sát thương')
     assert not validate('(##Color:Valid_Green)新增(##Color:Default)','(##Color:Valid_Green)Mới(##Color:Default)')
+    for _src,_tgt in SECT_MASTERY_LABELS.items():
+        assert not validate(_src,_tgt), (_src,_tgt)
+    assert 'markup_or_logic_attribute_changed' in validate('青云<剑>','Thanh Vân<Lôi>')
+    assert 'markup_or_logic_attribute_changed' in validate('伤害<剑>','Sát thương<Kiếm>')
     print('Formatting, logical attributes, placeholder order, numbers and newline contracts: PASS')
